@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+
+# Regenerable frame sequences and in-progress renders.
+/render/*/frames/
+/render/*/preview_frames/
+/render/*/package_frames/
+/render/*/.encode_move_*/
+/render/*/*.png.tmp
+/usd/*/*.pending.usd*

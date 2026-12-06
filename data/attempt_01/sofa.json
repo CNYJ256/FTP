@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "file": "sofa.pdf",
+    "page": 1
+  },
+  "dimension_unit": "cm",
+  "items": [
+    {
+      "sku": "31252",
+      "brand": "ercol",
+      "name": "MARINELLO SMALL SOFA",
+      "product_dimensions": {
+        "width": 175,
+        "depth": 98,
+        "height": 89
+      },
+      "package_dimensions": {
+        "width": 102,
+        "length": 179,
+        "height": 75
+      },
+      "product_weight_kg": 55,
+      "packaged_weight_kg": 58,
+      "assembly": "Fully Assembled",
+      "notes": [
+        "尺寸来自产品页 TECHNICAL SPECIFICATIONS；包装外廓按原表 W、L、H 记录。未列包装允许搬运侧向。"
+      ]
+    }
+  ]
+}

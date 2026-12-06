@@ -1,0 +1,937 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "file": "plan.pdf",
+    "page": 1
+  },
+  "status": "estimated_from_dimensioned_raster",
+  "coordinate_system": {
+    "unit": "m",
+    "origin": "左上外墙中心线交点",
+    "x_axis": "right",
+    "y_axis": "down",
+    "scale_source": "第1页总尺寸 13255 mm × 11140 mm；1600×1437 渲染图的外墙外面为 x=160、1386 与 y=234、1265。两轴独立按外缘尺寸校准，原点取图像 (171,245)。"
+  },
+  "walls": [
+    {
+      "id": "N1",
+      "start": [
+        0.0,
+        0.0
+      ],
+      "end": [
+        4.6165,
+        0.0
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "N2",
+      "start": [
+        4.6165,
+        0.0
+      ],
+      "end": [
+        6.5626,
+        0.0
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "N3",
+      "start": [
+        6.5626,
+        0.0
+      ],
+      "end": [
+        6.5626,
+        0.8104
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "N4",
+      "start": [
+        6.5626,
+        0.8104
+      ],
+      "end": [
+        7.8168,
+        0.8104
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "N5",
+      "start": [
+        7.8168,
+        0.8104
+      ],
+      "end": [
+        9.1034,
+        0.8104
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "N6",
+      "start": [
+        9.1034,
+        0.8104
+      ],
+      "end": [
+        13.0063,
+        0.8104
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "N7",
+      "start": [
+        13.0063,
+        0.8104
+      ],
+      "end": [
+        13.0063,
+        3.7277
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "N8",
+      "start": [
+        13.0063,
+        3.7277
+      ],
+      "end": [
+        11.1035,
+        3.7277
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "N9",
+      "start": [
+        11.1035,
+        3.7277
+      ],
+      "end": [
+        11.1035,
+        6.5911
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "N10",
+      "start": [
+        11.1035,
+        6.5911
+      ],
+      "end": [
+        11.1035,
+        7.9201
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "N11",
+      "start": [
+        11.1035,
+        7.9201
+      ],
+      "end": [
+        9.3628,
+        7.9201
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "N12",
+      "start": [
+        9.3628,
+        7.9201
+      ],
+      "end": [
+        9.3628,
+        6.6991
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "N13",
+      "start": [
+        9.3628,
+        6.6991
+      ],
+      "end": [
+        8.9952,
+        6.6991
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "N14",
+      "start": [
+        8.9952,
+        6.6991
+      ],
+      "end": [
+        7.0816,
+        6.6991
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "N15",
+      "start": [
+        7.0816,
+        6.6991
+      ],
+      "end": [
+        7.0816,
+        9.2059
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "E1",
+      "start": [
+        7.0816,
+        10.1675
+      ],
+      "end": [
+        7.0816,
+        10.4053
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "E2",
+      "start": [
+        7.0816,
+        10.4053
+      ],
+      "end": [
+        5.3085,
+        10.4053
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "E3",
+      "start": [
+        5.3085,
+        10.4053
+      ],
+      "end": [
+        5.3085,
+        10.9023
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "E4",
+      "start": [
+        5.3085,
+        10.9023
+      ],
+      "end": [
+        1.5893,
+        10.9023
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "E5",
+      "start": [
+        1.5893,
+        10.9023
+      ],
+      "end": [
+        1.5893,
+        7.8877
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "B1",
+      "start": [
+        1.5893,
+        7.8877
+      ],
+      "end": [
+        0.6379,
+        7.8877
+      ],
+      "thickness_m": 0.1
+    },
+    {
+      "id": "B2",
+      "start": [
+        0.6379,
+        7.8877
+      ],
+      "end": [
+        0.6379,
+        3.7277
+      ],
+      "thickness_m": 0.1
+    },
+    {
+      "id": "M1",
+      "start": [
+        0.6379,
+        3.7277
+      ],
+      "end": [
+        0.0,
+        3.7277
+      ],
+      "thickness_m": 0.22
+    },
+    {
+      "id": "M2",
+      "start": [
+        0.0,
+        3.7277
+      ],
+      "end": [
+        0.0,
+        0.0
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "M3_1",
+      "start": [
+        0.6379,
+        3.7277
+      ],
+      "end": [
+        2.3137,
+        3.7277
+      ],
+      "thickness_m": 0.22
+    },
+    {
+      "id": "M3_2",
+      "start": [
+        2.3137,
+        3.7277
+      ],
+      "end": [
+        5.7734,
+        3.7277
+      ],
+      "thickness_m": 0.22
+    },
+    {
+      "id": "I1",
+      "start": [
+        4.6165,
+        0.0
+      ],
+      "end": [
+        4.6165,
+        2.6364
+      ],
+      "thickness_m": 0.12
+    },
+    {
+      "id": "I2",
+      "start": [
+        4.6165,
+        2.6364
+      ],
+      "end": [
+        4.7355,
+        2.6364
+      ],
+      "thickness_m": 0.12
+    },
+    {
+      "id": "J1",
+      "start": [
+        5.5355,
+        2.6364
+      ],
+      "end": [
+        5.7734,
+        2.6364
+      ],
+      "thickness_m": 0.12
+    },
+    {
+      "id": "J2",
+      "start": [
+        5.7734,
+        2.6364
+      ],
+      "end": [
+        6.5626,
+        2.6364
+      ],
+      "thickness_m": 0.12
+    },
+    {
+      "id": "I3",
+      "start": [
+        6.5626,
+        2.6364
+      ],
+      "end": [
+        6.5626,
+        0.8104
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "I4",
+      "start": [
+        6.5626,
+        2.6364
+      ],
+      "end": [
+        6.7464,
+        2.6364
+      ],
+      "thickness_m": 0.12
+    },
+    {
+      "id": "I5_1",
+      "start": [
+        7.687,
+        2.6364
+      ],
+      "end": [
+        7.8168,
+        2.6364
+      ],
+      "thickness_m": 0.12
+    },
+    {
+      "id": "I5_2",
+      "start": [
+        7.8168,
+        2.6364
+      ],
+      "end": [
+        9.1034,
+        2.6364
+      ],
+      "thickness_m": 0.12
+    },
+    {
+      "id": "I5_3",
+      "start": [
+        9.1034,
+        2.6364
+      ],
+      "end": [
+        9.1034,
+        0.8104
+      ],
+      "thickness_m": 0.12
+    },
+    {
+      "id": "S1",
+      "start": [
+        7.8168,
+        0.8104
+      ],
+      "end": [
+        7.8168,
+        1.8801
+      ],
+      "thickness_m": 0.11
+    },
+    {
+      "id": "K1",
+      "start": [
+        8.9952,
+        3.7277
+      ],
+      "end": [
+        9.1034,
+        3.7277
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "K2",
+      "start": [
+        9.1034,
+        3.7277
+      ],
+      "end": [
+        11.1035,
+        3.7277
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "K3",
+      "start": [
+        8.9952,
+        3.7277
+      ],
+      "end": [
+        8.9952,
+        4.711
+      ],
+      "thickness_m": 0.12
+    },
+    {
+      "id": "K4",
+      "start": [
+        8.9952,
+        6.4506
+      ],
+      "end": [
+        8.9952,
+        6.6991
+      ],
+      "thickness_m": 0.12
+    },
+    {
+      "id": "K5",
+      "start": [
+        9.3628,
+        6.6991
+      ],
+      "end": [
+        9.3628,
+        6.5911
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "K6",
+      "start": [
+        9.3628,
+        6.5911
+      ],
+      "end": [
+        9.4926,
+        6.5911
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "K7",
+      "start": [
+        10.3251,
+        6.5911
+      ],
+      "end": [
+        11.1035,
+        6.5911
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "V1",
+      "start": [
+        2.3137,
+        3.7277
+      ],
+      "end": [
+        2.3137,
+        4.3436
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "V2",
+      "start": [
+        2.3137,
+        7.0449
+      ],
+      "end": [
+        2.3137,
+        7.8877
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "V3",
+      "start": [
+        1.5893,
+        7.8877
+      ],
+      "end": [
+        2.3137,
+        7.8877
+      ],
+      "thickness_m": 0.24
+    },
+    {
+      "id": "G1",
+      "start": [
+        2.3137,
+        7.8877
+      ],
+      "end": [
+        4.5084,
+        7.8877
+      ],
+      "thickness_m": 0.12
+    },
+    {
+      "id": "G2",
+      "start": [
+        5.2328,
+        7.8877
+      ],
+      "end": [
+        5.3085,
+        7.8877
+      ],
+      "thickness_m": 0.12
+    },
+    {
+      "id": "G3",
+      "start": [
+        5.3085,
+        7.8877
+      ],
+      "end": [
+        5.3085,
+        10.4053
+      ],
+      "thickness_m": 0.12
+    },
+    {
+      "id": "G4",
+      "start": [
+        5.3085,
+        7.8877
+      ],
+      "end": [
+        5.7734,
+        7.8877
+      ],
+      "thickness_m": 0.12
+    }
+  ],
+  "doors": [
+    {
+      "id": "d01",
+      "opening_start": [
+        7.0816,
+        9.2059
+      ],
+      "opening_end": [
+        7.0816,
+        10.1675
+      ],
+      "clear_width_m": 0.83,
+      "connects": [
+        "outside",
+        "living_room"
+      ],
+      "wall_thickness_m": 0.24,
+      "type": "hinged",
+      "state_for_planning": "fully_open",
+      "clear_start": [
+        7.0816,
+        9.2707
+      ],
+      "clear_end": [
+        7.0816,
+        10.1007
+      ]
+    },
+    {
+      "id": "d02",
+      "opening_start": [
+        5.7734,
+        2.6364
+      ],
+      "opening_end": [
+        5.7734,
+        3.7277
+      ],
+      "clear_width_m": 0.81,
+      "connects": [
+        "living_room",
+        "master_bedroom"
+      ],
+      "wall_thickness_m": 0.22,
+      "type": "hinged",
+      "state_for_planning": "fully_open",
+      "clear_start": [
+        5.7734,
+        2.7553
+      ],
+      "clear_end": [
+        5.7734,
+        3.5653
+      ]
+    },
+    {
+      "id": "d03",
+      "opening_start": [
+        4.7355,
+        2.6364
+      ],
+      "opening_end": [
+        5.5355,
+        2.6364
+      ],
+      "clear_width_m": 0.72,
+      "connects": [
+        "master_bedroom",
+        "master_bathroom"
+      ],
+      "wall_thickness_m": 0.12,
+      "type": "hinged",
+      "state_for_planning": "fully_open"
+    },
+    {
+      "id": "d04",
+      "opening_start": [
+        6.7464,
+        2.6364
+      ],
+      "opening_end": [
+        7.687,
+        2.6364
+      ],
+      "clear_width_m": 0.9,
+      "connects": [
+        "living_room",
+        "vanity"
+      ],
+      "wall_thickness_m": 0.12,
+      "type": "open_passage",
+      "state_for_planning": "fully_open"
+    },
+    {
+      "id": "d05",
+      "opening_start": [
+        7.8168,
+        1.8801
+      ],
+      "opening_end": [
+        7.8168,
+        2.6364
+      ],
+      "clear_width_m": 0.68,
+      "connects": [
+        "vanity",
+        "shower"
+      ],
+      "wall_thickness_m": 0.11,
+      "type": "sliding",
+      "state_for_planning": "fully_open"
+    },
+    {
+      "id": "d06",
+      "opening_start": [
+        9.1034,
+        2.6364
+      ],
+      "opening_end": [
+        9.1034,
+        3.7277
+      ],
+      "clear_width_m": 0.81,
+      "connects": [
+        "living_room",
+        "child_room"
+      ],
+      "wall_thickness_m": 0.12,
+      "type": "hinged",
+      "state_for_planning": "fully_open",
+      "clear_start": [
+        9.1034,
+        2.7553
+      ],
+      "clear_end": [
+        9.1034,
+        3.5653
+      ]
+    },
+    {
+      "id": "d07",
+      "opening_start": [
+        8.9952,
+        4.711
+      ],
+      "opening_end": [
+        8.9952,
+        6.4506
+      ],
+      "clear_width_m": 0.73,
+      "connects": [
+        "living_room",
+        "kitchen"
+      ],
+      "wall_thickness_m": 0.12,
+      "type": "sliding",
+      "state_for_planning": "fully_open",
+      "clear_start": [
+        8.9952,
+        4.7218
+      ],
+      "clear_end": [
+        8.9952,
+        5.4518
+      ]
+    },
+    {
+      "id": "d08",
+      "opening_start": [
+        9.4926,
+        6.5911
+      ],
+      "opening_end": [
+        10.3251,
+        6.5911
+      ],
+      "clear_width_m": 0.8,
+      "connects": [
+        "kitchen",
+        "utility"
+      ],
+      "wall_thickness_m": 0.24,
+      "type": "open_passage",
+      "state_for_planning": "fully_open"
+    },
+    {
+      "id": "d09",
+      "opening_start": [
+        2.3137,
+        4.3436
+      ],
+      "opening_end": [
+        2.3137,
+        7.0449
+      ],
+      "clear_width_m": null,
+      "connects": [
+        "living_room",
+        "balcony"
+      ],
+      "wall_thickness_m": 0.24,
+      "type": "sliding",
+      "state_for_planning": "fully_open"
+    },
+    {
+      "id": "d10",
+      "opening_start": [
+        4.5084,
+        7.8877
+      ],
+      "opening_end": [
+        5.2328,
+        7.8877
+      ],
+      "clear_width_m": 0.68,
+      "connects": [
+        "living_room",
+        "bedroom2"
+      ],
+      "wall_thickness_m": 0.12,
+      "type": "hinged",
+      "state_for_planning": "fully_open"
+    }
+  ],
+  "areas": [
+    {
+      "id": "outside",
+      "name": "入户门外",
+      "point": [
+        8.5844,
+        10.5349
+      ]
+    },
+    {
+      "id": "living_room",
+      "name": "玄关 / 客餐厅",
+      "point": [
+        4.7463,
+        5.6186
+      ]
+    },
+    {
+      "id": "master_bedroom",
+      "name": "主卧",
+      "point": [
+        1.9785,
+        1.5667
+      ]
+    },
+    {
+      "id": "master_bathroom",
+      "name": "主卫",
+      "point": [
+        5.5463,
+        1.5235
+      ]
+    },
+    {
+      "id": "vanity",
+      "name": "洗漱",
+      "point": [
+        7.2221,
+        1.6856
+      ]
+    },
+    {
+      "id": "shower",
+      "name": "厕浴",
+      "point": [
+        8.4222,
+        1.9449
+      ]
+    },
+    {
+      "id": "child_room",
+      "name": "儿童房",
+      "point": [
+        11.1035,
+        2.2799
+      ]
+    },
+    {
+      "id": "kitchen",
+      "name": "厨房",
+      "point": [
+        10.3142,
+        5.1108
+      ]
+    },
+    {
+      "id": "utility",
+      "name": "生活阳台",
+      "point": [
+        10.1953,
+        7.3258
+      ]
+    },
+    {
+      "id": "balcony",
+      "name": "景观阳台",
+      "point": [
+        1.4163,
+        5.7159
+      ]
+    },
+    {
+      "id": "bedroom2",
+      "name": "次卧",
+      "point": [
+        3.4273,
+        9.2815
+      ]
+    }
+  ],
+  "validation_notes": [
+    "户型图为单页光栅图。墙厚按图中 240、220、120 mm 标注及同类墙带估算；阳台栏边与厕浴隔断按图估计约 100、110 mm。窗带作为不可通行边界，局部窗台、柱角装饰未精细建模。",
+    "门净宽均为图估值。沿途的 d01、d02 按全开门框内侧图线读数估算，约 0.83、0.81 m。房门无实测标注，图面线宽及门扇五金可能影响数厘米。景观阳台门的实际开扇数不清，净宽待核实。",
+    "路线只计算户型结构。按玄关、客餐厅、主卧已腾空处理；图中的柜体、床、餐桌及其他家具均未计入。入户门外的通道范围与净高未给出，假设门外能摆正完整纸箱。",
+    "按门扇保持全开处理，未建模门把手突出、搬运人员、垫材、举升高度。现场须复测两道门和玄关转向空间、净高；包装可侧放的要求须向供货方确认。"
+  ]
+}
