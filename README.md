@@ -46,3 +46,15 @@ conda run -n torch python scripts/attempt_01/encode_move.py
 ```
 
 逐帧 PNG 由渲染脚本生成，写入 `render/attempt_01/frames` 或 `render/attempt_01/preview_frames`。Git 忽略这些可重建的工作目录。文档所用截图随文档提交。
+
+## 实验二的入户样片
+
+两台 Unitree G1 一前一后，从门外同层地面将竖放的沙发包装抬高 7.5 cm。前机面向箱体倒步牵引，后机从箱尾推扶，两台机器人随箱体通过入户门并完成 90° 转向。样片使用原户型和 0.8 m 半高墙。[14 秒样片](render/attempt_02/dual_entry.mp4) · [USD 回放](usd/attempt_02/dual_entry.usdc)
+
+样片为 960 × 540、24 fps，共 336 帧。逐帧检查均无碰墙，箱体、前机、后机的最小墙距分别为 3.8、10.9、9.6 cm。[实验二报告](docs/attempt_02/report.md)
+
+USD 从第 0 帧播放。`/World/Cameras/Move` 用于观看起抬和过门，`/World/Cameras/Overhead` 用于俯视检查站位和轨迹。在完成首版相同的 Isaac Sim 环境配置后，从仓库根目录运行以下命令，可重建 USD、逐帧检查箱体及两台 G1 的墙体净距，再渲染和校验 MP4。
+
+```powershell
+conda run -n torch python scripts/attempt_02/preview.py
+```
