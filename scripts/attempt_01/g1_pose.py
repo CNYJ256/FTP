@@ -1,7 +1,7 @@
 """Solve and bake Unitree G1 link poses from the stock USD joint frames."""
 
 from dataclasses import dataclass, replace
-from functools import lru_cache
+from functools import cached_property, lru_cache
 from math import cos, radians, sin
 
 import numpy as np
@@ -69,12 +69,13 @@ class Joint:
 
 
 class G1Pose:
-    def __init__(self, stage, asset_path):
+    def __init__(self, stage, asset_path, prim_path="/World/G1"):
         """Create an articulated appearance with USD samples readable without PhysX."""
         self.stage = stage
-        self.root = UsdGeom.Xform.Define(stage, "/World/G1")
+        self.root = UsdGeom.Xform.Define(stage, prim_path)
         self.root_motion = self.root.MakeMatrixXform()
-        asset = UsdGeom.Xform.Define(stage, "/World/G1/Asset").GetPrim()
+        self.asset_path = self.root.GetPath().AppendChild("Asset")
+        asset = UsdGeom.Xform.Define(stage, self.asset_path).GetPrim()
         if not asset.GetReferences().AddReference(str(asset_path).replace("\\", "/")):
             raise ValueError(f"Could not reference Unitree G1 asset {asset_path}")
         if asset.GetVariantSet("Sensor").GetVariantNames():
@@ -119,9 +120,9 @@ class G1Pose:
             if prim.IsA(UsdPhysics.Joint):
                 UsdPhysics.Joint(prim).CreateJointEnabledAttr(False).Set(False)
 
-    @lru_cache(maxsize=1)
+    @cached_property
     def _visual_hulls(self):
-        asset = self.stage.GetPrimAtPath("/World/G1/Asset")
+        asset = self.stage.GetPrimAtPath(self.asset_path)
         hulls = []
         for prim in Usd.PrimRange(asset, Usd.TraverseInstanceProxies()):
             if not prim.IsA(UsdGeom.Mesh) or "/visuals/" not in str(prim.GetPath()):
@@ -140,7 +141,7 @@ class G1Pose:
     def wall_footprints(self, time_code, wall_height):
         """Project each posed mesh hull below the top of the half-height walls."""
         cache = UsdGeom.XformCache(time_code)
-        for prim, vertices, edges in self._visual_hulls():
+        for prim, vertices, edges in self._visual_hulls:
             matrix = np.asarray(cache.GetLocalToWorldTransform(prim))
             points = vertices @ matrix[:3, :3] + matrix[3, :3]
             below = points[:, 2] <= wall_height
