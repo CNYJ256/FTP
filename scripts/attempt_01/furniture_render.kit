@@ -1,0 +1,36 @@
+[package]
+title = "Isaac Sim Furniture Render"
+version = "6.2.0"
+
+[dependencies]
+"isaacsim.simulation_app" = {}
+"isaacsim.storage.native" = {}
+"omni.hydra.engine.stats" = {}
+"omni.hydra.rtx" = {}
+"omni.kit.loop-isaac" = {}
+"omni.kit.usd.layers" = {}
+"omni.kit.viewport.window" = {}
+"omni.replicator.core" = {}
+
+[settings]
+omni.replicator.asyncRendering = false
+renderer.gpuEnumeration.glInterop.enabled = false
+rtx-transient.dlssg.enabled = false
+
+[settings.app]
+name = "Isaac Sim Furniture Render"
+version = "6.2.0"
+vulkan = true
+asyncRendering = false
+gatherRenderResults = true
+settings.persistent = false
+settings.fabricDefaultStageFrameHistoryCount = 3
+runLoops.main.rateLimitEnabled = false
+runLoops.main.manualModeEnabled = true
+player.useFixedTimeStepping = false
+events.qualifiedNames = true
+
+[settings.app.renderer]
+skipWhileMinimized = false
+sleepMsOnFocus = 0
+sleepMsOutOfFocus = 0
