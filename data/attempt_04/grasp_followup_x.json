@@ -1,0 +1,1326 @@
+{
+  "time_s": 1.86,
+  "role": "Lead",
+  "hand": "right",
+  "attested_pose_source": "G1 composed source USD",
+  "assumption": "The wrist-local grasp point is inferred from the selected wrist and the handle center. The package, handle solids, targets in world, and geometry thresholds stay fixed.",
+  "axis": "X",
+  "finger_side": 1,
+  "seed": 23,
+  "iterations": 175,
+  "evaluations": 17024,
+  "search_bounds": [
+    [
+      -0.205,
+      -0.022
+    ],
+    [
+      -0.135,
+      0.135
+    ],
+    [
+      -0.135,
+      0.135
+    ],
+    [
+      -3.141592653589793,
+      3.141592653589793
+    ],
+    [
+      -1.5707963267948966,
+      1.5707963267948966
+    ],
+    [
+      -3.141592653589793,
+      3.141592653589793
+    ],
+    [
+      0.0,
+      1.5707963267948966
+    ],
+    [
+      0.0,
+      1.745329118836275
+    ],
+    [
+      0.0,
+      1.5707963267948966
+    ],
+    [
+      0.0,
+      1.745329118836275
+    ],
+    [
+      -1.0471975511965976,
+      1.0471975511965976
+    ],
+    [
+      -1.0471975511965976,
+      0.7243116395776468
+    ],
+    [
+      -1.745329118836275,
+      0.0
+    ]
+  ],
+  "nominal_wrist_m": [
+    -0.11694630850821053,
+    -0.00026333909328712934,
+    -0.00030832280322246053
+  ],
+  "candidates": [
+    {
+      "search_vector": [
+        -0.12957865445285008,
+        0.053777716601987796,
+        0.034895917837664665,
+        -0.5272524689713296,
+        -0.16215568252512408,
+        -0.5033820280697792,
+        0.6371728724489171,
+        1.585920716111632,
+        0.37882001100896295,
+        1.4669284665820133,
+        0.8080320031593957,
+        -0.5318444774267425,
+        -1.2406226922243264
+      ],
+      "proxy_objective_m": 0.0014610371946534068,
+      "free_wrist_and_fingers": {
+        "passed": false,
+        "errors": [
+          "missing_opposed_bar_contacts"
+        ],
+        "contact_allowed": true,
+        "hold_required": true,
+        "separation_required": false,
+        "grasp_point_error_m": 0.0,
+        "unexpected": {
+          "distance_m": 0.0007543682464815571,
+          "pair": [
+            "Lead/right_hand_thumb_2_link",
+            "Carton/Lead_right_handle"
+          ],
+          "collision": false,
+          "collision_pair": null,
+          "collision_distance_m": null
+        },
+        "bar_distances": [
+          {
+            "part": "Lead/right_hand_index_0_link",
+            "gap_m": 0.046864206041217105
+          },
+          {
+            "part": "Lead/right_hand_index_1_link",
+            "gap_m": 0.031144795066251132
+          },
+          {
+            "part": "Lead/right_hand_middle_0_link",
+            "gap_m": 0.0029833094826591466
+          },
+          {
+            "part": "Lead/right_hand_middle_1_link",
+            "gap_m": 0.0020540076418456084
+          },
+          {
+            "part": "Lead/right_hand_thumb_0_link",
+            "gap_m": 0.04973234514927748
+          },
+          {
+            "part": "Lead/right_hand_thumb_1_link",
+            "gap_m": 0.01458318980821749
+          },
+          {
+            "part": "Lead/right_hand_thumb_2_link",
+            "gap_m": 0.0007543682464815571
+          },
+          {
+            "part": "Lead/right_hand_palm_link",
+            "gap_m": 0.017707536737214043
+          }
+        ],
+        "pad_contacts": [],
+        "opposing_contacts": null,
+        "excessive_pad_depths": []
+      },
+      "realized": {
+        "arm_and_fingers_joint_angle_rad": {
+          "right_shoulder_pitch_joint": 0.4850278061875174,
+          "right_shoulder_roll_joint": 0.733403969296079,
+          "right_shoulder_yaw_joint": 0.2985821657741753,
+          "right_elbow_joint": -1.0471998813865544,
+          "right_wrist_roll_joint": -1.278087472250109,
+          "right_wrist_pitch_joint": 0.10759371601110711,
+          "right_wrist_yaw_joint": 0.19860020892717567,
+          "right_hand_index_0_joint": 0.6371728724489171,
+          "right_hand_index_1_joint": 1.585920716111632,
+          "right_hand_middle_0_joint": 0.37882001100896295,
+          "right_hand_middle_1_joint": 1.4669284665820133,
+          "right_hand_thumb_0_joint": 0.8080320031593957,
+          "right_hand_thumb_1_joint": -0.5318444774267425,
+          "right_hand_thumb_2_joint": -1.2406226922243264
+        },
+        "nominal_handle_center_in_wrist_m": [
+          0.13198395511973338,
+          0.04196478361848255,
+          -0.04146791652921598
+        ],
+        "wrist_xyz_m": [
+          7.47442139919731,
+          -9.803922268595802,
+          0.8948958493416588
+        ],
+        "wrist_axes_in_root": [
+          [
+            0.8644649320065576,
+            0.4880354478529648,
+            0.12050635495387375
+          ],
+          [
+            -0.4760625691072582,
+            0.7178087548939529,
+            0.5080502095486032
+          ],
+          [
+            0.16144599317074332,
+            -0.4965601562923591,
+            0.8528559066253074
+          ]
+        ],
+        "wrist_target_xyz_error_m": 8.825614989435839e-08,
+        "wrist_target_orientation_error_deg": 8.843598200126204e-07,
+        "kinematic": {
+          "passed": false,
+          "errors": [
+            "missing_opposed_bar_contacts"
+          ],
+          "contact_allowed": true,
+          "hold_required": true,
+          "separation_required": false,
+          "grasp_point_error_m": 8.783616602222179e-08,
+          "unexpected": {
+            "distance_m": 0.0007543229661554683,
+            "pair": [
+              "Lead/right_hand_thumb_2_link",
+              "Carton/Lead_right_handle"
+            ],
+            "collision": false,
+            "collision_pair": null,
+            "collision_distance_m": null
+          },
+          "bar_distances": [
+            {
+              "part": "Lead/right_hand_index_0_link",
+              "gap_m": 0.04686414682391429
+            },
+            {
+              "part": "Lead/right_hand_index_1_link",
+              "gap_m": 0.03114474601697758
+            },
+            {
+              "part": "Lead/right_hand_middle_0_link",
+              "gap_m": 0.0029832445754738104
+            },
+            {
+              "part": "Lead/right_hand_middle_1_link",
+              "gap_m": 0.0020540431201927457
+            },
+            {
+              "part": "Lead/right_hand_thumb_0_link",
+              "gap_m": 0.04973226522910013
+            },
+            {
+              "part": "Lead/right_hand_thumb_1_link",
+              "gap_m": 0.014583136056416923
+            },
+            {
+              "part": "Lead/right_hand_thumb_2_link",
+              "gap_m": 0.0007543229661554683
+            },
+            {
+              "part": "Lead/right_hand_palm_link",
+              "gap_m": 0.017707456613645565
+            }
+          ],
+          "pad_contacts": [],
+          "opposing_contacts": null,
+          "excessive_pad_depths": []
+        },
+        "triangle_check": {
+          "checked_aabb_intersecting_or_designated_pairs": 0,
+          "unexpected_triangle_intersections": [],
+          "designated_triangle_contacts": []
+        }
+      }
+    },
+    {
+      "search_vector": [
+        -0.1278698095204742,
+        0.05413032118371483,
+        0.03810712943513296,
+        -0.5310359706235653,
+        -0.1595368075735499,
+        -0.500396206227607,
+        0.6371728724489171,
+        1.585920716111632,
+        0.3757570154755531,
+        1.4645389497760175,
+        0.8202453794457446,
+        -0.5342854300449569,
+        -1.2443005663451188
+      ],
+      "proxy_objective_m": 0.0062611513177187085,
+      "free_wrist_and_fingers": {
+        "passed": false,
+        "errors": [
+          "missing_opposed_bar_contacts"
+        ],
+        "contact_allowed": true,
+        "hold_required": true,
+        "separation_required": false,
+        "grasp_point_error_m": 0.0,
+        "unexpected": {
+          "distance_m": 0.00038084679892935736,
+          "pair": [
+            "Lead/right_hand_index_0_link",
+            "Carton/Lead_right_strap"
+          ],
+          "collision": false,
+          "collision_pair": null,
+          "collision_distance_m": null
+        },
+        "bar_distances": [
+          {
+            "part": "Lead/right_hand_index_0_link",
+            "gap_m": 0.049848060662273305
+          },
+          {
+            "part": "Lead/right_hand_index_1_link",
+            "gap_m": 0.0341811128417308
+          },
+          {
+            "part": "Lead/right_hand_middle_0_link",
+            "gap_m": 0.005919322758746641
+          },
+          {
+            "part": "Lead/right_hand_middle_1_link",
+            "gap_m": 0.0047110849482914436
+          },
+          {
+            "part": "Lead/right_hand_thumb_0_link",
+            "gap_m": 0.04967939924693913
+          },
+          {
+            "part": "Lead/right_hand_thumb_1_link",
+            "gap_m": 0.013230673950158265
+          },
+          {
+            "part": "Lead/right_hand_thumb_2_link",
+            "gap_m": -0.00023875831301489736
+          },
+          {
+            "part": "Lead/right_hand_palm_link",
+            "gap_m": 0.017644238177050457
+          }
+        ],
+        "pad_contacts": [
+          {
+            "axis": "X",
+            "side": -1,
+            "gap_m": -0.00023875831301489736,
+            "witness_on_bar_m_in_carton": [
+              -0.5514274531402183,
+              -0.16217556316595216,
+              -0.04288394876337302
+            ],
+            "normal_to_pad_in_carton": [
+              -1.0,
+              7.26560451056868e-14,
+              -2.2705014095527125e-13
+            ],
+            "normal_alignment": 1.0,
+            "part": "Lead/right_hand_thumb_2_link",
+            "group": "thumb_or_palm"
+          }
+        ],
+        "opposing_contacts": null,
+        "excessive_pad_depths": []
+      },
+      "realized": {
+        "arm_and_fingers_joint_angle_rad": {
+          "right_shoulder_pitch_joint": 0.47617460977258136,
+          "right_shoulder_roll_joint": 0.7937612385923049,
+          "right_shoulder_yaw_joint": 0.2844528371540025,
+          "right_elbow_joint": -1.047199869558929,
+          "right_wrist_roll_joint": -1.307167435540754,
+          "right_wrist_pitch_joint": 0.06337849354466268,
+          "right_wrist_yaw_joint": 0.23800280602643042,
+          "right_hand_index_0_joint": 0.6371728724489171,
+          "right_hand_index_1_joint": 1.585920716111632,
+          "right_hand_middle_0_joint": 0.3757570154755531,
+          "right_hand_middle_1_joint": 1.4645389497760175,
+          "right_hand_thumb_0_joint": 0.8202453794457446,
+          "right_hand_thumb_1_joint": -0.5342854300449569,
+          "right_hand_thumb_2_joint": -1.2443005663451188
+        },
+        "nominal_handle_center_in_wrist_m": [
+          0.13035403466108386,
+          0.04211566188589582,
+          -0.04435121016985124
+        ],
+        "wrist_xyz_m": [
+          7.476130256353851,
+          -9.803569654006868,
+          0.8981070476875372
+        ],
+        "wrist_axes_in_root": [
+          [
+            0.8662505121395303,
+            0.48428771839521884,
+            0.12278214314438644
+          ],
+          [
+            -0.47368054007867,
+            0.7179621295233217,
+            0.5100559971697918
+          ],
+          [
+            0.15886092439217975,
+            -0.49999578213392726,
+            0.8513327313771486
+          ]
+        ],
+        "wrist_target_xyz_error_m": 1.0787772439651865e-07,
+        "wrist_target_orientation_error_deg": 9.369639528287299e-07,
+        "kinematic": {
+          "passed": false,
+          "errors": [
+            "missing_opposed_bar_contacts"
+          ],
+          "contact_allowed": true,
+          "hold_required": true,
+          "separation_required": false,
+          "grasp_point_error_m": 1.0747402111044326e-07,
+          "unexpected": {
+            "distance_m": 0.0003807811279821216,
+            "pair": [
+              "Lead/right_hand_index_0_link",
+              "Carton/Lead_right_strap"
+            ],
+            "collision": false,
+            "collision_pair": null,
+            "collision_distance_m": null
+          },
+          "bar_distances": [
+            {
+              "part": "Lead/right_hand_index_0_link",
+              "gap_m": 0.049847992787035014
+            },
+            {
+              "part": "Lead/right_hand_index_1_link",
+              "gap_m": 0.034181057129364624
+            },
+            {
+              "part": "Lead/right_hand_middle_0_link",
+              "gap_m": 0.005919245355069953
+            },
+            {
+              "part": "Lead/right_hand_middle_1_link",
+              "gap_m": 0.0047111131833008
+            },
+            {
+              "part": "Lead/right_hand_thumb_0_link",
+              "gap_m": 0.04967929992869082
+            },
+            {
+              "part": "Lead/right_hand_thumb_1_link",
+              "gap_m": 0.013230595373867482
+            },
+            {
+              "part": "Lead/right_hand_thumb_2_link",
+              "gap_m": -0.00023882505147210242
+            },
+            {
+              "part": "Lead/right_hand_palm_link",
+              "gap_m": 0.01764413774094455
+            }
+          ],
+          "pad_contacts": [
+            {
+              "axis": "X",
+              "side": -1,
+              "gap_m": -0.00023882505147210242,
+              "witness_on_bar_m_in_carton": [
+                -0.5514274328618116,
+                -0.16217551814801573,
+                -0.04288402793624661
+              ],
+              "normal_to_pad_in_carton": [
+                -1.0,
+                -3.6317870869996305e-14,
+                5.002786712341991e-13
+              ],
+              "normal_alignment": 1.0,
+              "part": "Lead/right_hand_thumb_2_link",
+              "group": "thumb_or_palm"
+            }
+          ],
+          "opposing_contacts": null,
+          "excessive_pad_depths": []
+        },
+        "triangle_check": {
+          "checked_aabb_intersecting_or_designated_pairs": 1,
+          "unexpected_triangle_intersections": [
+            [
+              "Lead/right_hand_thumb_2_link",
+              "Carton/Lead_right_handle"
+            ]
+          ],
+          "designated_triangle_contacts": []
+        }
+      }
+    },
+    {
+      "search_vector": [
+        -0.10373631378046408,
+        0.046401185670063086,
+        0.053283223614218084,
+        -0.4785660631397347,
+        0.28511316646164225,
+        -0.8660032762128708,
+        0.9396222913943233,
+        1.4503170045933915,
+        0.13007911856204035,
+        1.6817467704016607,
+        0.45928926080636795,
+        -0.8948664446139067,
+        -1.5363482394285253
+      ],
+      "proxy_objective_m": 0.007406577872024675,
+      "free_wrist_and_fingers": {
+        "passed": false,
+        "errors": [
+          "missing_opposed_bar_contacts"
+        ],
+        "contact_allowed": true,
+        "hold_required": true,
+        "separation_required": false,
+        "grasp_point_error_m": 0.0,
+        "unexpected": {
+          "distance_m": 0.0007339392317551319,
+          "pair": [
+            "Lead/right_hand_index_0_link",
+            "Carton/carton"
+          ],
+          "collision": false,
+          "collision_pair": null,
+          "collision_distance_m": null
+        },
+        "bar_distances": [
+          {
+            "part": "Lead/right_hand_index_0_link",
+            "gap_m": 0.002491293119595729
+          },
+          {
+            "part": "Lead/right_hand_index_1_link",
+            "gap_m": 0.0009173154427448247
+          },
+          {
+            "part": "Lead/right_hand_middle_0_link",
+            "gap_m": 0.005491765080518366
+          },
+          {
+            "part": "Lead/right_hand_middle_1_link",
+            "gap_m": 0.003485553823056051
+          },
+          {
+            "part": "Lead/right_hand_thumb_0_link",
+            "gap_m": 0.035841722231065826
+          },
+          {
+            "part": "Lead/right_hand_thumb_1_link",
+            "gap_m": 0.0026934185359429705
+          },
+          {
+            "part": "Lead/right_hand_thumb_2_link",
+            "gap_m": 0.007020028503055165
+          },
+          {
+            "part": "Lead/right_hand_palm_link",
+            "gap_m": 0.01566463107961311
+          }
+        ],
+        "pad_contacts": [],
+        "opposing_contacts": null,
+        "excessive_pad_depths": []
+      },
+      "realized": {
+        "arm_and_fingers_joint_angle_rad": {
+          "right_shoulder_pitch_joint": -0.13903078216427361,
+          "right_shoulder_roll_joint": 0.8826440802091059,
+          "right_shoulder_yaw_joint": 0.055918591899886884,
+          "right_elbow_joint": -1.000537521784671,
+          "right_wrist_roll_joint": -1.8377750473213155,
+          "right_wrist_pitch_joint": 0.7627174490301696,
+          "right_wrist_yaw_joint": 0.44181279315943583,
+          "right_hand_index_0_joint": 0.9396222913943233,
+          "right_hand_index_1_joint": 1.4503170045933915,
+          "right_hand_middle_0_joint": 0.13007911856204035,
+          "right_hand_middle_1_joint": 1.6817467704016607,
+          "right_hand_thumb_0_joint": 0.45928926080636795,
+          "right_hand_thumb_1_joint": -0.8948664446139067,
+          "right_hand_thumb_2_joint": -1.5363482394285253
+        },
+        "nominal_handle_center_in_wrist_m": [
+          0.11340082167050267,
+          0.053721668808722825,
+          0.0027623707083016744
+        ],
+        "wrist_xyz_m": [
+          7.500263677917406,
+          -9.811298812771314,
+          0.913283183182701
+        ],
+        "wrist_axes_in_root": [
+          [
+            0.6217213431936095,
+            0.5922521091375917,
+            0.5125426914551243
+          ],
+          [
+            -0.7309938386825787,
+            0.6737563586052073,
+            0.10816825191124393
+          ],
+          [
+            -0.2812660224247913,
+            -0.44191606072238615,
+            0.8518213507795956
+          ]
+        ],
+        "wrist_target_xyz_error_m": 4.1304506356362715e-08,
+        "wrist_target_orientation_error_deg": 1.8864502629844694e-06,
+        "kinematic": {
+          "passed": false,
+          "errors": [
+            "missing_opposed_bar_contacts"
+          ],
+          "contact_allowed": true,
+          "hold_required": true,
+          "separation_required": false,
+          "grasp_point_error_m": 3.737411008493658e-08,
+          "unexpected": {
+            "distance_m": 0.0007339458231009344,
+            "pair": [
+              "Lead/right_hand_index_0_link",
+              "Carton/carton"
+            ],
+            "collision": false,
+            "collision_pair": null,
+            "collision_distance_m": null
+          },
+          "bar_distances": [
+            {
+              "part": "Lead/right_hand_index_0_link",
+              "gap_m": 0.002491257909423385
+            },
+            {
+              "part": "Lead/right_hand_index_1_link",
+              "gap_m": 0.0009172838068553956
+            },
+            {
+              "part": "Lead/right_hand_middle_0_link",
+              "gap_m": 0.005491786919613024
+            },
+            {
+              "part": "Lead/right_hand_middle_1_link",
+              "gap_m": 0.003485586961553343
+            },
+            {
+              "part": "Lead/right_hand_thumb_0_link",
+              "gap_m": 0.03584171537579649
+            },
+            {
+              "part": "Lead/right_hand_thumb_1_link",
+              "gap_m": 0.002693424898636053
+            },
+            {
+              "part": "Lead/right_hand_thumb_2_link",
+              "gap_m": 0.007020034781766382
+            },
+            {
+              "part": "Lead/right_hand_palm_link",
+              "gap_m": 0.015665827525921446
+            }
+          ],
+          "pad_contacts": [],
+          "opposing_contacts": null,
+          "excessive_pad_depths": []
+        },
+        "triangle_check": {
+          "checked_aabb_intersecting_or_designated_pairs": 7,
+          "unexpected_triangle_intersections": [],
+          "designated_triangle_contacts": []
+        }
+      }
+    },
+    {
+      "search_vector": [
+        -0.1287362363165563,
+        -0.0015402109012452698,
+        0.054031712332192526,
+        0.06261609989701442,
+        -0.03577241036930894,
+        -0.5705877323602663,
+        0.8596645617264583,
+        1.5278906190935824,
+        0.7407388215545847,
+        1.2176302931876146,
+        0.8943381047850232,
+        -0.8591481105843726,
+        -1.1905491584231438
+      ],
+      "proxy_objective_m": 0.010171212735822721,
+      "free_wrist_and_fingers": {
+        "passed": false,
+        "errors": [
+          "missing_opposed_bar_contacts"
+        ],
+        "contact_allowed": true,
+        "hold_required": true,
+        "separation_required": false,
+        "grasp_point_error_m": 0.0,
+        "unexpected": {
+          "distance_m": 0.003161041123644247,
+          "pair": [
+            "Lead/right_hand_middle_1_link",
+            "Carton/Lead_right_strap"
+          ],
+          "collision": false,
+          "collision_pair": null,
+          "collision_distance_m": null
+        },
+        "bar_distances": [
+          {
+            "part": "Lead/right_hand_index_0_link",
+            "gap_m": 0.06312546188934733
+          },
+          {
+            "part": "Lead/right_hand_index_1_link",
+            "gap_m": 0.06399881353246699
+          },
+          {
+            "part": "Lead/right_hand_middle_0_link",
+            "gap_m": 0.006125458134252951
+          },
+          {
+            "part": "Lead/right_hand_middle_1_link",
+            "gap_m": 0.00923602384591004
+          },
+          {
+            "part": "Lead/right_hand_thumb_0_link",
+            "gap_m": 0.06149048580854391
+          },
+          {
+            "part": "Lead/right_hand_thumb_1_link",
+            "gap_m": 0.023604461606851545
+          },
+          {
+            "part": "Lead/right_hand_thumb_2_link",
+            "gap_m": 0.0017032090453954485
+          },
+          {
+            "part": "Lead/right_hand_palm_link",
+            "gap_m": 0.013506107172183908
+          }
+        ],
+        "pad_contacts": [
+          {
+            "axis": "X",
+            "side": -1,
+            "gap_m": 0.0017032090453954485,
+            "witness_on_bar_m_in_carton": [
+              -0.5515,
+              -0.21057273799836057,
+              -0.02897322813533174
+            ],
+            "normal_to_pad_in_carton": [
+              -1.0,
+              0.0,
+              -1.0185029727657661e-14
+            ],
+            "normal_alignment": 1.0,
+            "part": "Lead/right_hand_thumb_2_link",
+            "group": "thumb_or_palm"
+          }
+        ],
+        "opposing_contacts": null,
+        "excessive_pad_depths": []
+      },
+      "realized": null
+    },
+    {
+      "search_vector": [
+        -0.12475888160676994,
+        0.02402209858086466,
+        0.05724649949316304,
+        -1.2705726917432165,
+        -0.1376335912989031,
+        -0.6254925882174108,
+        0.7806772785109684,
+        1.3203854784514495,
+        0.683386091944328,
+        1.4941344016552942,
+        0.3722150827386713,
+        -0.8807348336432484,
+        -0.3400700377795616
+      ],
+      "proxy_objective_m": 0.01198910323776518,
+      "free_wrist_and_fingers": {
+        "passed": false,
+        "errors": [
+          "missing_opposed_bar_contacts"
+        ],
+        "contact_allowed": true,
+        "hold_required": true,
+        "separation_required": false,
+        "grasp_point_error_m": 0.0,
+        "unexpected": {
+          "distance_m": 0.0003001054662242374,
+          "pair": [
+            "Lead/right_hand_thumb_2_link",
+            "Carton/Lead_right_handle"
+          ],
+          "collision": false,
+          "collision_pair": null,
+          "collision_distance_m": null
+        },
+        "bar_distances": [
+          {
+            "part": "Lead/right_hand_index_0_link",
+            "gap_m": 0.03808879778845456
+          },
+          {
+            "part": "Lead/right_hand_index_1_link",
+            "gap_m": 0.0037220227498381735
+          },
+          {
+            "part": "Lead/right_hand_middle_0_link",
+            "gap_m": 0.03162405637776862
+          },
+          {
+            "part": "Lead/right_hand_middle_1_link",
+            "gap_m": 0.004211915117107058
+          },
+          {
+            "part": "Lead/right_hand_thumb_0_link",
+            "gap_m": 0.0598046456866701
+          },
+          {
+            "part": "Lead/right_hand_thumb_1_link",
+            "gap_m": 0.022389870575486148
+          },
+          {
+            "part": "Lead/right_hand_thumb_2_link",
+            "gap_m": 0.0003001054662242374
+          },
+          {
+            "part": "Lead/right_hand_palm_link",
+            "gap_m": 0.055410905938154995
+          }
+        ],
+        "pad_contacts": [],
+        "opposing_contacts": null,
+        "excessive_pad_depths": []
+      },
+      "realized": null
+    },
+    {
+      "search_vector": [
+        -0.1345491864562311,
+        0.028779077236801554,
+        0.022948041291140624,
+        -0.46738896188253837,
+        -0.2625369497883997,
+        -0.327662885275133,
+        0.5248191570306476,
+        1.6565871220256303,
+        0.7552524846095188,
+        1.1145358516526265,
+        0.9966620879473753,
+        -0.06793818763690021,
+        -1.152060661806783
+      ],
+      "proxy_objective_m": 0.012431148368063059,
+      "free_wrist_and_fingers": {
+        "passed": false,
+        "errors": [
+          "unexpected_package_intersection",
+          "missing_opposed_bar_contacts"
+        ],
+        "contact_allowed": true,
+        "hold_required": true,
+        "separation_required": false,
+        "grasp_point_error_m": 0.0,
+        "unexpected": {
+          "distance_m": -0.0002972141799315839,
+          "pair": [
+            "Lead/right_hand_middle_0_link",
+            "Carton/Lead_right_handle"
+          ],
+          "collision": true,
+          "collision_pair": [
+            "Lead/right_hand_middle_0_link",
+            "Carton/Lead_right_handle"
+          ],
+          "collision_distance_m": -0.0002972141799315839
+        },
+        "bar_distances": [
+          {
+            "part": "Lead/right_hand_index_0_link",
+            "gap_m": 0.05284438108980354
+          },
+          {
+            "part": "Lead/right_hand_index_1_link",
+            "gap_m": 0.03732739664743802
+          },
+          {
+            "part": "Lead/right_hand_middle_0_link",
+            "gap_m": -0.0002972141799315839
+          },
+          {
+            "part": "Lead/right_hand_middle_1_link",
+            "gap_m": 0.0064167389657909905
+          },
+          {
+            "part": "Lead/right_hand_thumb_0_link",
+            "gap_m": 0.04981074046191101
+          },
+          {
+            "part": "Lead/right_hand_thumb_1_link",
+            "gap_m": 0.029425028091241267
+          },
+          {
+            "part": "Lead/right_hand_thumb_2_link",
+            "gap_m": 0.0070921544627533355
+          },
+          {
+            "part": "Lead/right_hand_palm_link",
+            "gap_m": 0.0108783881814064
+          }
+        ],
+        "pad_contacts": [],
+        "opposing_contacts": null,
+        "excessive_pad_depths": []
+      },
+      "realized": null
+    },
+    {
+      "search_vector": [
+        -0.12924615692160646,
+        0.04437414699450005,
+        0.03998030776588181,
+        -0.37805849344355125,
+        -0.1657653722591382,
+        -0.5520270917835367,
+        0.6399728230480818,
+        1.4610724650834512,
+        0.2226792086332272,
+        1.5933906232366706,
+        0.886154343256941,
+        0.028907540841145773,
+        -1.421097092968386
+      ],
+      "proxy_objective_m": 0.012897176863087303,
+      "free_wrist_and_fingers": {
+        "passed": false,
+        "errors": [
+          "missing_opposed_bar_contacts"
+        ],
+        "contact_allowed": true,
+        "hold_required": true,
+        "separation_required": false,
+        "grasp_point_error_m": 0.0,
+        "unexpected": {
+          "distance_m": 0.00329611295123422,
+          "pair": [
+            "Lead/right_hand_middle_1_link",
+            "Carton/Lead_right_strap"
+          ],
+          "collision": false,
+          "collision_pair": null,
+          "collision_distance_m": null
+        },
+        "bar_distances": [
+          {
+            "part": "Lead/right_hand_index_0_link",
+            "gap_m": 0.056912339678429506
+          },
+          {
+            "part": "Lead/right_hand_index_1_link",
+            "gap_m": 0.04652034328981321
+          },
+          {
+            "part": "Lead/right_hand_middle_0_link",
+            "gap_m": 0.010085714776855931
+          },
+          {
+            "part": "Lead/right_hand_middle_1_link",
+            "gap_m": 0.0072517528752912746
+          },
+          {
+            "part": "Lead/right_hand_thumb_0_link",
+            "gap_m": 0.053955012980035126
+          },
+          {
+            "part": "Lead/right_hand_thumb_1_link",
+            "gap_m": 0.029949559412990125
+          },
+          {
+            "part": "Lead/right_hand_thumb_2_link",
+            "gap_m": 0.0005931778483809769
+          },
+          {
+            "part": "Lead/right_hand_palm_link",
+            "gap_m": 0.019756705221072066
+          }
+        ],
+        "pad_contacts": [
+          {
+            "axis": "X",
+            "side": -1,
+            "gap_m": 0.0005931778483809769,
+            "witness_on_bar_m_in_carton": [
+              -0.5515,
+              -0.1354334821599913,
+              -0.03528616438287944
+            ],
+            "normal_to_pad_in_carton": [
+              -1.0,
+              0.0,
+              1.5207179600014013e-13
+            ],
+            "normal_alignment": 1.0,
+            "part": "Lead/right_hand_thumb_2_link",
+            "group": "thumb_or_palm"
+          }
+        ],
+        "opposing_contacts": null,
+        "excessive_pad_depths": []
+      },
+      "realized": null
+    },
+    {
+      "search_vector": [
+        -0.1231576701938332,
+        0.06908037694838633,
+        0.023498365374242356,
+        -0.4096910536160188,
+        0.08990840026570225,
+        -0.7356990005073295,
+        0.462644315538009,
+        1.7068329429446636,
+        0.36472583560419014,
+        1.6822335899098142,
+        -0.06513997894820397,
+        0.37617031787336175,
+        -1.615910673118759
+      ],
+      "proxy_objective_m": 0.013478108456239823,
+      "free_wrist_and_fingers": {
+        "passed": false,
+        "errors": [
+          "unexpected_package_intersection",
+          "missing_opposed_bar_contacts"
+        ],
+        "contact_allowed": true,
+        "hold_required": true,
+        "separation_required": false,
+        "grasp_point_error_m": 0.0,
+        "unexpected": {
+          "distance_m": -0.000972232930142429,
+          "pair": [
+            "Lead/right_hand_middle_0_link",
+            "Carton/Lead_right_handle"
+          ],
+          "collision": true,
+          "collision_pair": [
+            "Lead/right_hand_middle_0_link",
+            "Carton/Lead_right_handle"
+          ],
+          "collision_distance_m": -0.000972232930142429
+        },
+        "bar_distances": [
+          {
+            "part": "Lead/right_hand_index_0_link",
+            "gap_m": 0.004140010112815186
+          },
+          {
+            "part": "Lead/right_hand_index_1_link",
+            "gap_m": 0.0002726434711335661
+          },
+          {
+            "part": "Lead/right_hand_middle_0_link",
+            "gap_m": -0.000972232930142429
+          },
+          {
+            "part": "Lead/right_hand_middle_1_link",
+            "gap_m": 0.00040924938804500546
+          },
+          {
+            "part": "Lead/right_hand_thumb_0_link",
+            "gap_m": 0.04560193770013745
+          },
+          {
+            "part": "Lead/right_hand_thumb_1_link",
+            "gap_m": 0.03545145173610063
+          },
+          {
+            "part": "Lead/right_hand_thumb_2_link",
+            "gap_m": 0.001025121888755835
+          },
+          {
+            "part": "Lead/right_hand_palm_link",
+            "gap_m": 0.018686331374657184
+          }
+        ],
+        "pad_contacts": [],
+        "opposing_contacts": null,
+        "excessive_pad_depths": []
+      },
+      "realized": null
+    },
+    {
+      "search_vector": [
+        -0.12384235249233735,
+        0.04841373704760333,
+        0.02051462839238297,
+        -0.131426036457383,
+        0.15569991816875622,
+        -0.5932744631439235,
+        0.6420574914303087,
+        1.4358096698428606,
+        1.0818708725747181,
+        1.1918520757253919,
+        -0.11783688830120391,
+        -0.9020844674642448,
+        -1.6637740636955631
+      ],
+      "proxy_objective_m": 0.01351610262028165,
+      "free_wrist_and_fingers": {
+        "passed": false,
+        "errors": [
+          "unexpected_package_intersection",
+          "missing_opposed_bar_contacts"
+        ],
+        "contact_allowed": true,
+        "hold_required": true,
+        "separation_required": false,
+        "grasp_point_error_m": 0.0,
+        "unexpected": {
+          "distance_m": -0.0009830343737949187,
+          "pair": [
+            "Lead/right_hand_index_0_link",
+            "Carton/Lead_right_handle"
+          ],
+          "collision": true,
+          "collision_pair": [
+            "Lead/right_hand_index_0_link",
+            "Carton/Lead_right_handle"
+          ],
+          "collision_distance_m": -0.0009830343737949187
+        },
+        "bar_distances": [
+          {
+            "part": "Lead/right_hand_index_0_link",
+            "gap_m": -0.0009830343737949187
+          },
+          {
+            "part": "Lead/right_hand_index_1_link",
+            "gap_m": 0.0074310576332489164
+          },
+          {
+            "part": "Lead/right_hand_middle_0_link",
+            "gap_m": 0.011193974180054947
+          },
+          {
+            "part": "Lead/right_hand_middle_1_link",
+            "gap_m": 0.012969743189363399
+          },
+          {
+            "part": "Lead/right_hand_thumb_0_link",
+            "gap_m": 0.042536796198134275
+          },
+          {
+            "part": "Lead/right_hand_thumb_1_link",
+            "gap_m": 0.0020914445380357805
+          },
+          {
+            "part": "Lead/right_hand_thumb_2_link",
+            "gap_m": 0.0028018449964842818
+          },
+          {
+            "part": "Lead/right_hand_palm_link",
+            "gap_m": 0.008263434165872961
+          }
+        ],
+        "pad_contacts": [],
+        "opposing_contacts": null,
+        "excessive_pad_depths": []
+      },
+      "realized": null
+    },
+    {
+      "search_vector": [
+        -0.1364485026836657,
+        0.06759502513414563,
+        0.006378854566595045,
+        2.929727979035887,
+        0.08839086969286354,
+        -0.3185973915843891,
+        0.14159177174536042,
+        0.9785828345854894,
+        1.2813564051296786,
+        1.1028167343102833,
+        0.04406341513225007,
+        -0.3817325778235847,
+        -1.3219569451944735
+      ],
+      "proxy_objective_m": 0.013955770794382765,
+      "free_wrist_and_fingers": {
+        "passed": false,
+        "errors": [
+          "missing_opposed_bar_contacts"
+        ],
+        "contact_allowed": true,
+        "hold_required": true,
+        "separation_required": false,
+        "grasp_point_error_m": 0.0,
+        "unexpected": {
+          "distance_m": 0.004493162579392362,
+          "pair": [
+            "Lead/right_hand_index_0_link",
+            "Carton/Lead_right_strap"
+          ],
+          "collision": false,
+          "collision_pair": null,
+          "collision_distance_m": null
+        },
+        "bar_distances": [
+          {
+            "part": "Lead/right_hand_index_0_link",
+            "gap_m": 0.007620449121798228
+          },
+          {
+            "part": "Lead/right_hand_index_1_link",
+            "gap_m": 0.009790798166368136
+          },
+          {
+            "part": "Lead/right_hand_middle_0_link",
+            "gap_m": 0.005275886265796536
+          },
+          {
+            "part": "Lead/right_hand_middle_1_link",
+            "gap_m": 0.012681236515149456
+          },
+          {
+            "part": "Lead/right_hand_thumb_0_link",
+            "gap_m": 0.055843983525430525
+          },
+          {
+            "part": "Lead/right_hand_thumb_1_link",
+            "gap_m": 0.05615906371564902
+          },
+          {
+            "part": "Lead/right_hand_thumb_2_link",
+            "gap_m": 0.019810073272317767
+          },
+          {
+            "part": "Lead/right_hand_palm_link",
+            "gap_m": 0.0046980359107226585
+          }
+        ],
+        "pad_contacts": [],
+        "opposing_contacts": null,
+        "excessive_pad_depths": []
+      },
+      "realized": null
+    },
+    {
+      "search_vector": [
+        -0.13856568228400024,
+        0.010972180915871502,
+        0.0008833895787166158,
+        -0.08823961018883265,
+        -0.036924966612987664,
+        0.2529292432848276,
+        0.17245097579294977,
+        1.2256507407761772,
+        0.08481620674106483,
+        1.2039812225195332,
+        0.8143361077483112,
+        -0.24079929078558124,
+        -0.4168360195136412
+      ],
+      "proxy_objective_m": 0.014811593813776272,
+      "free_wrist_and_fingers": {
+        "passed": false,
+        "errors": [
+          "missing_opposed_bar_contacts"
+        ],
+        "contact_allowed": true,
+        "hold_required": true,
+        "separation_required": false,
+        "grasp_point_error_m": 0.0,
+        "unexpected": {
+          "distance_m": 0.0006220838191159928,
+          "pair": [
+            "Lead/right_hand_middle_0_link",
+            "Carton/carton"
+          ],
+          "collision": false,
+          "collision_pair": null,
+          "collision_distance_m": null
+        },
+        "bar_distances": [
+          {
+            "part": "Lead/right_hand_index_0_link",
+            "gap_m": 0.008653492060918805
+          },
+          {
+            "part": "Lead/right_hand_index_1_link",
+            "gap_m": 0.01105846683836609
+          },
+          {
+            "part": "Lead/right_hand_middle_0_link",
+            "gap_m": 0.0013262808870877262
+          },
+          {
+            "part": "Lead/right_hand_middle_1_link",
+            "gap_m": 0.009888636367429881
+          },
+          {
+            "part": "Lead/right_hand_thumb_0_link",
+            "gap_m": 0.054014590988127775
+          },
+          {
+            "part": "Lead/right_hand_thumb_1_link",
+            "gap_m": 0.05829499337017362
+          },
+          {
+            "part": "Lead/right_hand_thumb_2_link",
+            "gap_m": 0.069367265993364
+          },
+          {
+            "part": "Lead/right_hand_palm_link",
+            "gap_m": 0.006413110441573848
+          }
+        ],
+        "pad_contacts": [],
+        "opposing_contacts": null,
+        "excessive_pad_depths": []
+      },
+      "realized": null
+    }
+  ]
+}

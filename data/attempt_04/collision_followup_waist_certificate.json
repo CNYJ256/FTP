@@ -1,0 +1,374 @@
+{
+  "motion": "D:/repos/isaac/data/attempt_04/grasp_followup_course.npz",
+  "base_placement_proof": "D:/repos/isaac/data/attempt_04/collision_followup_dual.json",
+  "motion_samples": 5463,
+  "yaw_roll_rad": [
+    0.0,
+    0.0
+  ],
+  "pitch_range_rad": [
+    0.0,
+    0.16
+  ],
+  "pitch_circumradius_m": 0.48659799099057655,
+  "numerical_allowance_m": 1e-06,
+  "base_pose_solid_gap_lower_bound_m": 0.0005040171699309126,
+  "source": "The initial capped meshes separate as solids. Their boundary triangles remain separated throughout connected pure-pitch intervals by a rotation-motion bound. Solid containment or intersection cannot change along that interval without a boundary crossing.",
+  "scope": "Offline capped mesh proxy only for waist-yaw against torso. All other pairs use the original rules.",
+  "pitch_cells": [
+    {
+      "pitch_interval_rad": [
+        0.0,
+        0.005
+      ],
+      "center_pitch_rad": 0.0025,
+      "capped_surface_gap_at_center_m": 0.0024674532754219787,
+      "maximum_excursion_m": 0.001216494660680899,
+      "conservative_gap_lower_bound_m": 0.0012499586147410799,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.005,
+        0.01
+      ],
+      "center_pitch_rad": 0.0075,
+      "capped_surface_gap_at_center_m": 0.0024676478002609403,
+      "maximum_excursion_m": 0.001216494660680899,
+      "conservative_gap_lower_bound_m": 0.0012501531395800415,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.01,
+        0.015
+      ],
+      "center_pitch_rad": 0.0125,
+      "capped_surface_gap_at_center_m": 0.0024680913886311884,
+      "maximum_excursion_m": 0.0012164946606808987,
+      "conservative_gap_lower_bound_m": 0.0012505967279502898,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.015,
+        0.02
+      ],
+      "center_pitch_rad": 0.0175,
+      "capped_surface_gap_at_center_m": 0.002469381876426824,
+      "maximum_excursion_m": 0.0012164946606808991,
+      "conservative_gap_lower_bound_m": 0.001251887215745925,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.02,
+        0.025
+      ],
+      "center_pitch_rad": 0.0225,
+      "capped_surface_gap_at_center_m": 0.002471687323244977,
+      "maximum_excursion_m": 0.0012164946606808991,
+      "conservative_gap_lower_bound_m": 0.001254192662564078,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.025,
+        0.03
+      ],
+      "center_pitch_rad": 0.0275,
+      "capped_surface_gap_at_center_m": 0.002474895107714351,
+      "maximum_excursion_m": 0.0012164946606808983,
+      "conservative_gap_lower_bound_m": 0.0012574004470334527,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.03,
+        0.035
+      ],
+      "center_pitch_rad": 0.0325,
+      "capped_surface_gap_at_center_m": 0.0024783970247418533,
+      "maximum_excursion_m": 0.0012164946606809,
+      "conservative_gap_lower_bound_m": 0.0012609023640609534,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.035,
+        0.04
+      ],
+      "center_pitch_rad": 0.037500000000000006,
+      "capped_surface_gap_at_center_m": 0.00248209971836493,
+      "maximum_excursion_m": 0.0012164946606808983,
+      "conservative_gap_lower_bound_m": 0.0012646050576840316,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.04,
+        0.045
+      ],
+      "center_pitch_rad": 0.042499999999999996,
+      "capped_surface_gap_at_center_m": 0.002486002621345906,
+      "maximum_excursion_m": 0.0012164946606808983,
+      "conservative_gap_lower_bound_m": 0.0012685079606650077,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.045,
+        0.05
+      ],
+      "center_pitch_rad": 0.0475,
+      "capped_surface_gap_at_center_m": 0.0024839298868301407,
+      "maximum_excursion_m": 0.0012164946606809,
+      "conservative_gap_lower_bound_m": 0.0012664352261492408,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.05,
+        0.055
+      ],
+      "center_pitch_rad": 0.052500000000000005,
+      "capped_surface_gap_at_center_m": 0.0024810036038097156,
+      "maximum_excursion_m": 0.0012164946606808983,
+      "conservative_gap_lower_bound_m": 0.0012635089431288174,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.055,
+        0.06
+      ],
+      "center_pitch_rad": 0.057499999999999996,
+      "capped_surface_gap_at_center_m": 0.0024778328719491922,
+      "maximum_excursion_m": 0.0012164946606808983,
+      "conservative_gap_lower_bound_m": 0.001260338211268294,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.06,
+        0.065
+      ],
+      "center_pitch_rad": 0.0625,
+      "capped_surface_gap_at_center_m": 0.002474418054481954,
+      "maximum_excursion_m": 0.0012164946606809,
+      "conservative_gap_lower_bound_m": 0.0012569233938010541,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.065,
+        0.07
+      ],
+      "center_pitch_rad": 0.0675,
+      "capped_surface_gap_at_center_m": 0.0024707595446383144,
+      "maximum_excursion_m": 0.0012164946606809,
+      "conservative_gap_lower_bound_m": 0.0012532648839574145,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.07,
+        0.07500000000000001
+      ],
+      "center_pitch_rad": 0.07250000000000001,
+      "capped_surface_gap_at_center_m": 0.0024668577660745187,
+      "maximum_excursion_m": 0.0012164946606809,
+      "conservative_gap_lower_bound_m": 0.0012493631053936188,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.07500000000000001,
+        0.08
+      ],
+      "center_pitch_rad": 0.07750000000000001,
+      "capped_surface_gap_at_center_m": 0.002462713173337941,
+      "maximum_excursion_m": 0.0012164946606808967,
+      "conservative_gap_lower_bound_m": 0.0012452185126570442,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.08,
+        0.08499999999999999
+      ],
+      "center_pitch_rad": 0.08249999999999999,
+      "capped_surface_gap_at_center_m": 0.0024583262523696914,
+      "maximum_excursion_m": 0.0012164946606808967,
+      "conservative_gap_lower_bound_m": 0.0012408315916887947,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.08499999999999999,
+        0.09
+      ],
+      "center_pitch_rad": 0.0875,
+      "capped_surface_gap_at_center_m": 0.0024536975210458635,
+      "maximum_excursion_m": 0.0012164946606809,
+      "conservative_gap_lower_bound_m": 0.0012362028603649636,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.09,
+        0.095
+      ],
+      "center_pitch_rad": 0.0925,
+      "capped_surface_gap_at_center_m": 0.0024488273650936144,
+      "maximum_excursion_m": 0.0012164946606809,
+      "conservative_gap_lower_bound_m": 0.0012313327044127145,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.095,
+        0.1
+      ],
+      "center_pitch_rad": 0.0975,
+      "capped_surface_gap_at_center_m": 0.0024431389044964977,
+      "maximum_excursion_m": 0.0012164946606809,
+      "conservative_gap_lower_bound_m": 0.0012256442438155978,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.1,
+        0.10500000000000001
+      ],
+      "center_pitch_rad": 0.10250000000000001,
+      "capped_surface_gap_at_center_m": 0.0024361660499588145,
+      "maximum_excursion_m": 0.0012164946606809,
+      "conservative_gap_lower_bound_m": 0.0012186713892779145,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.10500000000000001,
+        0.11
+      ],
+      "center_pitch_rad": 0.10750000000000001,
+      "capped_surface_gap_at_center_m": 0.0024280154423442788,
+      "maximum_excursion_m": 0.0012164946606808967,
+      "conservative_gap_lower_bound_m": 0.0012105207816633821,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.11,
+        0.11499999999999999
+      ],
+      "center_pitch_rad": 0.11249999999999999,
+      "capped_surface_gap_at_center_m": 0.0024187900051234963,
+      "maximum_excursion_m": 0.0012164946606808967,
+      "conservative_gap_lower_bound_m": 0.0012012953444425997,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.11499999999999999,
+        0.12
+      ],
+      "center_pitch_rad": 0.1175,
+      "capped_surface_gap_at_center_m": 0.002408588394419401,
+      "maximum_excursion_m": 0.0012164946606809,
+      "conservative_gap_lower_bound_m": 0.001191093733738501,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.12,
+        0.125
+      ],
+      "center_pitch_rad": 0.1225,
+      "capped_surface_gap_at_center_m": 0.002397504589821701,
+      "maximum_excursion_m": 0.0012164946606809,
+      "conservative_gap_lower_bound_m": 0.001180009929140801,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.125,
+        0.13
+      ],
+      "center_pitch_rad": 0.1275,
+      "capped_surface_gap_at_center_m": 0.002385627611022981,
+      "maximum_excursion_m": 0.0012164946606809,
+      "conservative_gap_lower_bound_m": 0.001168132950342081,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.13,
+        0.135
+      ],
+      "center_pitch_rad": 0.1325,
+      "capped_surface_gap_at_center_m": 0.002373041344735436,
+      "maximum_excursion_m": 0.0012164946606809,
+      "conservative_gap_lower_bound_m": 0.0011555466840545362,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.135,
+        0.14
+      ],
+      "center_pitch_rad": 0.1375,
+      "capped_surface_gap_at_center_m": 0.0023598244664177494,
+      "maximum_excursion_m": 0.0012164946606809,
+      "conservative_gap_lower_bound_m": 0.0011423298057368495,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.14,
+        0.14500000000000002
+      ],
+      "center_pitch_rad": 0.14250000000000002,
+      "capped_surface_gap_at_center_m": 0.0023460504419165074,
+      "maximum_excursion_m": 0.0012164946606809,
+      "conservative_gap_lower_bound_m": 0.0011285557812356075,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.14500000000000002,
+        0.15000000000000002
+      ],
+      "center_pitch_rad": 0.14750000000000002,
+      "capped_surface_gap_at_center_m": 0.0023317875950617083,
+      "maximum_excursion_m": 0.0012164946606809,
+      "conservative_gap_lower_bound_m": 0.0011142929343808084,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.15000000000000002,
+        0.15500000000000003
+      ],
+      "center_pitch_rad": 0.15250000000000002,
+      "capped_surface_gap_at_center_m": 0.002317099228426997,
+      "maximum_excursion_m": 0.0012164946606809,
+      "conservative_gap_lower_bound_m": 0.001099604567746097,
+      "certified": true
+    },
+    {
+      "pitch_interval_rad": [
+        0.15500000000000003,
+        0.16
+      ],
+      "center_pitch_rad": 0.15750000000000003,
+      "capped_surface_gap_at_center_m": 0.002302043785769709,
+      "maximum_excursion_m": 0.0012164946606808933,
+      "conservative_gap_lower_bound_m": 0.0010845491250888158,
+      "certified": true
+    }
+  ],
+  "continuous_range_certified": true,
+  "minimum_continuous_gap_lower_bound_m": 0.0010845491250888158
+}

@@ -1,0 +1,1993 @@
+{
+  "root_drop_m": 0.003,
+  "tolerance_m": 0.0001,
+  "neighbors_per_joint": 27,
+  "random_seeds_per_arm_pose": 56,
+  "scope": "Fixed wrist pose and finger angles. Sample the feasible inverse kinematic branches with random starts and solutions constrained at each of five arm-angle coordinates. The shoulder/arm clearance excludes unaffected fixed pairs such as the torso and waist.",
+  "poses": {
+    "1.86": {
+      "Lead": {
+        "left": {
+          "pair_count": 655,
+          "sampled_valid_ik_branches": 54,
+          "baseline": {
+            "distance": {
+              "distance_m": -0.07298854161967504,
+              "pair": [
+                "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+                "Lead/left_shoulder_yaw_link@PhysX"
+              ],
+              "collision": true,
+              "collision_pair": [
+                "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+                "Lead/left_shoulder_yaw_link@PhysX"
+              ],
+              "collision_distance_m": -0.07298854161967504
+            },
+            "angle_by_name_rad": {
+              "left_shoulder_pitch_joint": 0.04729875495339904,
+              "left_shoulder_roll_joint": -0.4986369675163555,
+              "left_shoulder_yaw_joint": 0.7973000956966247,
+              "left_elbow_joint": -0.36151098459618364,
+              "left_wrist_roll_joint": 1.7235269495420813,
+              "left_wrist_pitch_joint": -0.741730348163433,
+              "left_wrist_yaw_joint": 1.4209774546988563
+            },
+            "grip_marker_error_m": 8.550133635955588e-06,
+            "wrist_rotation_frobenius_error": 7.786527321990615e-05
+          },
+          "best": {
+            "distance": {
+              "distance_m": 0.0036010217226565178,
+              "pair": [
+                "Lead/left_wrist_roll_link@PhysX",
+                "Lead/left_wrist_yaw_link@PhysX"
+              ],
+              "collision": false,
+              "collision_pair": null,
+              "collision_distance_m": null
+            },
+            "angle_by_name_rad": {
+              "left_shoulder_pitch_joint": 0.31032006742695184,
+              "left_shoulder_roll_joint": 0.045476658325880694,
+              "left_shoulder_yaw_joint": 0.04778152163022108,
+              "left_elbow_joint": -0.3324751762518969,
+              "left_wrist_roll_joint": 1.3620329101469848,
+              "left_wrist_pitch_joint": 0.019353249915559603,
+              "left_wrist_yaw_joint": 1.461714795486991
+            },
+            "grip_marker_error_m": 5.137167324839437e-11,
+            "wrist_rotation_frobenius_error": 5.465645111222459e-10
+          },
+          "feasible_candidate_count": 13,
+          "candidates": [
+            {
+              "distance": {
+                "distance_m": 0.0036010217226565178,
+                "pair": [
+                  "Lead/left_wrist_roll_link@PhysX",
+                  "Lead/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.31032006742695184,
+                "left_shoulder_roll_joint": 0.045476658325880694,
+                "left_shoulder_yaw_joint": 0.04778152163022108,
+                "left_elbow_joint": -0.3324751762518969,
+                "left_wrist_roll_joint": 1.3620329101469848,
+                "left_wrist_pitch_joint": 0.019353249915559603,
+                "left_wrist_yaw_joint": 1.461714795486991
+              },
+              "grip_marker_error_m": 5.137167324839437e-11,
+              "wrist_rotation_frobenius_error": 5.465645111222459e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0033892908251223425,
+                "pair": [
+                  "Lead/left_wrist_roll_link@PhysX",
+                  "Lead/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.30963899895124336,
+                "left_shoulder_roll_joint": 0.03628839177879008,
+                "left_shoulder_yaw_joint": 0.05693559292285074,
+                "left_elbow_joint": -0.3321341230029337,
+                "left_wrist_roll_joint": 1.367835739332866,
+                "left_wrist_pitch_joint": 0.008057469229682186,
+                "left_wrist_yaw_joint": 1.4595202931093205
+              },
+              "grip_marker_error_m": 5.488380304888745e-11,
+              "wrist_rotation_frobenius_error": 5.417913178416766e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.003356126245616806,
+                "pair": [
+                  "Lead/left_wrist_roll_link@PhysX",
+                  "Lead/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.30993685676639326,
+                "left_shoulder_roll_joint": 0.04017396018923654,
+                "left_shoulder_yaw_joint": 0.053059504836350996,
+                "left_elbow_joint": -0.33227556378699574,
+                "left_wrist_roll_joint": 1.365384407258449,
+                "left_wrist_pitch_joint": 0.012837196002049243,
+                "left_wrist_yaw_joint": 1.4604424672249863
+              },
+              "grip_marker_error_m": 5.496127381150498e-11,
+              "wrist_rotation_frobenius_error": 5.425523870987178e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.003092730934326532,
+                "pair": [
+                  "Lead/left_wrist_roll_link@PhysX",
+                  "Lead/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.31181846598442337,
+                "left_shoulder_roll_joint": 0.07155656907738513,
+                "left_shoulder_yaw_joint": 0.022008233902465233,
+                "left_elbow_joint": -0.333567422039141,
+                "left_wrist_roll_joint": 1.3454387919916053,
+                "left_wrist_pitch_joint": 0.05128797104113526,
+                "left_wrist_yaw_joint": 1.468207491548522
+              },
+              "grip_marker_error_m": 5.1270032689616826e-11,
+              "wrist_rotation_frobenius_error": 5.48307507422834e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0029082433927063093,
+                "pair": [
+                  "Lead/left_wrist_roll_link@PhysX",
+                  "Lead/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.31260376126124195,
+                "left_shoulder_roll_joint": 0.09405122572134701,
+                "left_shoulder_yaw_joint": 4.3283042228605905e-11,
+                "left_elbow_joint": -0.33465699380808617,
+                "left_wrist_roll_joint": 1.330962057953132,
+                "left_wrist_pitch_joint": 0.07868851629267638,
+                "left_wrist_yaw_joint": 1.4741279942787897
+              },
+              "grip_marker_error_m": 4.966915604136117e-11,
+              "wrist_rotation_frobenius_error": 5.504245816021287e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.002098099975423969,
+                "pair": [
+                  "Lead/left_wrist_roll_link@PhysX",
+                  "Lead/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.3111989513101177,
+                "left_shoulder_roll_joint": 0.1839691493839784,
+                "left_shoulder_yaw_joint": -0.08647288580602158,
+                "left_elbow_joint": -0.3403872144251609,
+                "left_wrist_roll_joint": 1.2711780997249444,
+                "left_wrist_pitch_joint": 0.18701086918791168,
+                "left_wrist_yaw_joint": 1.5009504884680271
+              },
+              "grip_marker_error_m": 1.8138071959730214e-10,
+              "wrist_rotation_frobenius_error": 7.252351050158342e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.001674370721033223,
+                "pair": [
+                  "Lead/left_wrist_roll_link@PhysX",
+                  "Lead/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.3083976795916347,
+                "left_shoulder_roll_joint": 0.22269795711339793,
+                "left_shoulder_yaw_joint": -0.12325198727584397,
+                "left_elbow_joint": -0.34354615232162417,
+                "left_wrist_roll_joint": 1.2442518279648516,
+                "left_wrist_pitch_joint": 0.23312375188182424,
+                "left_wrist_yaw_joint": 1.5141896937829
+              },
+              "grip_marker_error_m": 5.399021374257461e-11,
+              "wrist_rotation_frobenius_error": 5.391499513092037e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0015080474744841106,
+                "pair": [
+                  "Lead/left_wrist_roll_link@PhysX",
+                  "Lead/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.30694279760249416,
+                "left_shoulder_roll_joint": 0.23785893126118993,
+                "left_shoulder_yaw_joint": -0.13761345266045993,
+                "left_elbow_joint": -0.3448991648562298,
+                "left_wrist_roll_joint": 1.2334787550723765,
+                "left_wrist_pitch_joint": 0.2510920296122561,
+                "left_wrist_yaw_joint": 1.5196735897943883
+              },
+              "grip_marker_error_m": 5.3888777322294924e-11,
+              "wrist_rotation_frobenius_error": 5.766285266081317e-10
+            }
+          ]
+        },
+        "right": {
+          "pair_count": 655,
+          "sampled_valid_ik_branches": 52,
+          "baseline": {
+            "distance": {
+              "distance_m": -0.07293502523071964,
+              "pair": [
+                "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+                "Lead/right_shoulder_yaw_link@PhysX"
+              ],
+              "collision": true,
+              "collision_pair": [
+                "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+                "Lead/right_shoulder_yaw_link@PhysX"
+              ],
+              "collision_distance_m": -0.07293502523071964
+            },
+            "angle_by_name_rad": {
+              "right_shoulder_pitch_joint": 0.04720360599934806,
+              "right_shoulder_roll_joint": 0.4986545452965387,
+              "right_shoulder_yaw_joint": -0.7974755605784771,
+              "right_elbow_joint": -0.3615032579791233,
+              "right_wrist_roll_joint": -1.7235359411369326,
+              "right_wrist_pitch_joint": -0.7418569794821996,
+              "right_wrist_yaw_joint": -1.4209631968149379
+            },
+            "grip_marker_error_m": 8.99272186428511e-06,
+            "wrist_rotation_frobenius_error": 8.161287212464512e-05
+          },
+          "best": {
+            "distance": {
+              "distance_m": 0.0036856482010510145,
+              "pair": [
+                "Lead/right_wrist_roll_link@PhysX",
+                "Lead/right_wrist_yaw_link@PhysX"
+              ],
+              "collision": false,
+              "collision_pair": null,
+              "collision_distance_m": null
+            },
+            "angle_by_name_rad": {
+              "right_shoulder_pitch_joint": 0.309631438795806,
+              "right_shoulder_roll_joint": -0.03628839177879157,
+              "right_shoulder_yaw_joint": -0.057003592526913324,
+              "right_elbow_joint": -0.3321217235239425,
+              "right_wrist_roll_joint": -1.3678146188070834,
+              "right_wrist_pitch_joint": 0.00799503431380422,
+              "right_wrist_yaw_joint": -1.4595126266462968
+            },
+            "grip_marker_error_m": 5.49028403473764e-11,
+            "wrist_rotation_frobenius_error": 5.419773187970877e-10
+          },
+          "feasible_candidate_count": 15,
+          "candidates": [
+            {
+              "distance": {
+                "distance_m": 0.0036856482010510145,
+                "pair": [
+                  "Lead/right_wrist_roll_link@PhysX",
+                  "Lead/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.309631438795806,
+                "right_shoulder_roll_joint": -0.03628839177879157,
+                "right_shoulder_yaw_joint": -0.057003592526913324,
+                "right_elbow_joint": -0.3321217235239425,
+                "right_wrist_roll_joint": -1.3678146188070834,
+                "right_wrist_pitch_joint": 0.00799503431380422,
+                "right_wrist_yaw_joint": -1.4595126266462968
+              },
+              "grip_marker_error_m": 5.49028403473764e-11,
+              "wrist_rotation_frobenius_error": 5.419773187970877e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0033553520157216044,
+                "pair": [
+                  "Lead/right_wrist_roll_link@PhysX",
+                  "Lead/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.3099270431727905,
+                "right_shoulder_roll_joint": -0.04014049867046392,
+                "right_shoulder_yaw_joint": -0.053160750102276964,
+                "right_elbow_joint": -0.33226193095190937,
+                "right_wrist_roll_joint": -1.3653844062831386,
+                "right_wrist_pitch_joint": 0.012733619431592465,
+                "right_wrist_yaw_joint": -1.46042690345576
+              },
+              "grip_marker_error_m": 1.845186781060773e-10,
+              "wrist_rotation_frobenius_error": 9.153757026028009e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0033195259031162613,
+                "pair": [
+                  "Lead/right_wrist_roll_link@PhysX",
+                  "Lead/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.3102342224404298,
+                "right_shoulder_roll_joint": -0.044355258840037756,
+                "right_shoulder_yaw_joint": -0.04896436651456295,
+                "right_elbow_joint": -0.3324199341070666,
+                "right_wrist_roll_joint": -1.3627211401006902,
+                "right_wrist_pitch_joint": 0.0179134801788988,
+                "right_wrist_yaw_joint": -1.4614368951073073
+              },
+              "grip_marker_error_m": 5.5058888651640065e-11,
+              "wrist_rotation_frobenius_error": 5.435171282113483e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.002906687439281415,
+                "pair": [
+                  "Lead/right_wrist_roll_link@PhysX",
+                  "Lead/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.31260156397370714,
+                "right_shoulder_roll_joint": -0.09411968694605348,
+                "right_shoulder_yaw_joint": -1.5298197626298923e-14,
+                "right_elbow_joint": -0.33464813928859066,
+                "right_wrist_roll_joint": -1.3308965877626093,
+                "right_wrist_pitch_joint": 0.07870913964180452,
+                "right_wrist_yaw_joint": -1.4741399709121452
+              },
+              "grip_marker_error_m": 5.566910901983439e-11,
+              "wrist_rotation_frobenius_error": 5.495628861614947e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.002827793910194186,
+                "pair": [
+                  "Lead/right_wrist_roll_link@PhysX",
+                  "Lead/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.3127981575156489,
+                "right_shoulder_roll_joint": -0.10385592580156366,
+                "right_shoulder_yaw_joint": 0.009469430808976479,
+                "right_elbow_joint": -0.33516232274272145,
+                "right_wrist_roll_joint": -1.32457833868604,
+                "right_wrist_pitch_joint": 0.09052902664717824,
+                "right_wrist_yaw_joint": -1.4767973477769163
+              },
+              "grip_marker_error_m": 5.5664689380806435e-11,
+              "wrist_rotation_frobenius_error": 5.500663526919625e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.00241215708996267,
+                "pair": [
+                  "Lead/right_wrist_roll_link@PhysX",
+                  "Lead/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.3124255501726664,
+                "right_shoulder_roll_joint": -0.1552842185682379,
+                "right_shoulder_yaw_joint": 0.05902695237134311,
+                "right_elbow_joint": -0.33830586433300347,
+                "right_wrist_roll_joint": -1.2906057225454501,
+                "right_wrist_pitch_joint": 0.1525899488023768,
+                "right_wrist_yaw_joint": -1.4918164678708594
+              },
+              "grip_marker_error_m": 5.5625118876377114e-11,
+              "wrist_rotation_frobenius_error": 5.491134447741571e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0020971196241869367,
+                "pair": [
+                  "Lead/right_wrist_roll_link@PhysX",
+                  "Lead/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.3112006142991489,
+                "right_shoulder_roll_joint": -0.1839691494923369,
+                "right_shoulder_yaw_joint": 0.08640730013333989,
+                "right_elbow_joint": -0.3403747927091197,
+                "right_wrist_roll_joint": -1.2711572073909647,
+                "right_wrist_pitch_joint": 0.18694746047490352,
+                "right_wrist_yaw_joint": -1.5009455437582278
+              },
+              "grip_marker_error_m": 1.457001722629995e-10,
+              "wrist_rotation_frobenius_error": 7.384004112512353e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0015228721705918562,
+                "pair": [
+                  "Lead/right_wrist_roll_link@PhysX",
+                  "Lead/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.30709364777564924,
+                "right_shoulder_roll_joint": -0.23642775417784206,
+                "right_shoulder_yaw_joint": 0.13619287328293195,
+                "right_elbow_joint": -0.3447561004574173,
+                "right_wrist_roll_joint": -1.2344811732648182,
+                "right_wrist_pitch_joint": 0.2493335893155145,
+                "right_wrist_yaw_joint": -1.5191442011985001
+              },
+              "grip_marker_error_m": 5.404138822505518e-11,
+              "wrist_rotation_frobenius_error": 5.829582797489622e-10
+            }
+          ]
+        },
+        "combined_self_geometry": {
+          "distance_m": -0.019086911105657293,
+          "pair": [
+            "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "Lead/waist_yaw_link"
+          ],
+          "collision": true,
+          "collision_pair": [
+            "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "Lead/waist_yaw_link"
+          ],
+          "collision_distance_m": -0.019086911105657293
+        }
+      },
+      "Follow": {
+        "left": {
+          "pair_count": 655,
+          "sampled_valid_ik_branches": 54,
+          "baseline": {
+            "distance": {
+              "distance_m": -0.07298897972592248,
+              "pair": [
+                "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+                "Follow/left_shoulder_yaw_link@PhysX"
+              ],
+              "collision": true,
+              "collision_pair": [
+                "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+                "Follow/left_shoulder_yaw_link@PhysX"
+              ],
+              "collision_distance_m": -0.07298897972592248
+            },
+            "angle_by_name_rad": {
+              "left_shoulder_pitch_joint": 0.04729472287579561,
+              "left_shoulder_roll_joint": -0.49864000220806554,
+              "left_shoulder_yaw_joint": 0.7973073114875141,
+              "left_elbow_joint": -0.3615115998189564,
+              "left_wrist_roll_joint": 1.723529709153255,
+              "left_wrist_pitch_joint": -0.7417359177094298,
+              "left_wrist_yaw_joint": 1.4209780610686604
+            },
+            "grip_marker_error_m": 8.542444096931305e-06,
+            "wrist_rotation_frobenius_error": 7.780025456352912e-05
+          },
+          "best": {
+            "distance": {
+              "distance_m": 0.0033892910109875633,
+              "pair": [
+                "Follow/left_wrist_roll_link@PhysX",
+                "Follow/left_wrist_yaw_link@PhysX"
+              ],
+              "collision": false,
+              "collision_pair": null,
+              "collision_distance_m": null
+            },
+            "angle_by_name_rad": {
+              "left_shoulder_pitch_joint": 0.3096389989512337,
+              "left_shoulder_roll_joint": 0.03628839177879004,
+              "left_shoulder_yaw_joint": 0.05693559292285212,
+              "left_elbow_joint": -0.33213412300292783,
+              "left_wrist_roll_joint": 1.3678357393328668,
+              "left_wrist_pitch_joint": 0.008057469229683551,
+              "left_wrist_yaw_joint": 1.4595202931093172
+            },
+            "grip_marker_error_m": 5.488376227559878e-11,
+            "wrist_rotation_frobenius_error": 5.417913769592573e-10
+          },
+          "feasible_candidate_count": 13,
+          "candidates": [
+            {
+              "distance": {
+                "distance_m": 0.0033892910109875633,
+                "pair": [
+                  "Follow/left_wrist_roll_link@PhysX",
+                  "Follow/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.3096389989512337,
+                "left_shoulder_roll_joint": 0.03628839177879004,
+                "left_shoulder_yaw_joint": 0.05693559292285212,
+                "left_elbow_joint": -0.33213412300292783,
+                "left_wrist_roll_joint": 1.3678357393328668,
+                "left_wrist_pitch_joint": 0.008057469229683551,
+                "left_wrist_yaw_joint": 1.4595202931093172
+              },
+              "grip_marker_error_m": 5.488376227559878e-11,
+              "wrist_rotation_frobenius_error": 5.417913769592573e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0033561264315875765,
+                "pair": [
+                  "Follow/left_wrist_roll_link@PhysX",
+                  "Follow/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.3099368567663841,
+                "left_shoulder_roll_joint": 0.040173960189237995,
+                "left_shoulder_yaw_joint": 0.053059504836350656,
+                "left_elbow_joint": -0.33227556378699064,
+                "left_wrist_roll_joint": 1.365384407258449,
+                "left_wrist_pitch_joint": 0.012837196002052605,
+                "left_wrist_yaw_joint": 1.460442467224983
+              },
+              "grip_marker_error_m": 5.496121952864869e-11,
+              "wrist_rotation_frobenius_error": 5.425523253084714e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.003311072231658216,
+                "pair": [
+                  "Follow/left_wrist_roll_link@PhysX",
+                  "Follow/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.31032007252071303,
+                "left_shoulder_roll_joint": 0.045476731362825686,
+                "left_shoulder_yaw_joint": 0.04778144902561555,
+                "left_elbow_joint": -0.3324751790536471,
+                "left_wrist_roll_joint": 1.3620328639353887,
+                "left_wrist_pitch_joint": 0.01935333961025875,
+                "left_wrist_yaw_joint": 1.461714813121693
+              },
+              "grip_marker_error_m": 5.137826729933253e-11,
+              "wrist_rotation_frobenius_error": 5.465617676550707e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.003092731585634951,
+                "pair": [
+                  "Follow/left_wrist_roll_link@PhysX",
+                  "Follow/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.3118184634432576,
+                "left_shoulder_roll_joint": 0.0715565129417517,
+                "left_shoulder_yaw_joint": 0.022008289066923925,
+                "left_elbow_joint": -0.33356741949064583,
+                "left_wrist_roll_joint": 1.3454388279200096,
+                "left_wrist_pitch_joint": 0.051287902499821625,
+                "left_wrist_yaw_joint": 1.4682074771479185
+              },
+              "grip_marker_error_m": 5.128593818759286e-11,
+              "wrist_rotation_frobenius_error": 5.483086515160956e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.002908243579975808,
+                "pair": [
+                  "Follow/left_wrist_roll_link@PhysX",
+                  "Follow/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.3126037612612633,
+                "left_shoulder_roll_joint": 0.09405122572138498,
+                "left_shoulder_yaw_joint": 4.328406535991465e-11,
+                "left_elbow_joint": -0.33465699380814806,
+                "left_wrist_roll_joint": 1.330962057953105,
+                "left_wrist_pitch_joint": 0.07868851629270449,
+                "left_wrist_yaw_joint": 1.4741279942787324
+              },
+              "grip_marker_error_m": 4.967243389749233e-11,
+              "wrist_rotation_frobenius_error": 5.504265995725215e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.002098100159322387,
+                "pair": [
+                  "Follow/left_wrist_roll_link@PhysX",
+                  "Follow/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.3111989513101499,
+                "left_shoulder_roll_joint": 0.18396914938398112,
+                "left_shoulder_yaw_joint": -0.08647288580606645,
+                "left_elbow_joint": -0.3403872144251638,
+                "left_wrist_roll_joint": 1.2711780997249218,
+                "left_wrist_pitch_joint": 0.187010869187938,
+                "left_wrist_yaw_joint": 1.5009504884680787
+              },
+              "grip_marker_error_m": 1.813745180530155e-10,
+              "wrist_rotation_frobenius_error": 7.252245784187919e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0016743713440360054,
+                "pair": [
+                  "Follow/left_wrist_roll_link@PhysX",
+                  "Follow/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.308397683168585,
+                "left_shoulder_roll_joint": 0.2226979170596292,
+                "left_shoulder_yaw_joint": -0.12325194931532212,
+                "left_elbow_joint": -0.34354614883448037,
+                "left_wrist_roll_joint": 1.244251856245113,
+                "left_wrist_pitch_joint": 0.23312370435059881,
+                "left_wrist_yaw_joint": 1.514189679524476
+              },
+              "grip_marker_error_m": 5.398111066426677e-11,
+              "wrist_rotation_frobenius_error": 5.391514530130632e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0015080801419043366,
+                "pair": [
+                  "Follow/left_wrist_roll_link@PhysX",
+                  "Follow/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.30694310093790594,
+                "left_shoulder_roll_joint": 0.23785597550198878,
+                "left_shoulder_yaw_joint": -0.13761065397145025,
+                "left_elbow_joint": -0.34489889460985773,
+                "left_wrist_roll_joint": 1.2334808689976604,
+                "left_wrist_pitch_joint": 0.2510885310362118,
+                "left_wrist_yaw_joint": 1.51967250355443
+              },
+              "grip_marker_error_m": 5.383266533304351e-11,
+              "wrist_rotation_frobenius_error": 5.766224129345618e-10
+            }
+          ]
+        },
+        "right": {
+          "pair_count": 655,
+          "sampled_valid_ik_branches": 52,
+          "baseline": {
+            "distance": {
+              "distance_m": -0.07293474055032115,
+              "pair": [
+                "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+                "Follow/right_shoulder_yaw_link@PhysX"
+              ],
+              "collision": true,
+              "collision_pair": [
+                "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+                "Follow/right_shoulder_yaw_link@PhysX"
+              ],
+              "collision_distance_m": -0.07293474055032115
+            },
+            "angle_by_name_rad": {
+              "right_shoulder_pitch_joint": 0.04720621984130402,
+              "right_shoulder_roll_joint": 0.49865256585730644,
+              "right_shoulder_yaw_joint": -0.7974708749046945,
+              "right_elbow_joint": -0.361502859299937,
+              "right_wrist_roll_joint": -1.7235341477887471,
+              "right_wrist_pitch_joint": -0.7418533561698084,
+              "right_wrist_yaw_joint": -1.420962806580084
+            },
+            "grip_marker_error_m": 8.995449886467846e-06,
+            "wrist_rotation_frobenius_error": 8.163579635391817e-05
+          },
+          "best": {
+            "distance": {
+              "distance_m": 0.0033882278525218497,
+              "pair": [
+                "Follow/right_wrist_roll_link@PhysX",
+                "Follow/right_wrist_yaw_link@PhysX"
+              ],
+              "collision": false,
+              "collision_pair": null,
+              "collision_distance_m": null
+            },
+            "angle_by_name_rad": {
+              "right_shoulder_pitch_joint": 0.30963143879579685,
+              "right_shoulder_roll_joint": -0.03628839177879156,
+              "right_shoulder_yaw_joint": -0.05700359252691476,
+              "right_elbow_joint": -0.3321217235239375,
+              "right_wrist_roll_joint": -1.3678146188070843,
+              "right_wrist_pitch_joint": 0.007995034313805606,
+              "right_wrist_yaw_joint": -1.4595126266462932
+            },
+            "grip_marker_error_m": 5.4902898767074475e-11,
+            "wrist_rotation_frobenius_error": 5.41977276474037e-10
+          },
+          "feasible_candidate_count": 15,
+          "candidates": [
+            {
+              "distance": {
+                "distance_m": 0.0033882278525218497,
+                "pair": [
+                  "Follow/right_wrist_roll_link@PhysX",
+                  "Follow/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.30963143879579685,
+                "right_shoulder_roll_joint": -0.03628839177879156,
+                "right_shoulder_yaw_joint": -0.05700359252691476,
+                "right_elbow_joint": -0.3321217235239375,
+                "right_wrist_roll_joint": -1.3678146188070843,
+                "right_wrist_pitch_joint": 0.007995034313805606,
+                "right_wrist_yaw_joint": -1.4595126266462932
+              },
+              "grip_marker_error_m": 5.4902898767074475e-11,
+              "wrist_rotation_frobenius_error": 5.41977276474037e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0033553522017058302,
+                "pair": [
+                  "Follow/right_wrist_roll_link@PhysX",
+                  "Follow/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.3099270431730967,
+                "right_shoulder_roll_joint": -0.04014049867064492,
+                "right_shoulder_yaw_joint": -0.05316075010205988,
+                "right_elbow_joint": -0.3322619309525261,
+                "right_wrist_roll_joint": -1.3653844062830882,
+                "right_wrist_pitch_joint": 0.012733619432041599,
+                "right_wrist_yaw_joint": -1.4604269034555644
+              },
+              "grip_marker_error_m": 1.8448049873744533e-10,
+              "wrist_rotation_frobenius_error": 9.15409991728764e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0033195257967037,
+                "pair": [
+                  "Follow/right_wrist_roll_link@PhysX",
+                  "Follow/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.310234224884349,
+                "right_shoulder_roll_joint": -0.04435529332326636,
+                "right_shoulder_yaw_joint": -0.048964332216368166,
+                "right_elbow_joint": -0.332419935419409,
+                "right_wrist_roll_joint": -1.3627211182925396,
+                "right_wrist_pitch_joint": 0.01791352253762673,
+                "right_wrist_yaw_joint": -1.4614369034119186
+              },
+              "grip_marker_error_m": 5.505889433983092e-11,
+              "wrist_rotation_frobenius_error": 5.435171785334146e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0029066876265620616,
+                "pair": [
+                  "Follow/right_wrist_roll_link@PhysX",
+                  "Follow/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.31260156397369815,
+                "right_shoulder_roll_joint": -0.09411968694605427,
+                "right_shoulder_yaw_joint": -1.5305903300087055e-14,
+                "right_elbow_joint": -0.33464813928858655,
+                "right_wrist_roll_joint": -1.3308965877626096,
+                "right_wrist_pitch_joint": 0.07870913964180741,
+                "right_wrist_yaw_joint": -1.4741399709121412
+              },
+              "grip_marker_error_m": 5.5669093070842694e-11,
+              "wrist_rotation_frobenius_error": 5.495628963761312e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0028277939009108775,
+                "pair": [
+                  "Follow/right_wrist_roll_link@PhysX",
+                  "Follow/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.3127981579000872,
+                "right_shoulder_roll_joint": -0.10385595016298163,
+                "right_shoulder_yaw_joint": 0.009469454463386547,
+                "right_elbow_joint": -0.3351623240613804,
+                "right_wrist_roll_joint": -1.3245783228353367,
+                "right_wrist_pitch_joint": 0.09052905619303277,
+                "right_wrist_yaw_joint": -1.4767973544983137
+              },
+              "grip_marker_error_m": 5.566690580505967e-11,
+              "wrist_rotation_frobenius_error": 5.500664258405253e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0024118439387569145,
+                "pair": [
+                  "Follow/right_wrist_roll_link@PhysX",
+                  "Follow/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.31242555246009984,
+                "right_shoulder_roll_joint": -0.15528414252815417,
+                "right_shoulder_yaw_joint": 0.059026879581894745,
+                "right_elbow_joint": -0.338305859150188,
+                "right_wrist_roll_joint": -1.290605773591768,
+                "right_wrist_pitch_joint": 0.15258985748747964,
+                "right_wrist_yaw_joint": -1.4918164444045332
+              },
+              "grip_marker_error_m": 5.562578626301284e-11,
+              "wrist_rotation_frobenius_error": 5.491133881945076e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0020971198081012115,
+                "pair": [
+                  "Follow/right_wrist_roll_link@PhysX",
+                  "Follow/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.31120061429890516,
+                "right_shoulder_roll_joint": -0.1839691494923211,
+                "right_shoulder_yaw_joint": 0.08640730013360522,
+                "right_elbow_joint": -0.34037479270911547,
+                "right_wrist_roll_joint": -1.2711572073911117,
+                "right_wrist_pitch_joint": 0.1869474604752013,
+                "right_wrist_yaw_joint": -1.5009455437581476
+              },
+              "grip_marker_error_m": 1.4572319698809113e-10,
+              "wrist_rotation_frobenius_error": 7.383368622211458e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.001522873355833168,
+                "pair": [
+                  "Follow/right_wrist_roll_link@PhysX",
+                  "Follow/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.30709365700701535,
+                "right_shoulder_roll_joint": -0.2364276630501948,
+                "right_shoulder_yaw_joint": 0.136192786991632,
+                "right_elbow_joint": -0.34475609216310804,
+                "right_wrist_roll_joint": -1.234481238356708,
+                "right_wrist_pitch_joint": 0.24933348142794431,
+                "right_wrist_yaw_joint": -1.5191441678083395
+              },
+              "grip_marker_error_m": 5.3977286225271254e-11,
+              "wrist_rotation_frobenius_error": 5.829727638390529e-10
+            }
+          ]
+        },
+        "combined_self_geometry": {
+          "distance_m": -0.019086911105657297,
+          "pair": [
+            "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "Follow/waist_yaw_link"
+          ],
+          "collision": true,
+          "collision_pair": [
+            "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "Follow/waist_yaw_link"
+          ],
+          "collision_distance_m": -0.019086911105657297
+        }
+      }
+    },
+    "2.95": {
+      "Lead": {
+        "left": {
+          "pair_count": 655,
+          "sampled_valid_ik_branches": 55,
+          "baseline": {
+            "distance": {
+              "distance_m": -0.06849539228263907,
+              "pair": [
+                "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+                "Lead/left_shoulder_yaw_link@PhysX"
+              ],
+              "collision": true,
+              "collision_pair": [
+                "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+                "Lead/left_shoulder_yaw_link@PhysX"
+              ],
+              "collision_distance_m": -0.06849539228263907
+            },
+            "angle_by_name_rad": {
+              "left_shoulder_pitch_joint": 0.019212836044250534,
+              "left_shoulder_roll_joint": -0.472609081655077,
+              "left_shoulder_yaw_joint": 0.7926136814873302,
+              "left_elbow_joint": -0.2649147258837438,
+              "left_wrist_roll_joint": 1.8076475147672313,
+              "left_wrist_pitch_joint": -0.6859229947278663,
+              "left_wrist_yaw_joint": 1.3601975572502027
+            },
+            "grip_marker_error_m": 3.709742051681287e-07,
+            "wrist_rotation_frobenius_error": 2.9736285880503122e-06
+          },
+          "best": {
+            "distance": {
+              "distance_m": 0.006101695646948235,
+              "pair": [
+                "Lead/left_wrist_roll_link@PhysX",
+                "Lead/left_wrist_yaw_link@PhysX"
+              ],
+              "collision": false,
+              "collision_pair": null,
+              "collision_distance_m": null
+            },
+            "angle_by_name_rad": {
+              "left_shoulder_pitch_joint": 0.2639796431011658,
+              "left_shoulder_roll_joint": 0.036288391778763376,
+              "left_shoulder_yaw_joint": 0.056267610130089955,
+              "left_elbow_joint": -0.22523698937630127,
+              "left_wrist_roll_joint": 1.3945781727817481,
+              "left_wrist_pitch_joint": 0.02678605663596492,
+              "left_wrist_yaw_joint": 1.3654938790226017
+            },
+            "grip_marker_error_m": 3.111029602290413e-11,
+            "wrist_rotation_frobenius_error": 3.2659193146507316e-10
+          },
+          "feasible_candidate_count": 19,
+          "candidates": [
+            {
+              "distance": {
+                "distance_m": 0.006101695646948235,
+                "pair": [
+                  "Lead/left_wrist_roll_link@PhysX",
+                  "Lead/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.2639796431011658,
+                "left_shoulder_roll_joint": 0.036288391778763376,
+                "left_shoulder_yaw_joint": 0.056267610130089955,
+                "left_elbow_joint": -0.22523698937630127,
+                "left_wrist_roll_joint": 1.3945781727817481,
+                "left_wrist_pitch_joint": 0.02678605663596492,
+                "left_wrist_yaw_joint": 1.3654938790226017
+              },
+              "grip_marker_error_m": 3.111029602290413e-11,
+              "wrist_rotation_frobenius_error": 3.2659193146507316e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0058371025981422365,
+                "pair": [
+                  "Lead/left_wrist_roll_link@PhysX",
+                  "Lead/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.2660742878675062,
+                "left_shoulder_roll_joint": 0.07515178051528604,
+                "left_shoulder_yaw_joint": 0.014810782929398355,
+                "left_elbow_joint": -0.22645994335019898,
+                "left_wrist_roll_joint": 1.3653844052693422,
+                "left_wrist_pitch_joint": 0.0746686451883357,
+                "left_wrist_yaw_joint": 1.374180948997981
+              },
+              "grip_marker_error_m": 2.913854098956301e-10,
+              "wrist_rotation_frobenius_error": 1.1234549183871896e-09
+            },
+            {
+              "distance": {
+                "distance_m": 0.005743798657945922,
+                "pair": [
+                  "Lead/left_wrist_roll_link@PhysX",
+                  "Lead/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.26645926413189547,
+                "left_shoulder_roll_joint": 0.08918354078346413,
+                "left_shoulder_yaw_joint": 6.192302697551396e-11,
+                "left_elbow_joint": -0.22701949824926176,
+                "left_wrist_roll_joint": 1.3547391560994142,
+                "left_wrist_pitch_joint": 0.09185390478447017,
+                "left_wrist_yaw_joint": 1.3775763807704213
+              },
+              "grip_marker_error_m": 4.645322783259207e-11,
+              "wrist_rotation_frobenius_error": 3.2626022860342637e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.005532567540638532,
+                "pair": [
+                  "Lead/left_wrist_roll_link@PhysX",
+                  "Lead/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.26661342297984447,
+                "left_shoulder_roll_joint": 0.12145406651758064,
+                "left_shoulder_yaw_joint": -0.03380217114503185,
+                "left_elbow_joint": -0.2285436937322776,
+                "left_wrist_roll_joint": 1.3300019233188858,
+                "left_wrist_pitch_joint": 0.13118269501485388,
+                "left_wrist_yaw_joint": 1.3859222152101354
+              },
+              "grip_marker_error_m": 3.048884447613369e-11,
+              "wrist_rotation_frobenius_error": 3.215258694741833e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.005013625919857934,
+                "pair": [
+                  "Lead/left_wrist_roll_link@PhysX",
+                  "Lead/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.2643011886257699,
+                "left_shoulder_roll_joint": 0.18054003964870052,
+                "left_shoulder_yaw_joint": -0.09498939260411589,
+                "left_elbow_joint": -0.23219633655318495,
+                "left_wrist_roll_joint": 1.2835816621476288,
+                "left_wrist_pitch_joint": 0.2025361996431167,
+                "left_wrist_yaw_joint": 1.4032331215659697
+              },
+              "grip_marker_error_m": 3.720086766802266e-11,
+              "wrist_rotation_frobenius_error": 3.2734041968323035e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.004980682523341218,
+                "pair": [
+                  "Lead/left_wrist_roll_link@PhysX",
+                  "Lead/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.26406498617337165,
+                "left_shoulder_roll_joint": 0.1839691491337376,
+                "left_shoulder_yaw_joint": -0.09852056829306766,
+                "left_elbow_joint": -0.23244285918057536,
+                "left_wrist_roll_joint": 1.2808351778520204,
+                "left_wrist_pitch_joint": 0.20665254620681284,
+                "left_wrist_yaw_joint": 1.4043221903348988
+              },
+              "grip_marker_error_m": 2.1146693135161797e-10,
+              "wrist_rotation_frobenius_error": 6.628761764809061e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.004739104734932288,
+                "pair": [
+                  "Lead/left_wrist_roll_link@PhysX",
+                  "Lead/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.2619950894599171,
+                "left_shoulder_roll_joint": 0.20908232217130476,
+                "left_shoulder_yaw_joint": -0.12433854758032874,
+                "left_elbow_joint": -0.2343651698673623,
+                "left_wrist_roll_joint": 1.260520843136786,
+                "left_wrist_pitch_joint": 0.23671913933781663,
+                "left_wrist_yaw_joint": 1.4125940737020812
+              },
+              "grip_marker_error_m": 3.166868625712805e-11,
+              "wrist_rotation_frobenius_error": 3.3046331596906995e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.004352213233143574,
+                "pair": [
+                  "Lead/left_wrist_roll_link@PhysX",
+                  "Lead/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.2574792520748666,
+                "left_shoulder_roll_joint": 0.24892993825284038,
+                "left_shoulder_yaw_joint": -0.16521504562147055,
+                "left_elbow_joint": -0.23784288001180684,
+                "left_wrist_roll_joint": 1.2274883665034038,
+                "left_wrist_pitch_joint": 0.2841447132061585,
+                "left_wrist_yaw_joint": 1.4268339150386868
+              },
+              "grip_marker_error_m": 3.200908777396321e-11,
+              "wrist_rotation_frobenius_error": 3.394543364735322e-10
+            }
+          ]
+        },
+        "right": {
+          "pair_count": 655,
+          "sampled_valid_ik_branches": 51,
+          "baseline": {
+            "distance": {
+              "distance_m": -0.06862168357171126,
+              "pair": [
+                "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+                "Lead/right_shoulder_yaw_link@PhysX"
+              ],
+              "collision": true,
+              "collision_pair": [
+                "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+                "Lead/right_shoulder_yaw_link@PhysX"
+              ],
+              "collision_distance_m": -0.06862168357171126
+            },
+            "angle_by_name_rad": {
+              "right_shoulder_pitch_joint": 0.01746726299563733,
+              "right_shoulder_roll_joint": 0.4739349350773573,
+              "right_shoulder_yaw_joint": -0.7958723613255608,
+              "right_elbow_joint": -0.26523011601080787,
+              "right_wrist_roll_joint": -1.8091501359713553,
+              "right_wrist_pitch_joint": -0.688389702273683,
+              "right_wrist_yaw_joint": -1.360623174150731
+            },
+            "grip_marker_error_m": 4.818967678214795e-08,
+            "wrist_rotation_frobenius_error": 4.176263984129896e-07
+          },
+          "best": {
+            "distance": {
+              "distance_m": 0.006100239642608529,
+              "pair": [
+                "Lead/right_wrist_roll_link@PhysX",
+                "Lead/right_wrist_yaw_link@PhysX"
+              ],
+              "collision": false,
+              "collision_pair": null,
+              "collision_distance_m": null
+            },
+            "angle_by_name_rad": {
+              "right_shoulder_pitch_joint": 0.26397259165091846,
+              "right_shoulder_roll_joint": -0.03628839162281269,
+              "right_shoulder_yaw_joint": -0.056334410084005734,
+              "right_elbow_joint": -0.22522532619428254,
+              "right_wrist_roll_joint": -1.3945641811518996,
+              "right_wrist_pitch_joint": 0.026722649646416158,
+              "right_wrist_yaw_joint": -1.36548749490687
+            },
+            "grip_marker_error_m": 9.046654835119712e-11,
+            "wrist_rotation_frobenius_error": 3.536052430261448e-10
+          },
+          "feasible_candidate_count": 21,
+          "candidates": [
+            {
+              "distance": {
+                "distance_m": 0.006100239642608529,
+                "pair": [
+                  "Lead/right_wrist_roll_link@PhysX",
+                  "Lead/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.26397259165091846,
+                "right_shoulder_roll_joint": -0.03628839162281269,
+                "right_shoulder_yaw_joint": -0.056334410084005734,
+                "right_elbow_joint": -0.22522532619428254,
+                "right_wrist_roll_joint": -1.3945641811518996,
+                "right_wrist_pitch_joint": 0.026722649646416158,
+                "right_wrist_yaw_joint": -1.36548749490687
+              },
+              "grip_marker_error_m": 9.046654835119712e-11,
+              "wrist_rotation_frobenius_error": 3.536052430261448e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.005835821636084638,
+                "pair": [
+                  "Lead/right_wrist_roll_link@PhysX",
+                  "Lead/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.2660690321565038,
+                "right_shoulder_roll_joint": -0.0751331843882985,
+                "right_shoulder_yaw_joint": -0.014896288424992823,
+                "right_elbow_joint": -0.22644751774043925,
+                "right_wrist_roll_joint": -1.3653844072433932,
+                "right_wrist_pitch_joint": 0.07458244629338032,
+                "right_wrist_yaw_joint": -1.3741706830526756
+              },
+              "grip_marker_error_m": 2.8670818764195026e-11,
+              "wrist_rotation_frobenius_error": 3.2276247856284536e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.005826187452001625,
+                "pair": [
+                  "Lead/right_wrist_roll_link@PhysX",
+                  "Lead/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.26611768463490554,
+                "right_shoulder_roll_joint": -0.07657506461263672,
+                "right_shoulder_yaw_joint": -0.013370800910710991,
+                "right_elbow_joint": -0.22650212321177174,
+                "right_wrist_roll_joint": -1.3642933401357933,
+                "right_wrist_pitch_joint": 0.07635081739418513,
+                "right_wrist_yaw_joint": -1.374513176586173
+              },
+              "grip_marker_error_m": 3.058428295632043e-11,
+              "wrist_rotation_frobenius_error": 3.223194925267779e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.005742001592296711,
+                "pair": [
+                  "Lead/right_wrist_roll_link@PhysX",
+                  "Lead/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.26645679446685494,
+                "right_shoulder_roll_joint": -0.08924577718842074,
+                "right_shoulder_yaw_joint": -1.3148904828806787e-13,
+                "right_elbow_joint": -0.22701036835810384,
+                "right_wrist_roll_joint": -1.354677734210846,
+                "right_wrist_pitch_joint": 0.09186659383654669,
+                "right_wrist_yaw_joint": -1.377586074922681
+              },
+              "grip_marker_error_m": 3.0532979774746814e-11,
+              "wrist_rotation_frobenius_error": 3.216712781769837e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.005400270272202803,
+                "pair": [
+                  "Lead/right_wrist_roll_link@PhysX",
+                  "Lead/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.2662395853074693,
+                "right_shoulder_roll_joint": -0.14022193325987967,
+                "right_shoulder_yaw_joint": 0.0532558013604726,
+                "right_elbow_joint": -0.22957074887322895,
+                "right_wrist_roll_joint": -1.3154155496937256,
+                "right_wrist_pitch_joint": 0.15387268103522275,
+                "right_wrist_yaw_joint": -1.391124365959167
+              },
+              "grip_marker_error_m": 3.055606661954429e-11,
+              "wrist_rotation_frobenius_error": 3.220863207806414e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.004979352580211295,
+                "pair": [
+                  "Lead/right_wrist_roll_link@PhysX",
+                  "Lead/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.2640669700960856,
+                "right_shoulder_roll_joint": -0.1839691499869539,
+                "right_shoulder_yaw_joint": 0.09845633509121847,
+                "right_elbow_joint": -0.23243088167611167,
+                "right_wrist_roll_joint": -1.2808214873192048,
+                "right_wrist_pitch_joint": 0.2065884454824944,
+                "right_wrist_yaw_joint": -1.4043175182044951
+              },
+              "grip_marker_error_m": 1.9924827638445372e-10,
+              "wrist_rotation_frobenius_error": 6.951739416221388e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.004937752254390713,
+                "pair": [
+                  "Lead/right_wrist_roll_link@PhysX",
+                  "Lead/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.2637530054496947,
+                "right_shoulder_roll_joint": -0.18829954745043606,
+                "right_shoulder_yaw_joint": 0.10291339693833777,
+                "right_elbow_joint": -0.232747644807916,
+                "right_wrist_roll_joint": -1.2773440607358004,
+                "right_wrist_pitch_joint": 0.21178290032006092,
+                "right_wrist_yaw_joint": -1.4057065819614005
+              },
+              "grip_marker_error_m": 4.667774706099782e-11,
+              "wrist_rotation_frobenius_error": 3.437327168763434e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.004183184539170808,
+                "pair": [
+                  "Lead/right_wrist_roll_link@PhysX",
+                  "Lead/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.25520508478700255,
+                "right_shoulder_roll_joint": -0.26519752909067484,
+                "right_shoulder_yaw_joint": 0.18183370067713317,
+                "right_elbow_joint": -0.2394037186275948,
+                "right_wrist_roll_joint": -1.2136750286741729,
+                "right_wrist_pitch_joint": 0.3033427940326887,
+                "right_wrist_yaw_joint": -1.4330572419957484
+              },
+              "grip_marker_error_m": 3.3166426397885156e-11,
+              "wrist_rotation_frobenius_error": 3.438375077426393e-10
+            }
+          ]
+        },
+        "combined_self_geometry": {
+          "distance_m": -0.01890797963832889,
+          "pair": [
+            "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "Lead/waist_yaw_link"
+          ],
+          "collision": true,
+          "collision_pair": [
+            "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "Lead/waist_yaw_link"
+          ],
+          "collision_distance_m": -0.01890797963832889
+        }
+      },
+      "Follow": {
+        "left": {
+          "pair_count": 655,
+          "sampled_valid_ik_branches": 55,
+          "baseline": {
+            "distance": {
+              "distance_m": -0.0684955896034099,
+              "pair": [
+                "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+                "Follow/left_shoulder_yaw_link@PhysX"
+              ],
+              "collision": true,
+              "collision_pair": [
+                "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+                "Follow/left_shoulder_yaw_link@PhysX"
+              ],
+              "collision_distance_m": -0.0684955896034099
+            },
+            "angle_by_name_rad": {
+              "left_shoulder_pitch_joint": 0.019211189817033295,
+              "left_shoulder_roll_joint": -0.4726103815377755,
+              "left_shoulder_yaw_joint": 0.7926167503657746,
+              "left_elbow_joint": -0.26491504302345054,
+              "left_wrist_roll_joint": 1.8076489814193955,
+              "left_wrist_pitch_joint": -0.6859253213778604,
+              "left_wrist_yaw_joint": 1.3601979825673418
+            },
+            "grip_marker_error_m": 3.6924244336716375e-07,
+            "wrist_rotation_frobenius_error": 2.9601335036289007e-06
+          },
+          "best": {
+            "distance": {
+              "distance_m": 0.006101695841630939,
+              "pair": [
+                "Follow/left_wrist_roll_link@PhysX",
+                "Follow/left_wrist_yaw_link@PhysX"
+              ],
+              "collision": false,
+              "collision_pair": null,
+              "collision_distance_m": null
+            },
+            "angle_by_name_rad": {
+              "left_shoulder_pitch_joint": 0.2639796431011598,
+              "left_shoulder_roll_joint": 0.03628839177876337,
+              "left_shoulder_yaw_joint": 0.056267610130092224,
+              "left_elbow_joint": -0.22523698937629608,
+              "left_wrist_roll_joint": 1.3945781727817483,
+              "left_wrist_pitch_joint": 0.026786056635964194,
+              "left_wrist_yaw_joint": 1.3654938790226012
+            },
+            "grip_marker_error_m": 3.1109842018521087e-11,
+            "wrist_rotation_frobenius_error": 3.265918921567517e-10
+          },
+          "feasible_candidate_count": 19,
+          "candidates": [
+            {
+              "distance": {
+                "distance_m": 0.006101695841630939,
+                "pair": [
+                  "Follow/left_wrist_roll_link@PhysX",
+                  "Follow/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.2639796431011598,
+                "left_shoulder_roll_joint": 0.03628839177876337,
+                "left_shoulder_yaw_joint": 0.056267610130092224,
+                "left_elbow_joint": -0.22523698937629608,
+                "left_wrist_roll_joint": 1.3945781727817483,
+                "left_wrist_pitch_joint": 0.026786056635964194,
+                "left_wrist_yaw_joint": 1.3654938790226012
+              },
+              "grip_marker_error_m": 3.1109842018521087e-11,
+              "wrist_rotation_frobenius_error": 3.265918921567517e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.005837102792488945,
+                "pair": [
+                  "Follow/left_wrist_roll_link@PhysX",
+                  "Follow/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.26607428786777315,
+                "left_shoulder_roll_joint": 0.07515178051501696,
+                "left_shoulder_yaw_joint": 0.014810782930611803,
+                "left_elbow_joint": -0.22645994335003314,
+                "left_wrist_roll_joint": 1.3653844052693587,
+                "left_wrist_pitch_joint": 0.07466864518708446,
+                "left_wrist_yaw_joint": 1.374180948998157
+              },
+              "grip_marker_error_m": 2.913621880333098e-10,
+              "wrist_rotation_frobenius_error": 1.1235142363096388e-09
+            },
+            {
+              "distance": {
+                "distance_m": 0.0057437988521096125,
+                "pair": [
+                  "Follow/left_wrist_roll_link@PhysX",
+                  "Follow/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.2664592641318816,
+                "left_shoulder_roll_joint": 0.08918354078345773,
+                "left_shoulder_yaw_joint": 6.192263609352572e-11,
+                "left_elbow_joint": -0.2270194982492585,
+                "left_wrist_roll_joint": 1.354739156099432,
+                "left_wrist_pitch_joint": 0.09185390478447919,
+                "left_wrist_yaw_joint": 1.3775763807704173
+              },
+              "grip_marker_error_m": 4.64547972103339e-11,
+              "wrist_rotation_frobenius_error": 3.2625972126775837e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.005532567895777184,
+                "pair": [
+                  "Follow/left_wrist_roll_link@PhysX",
+                  "Follow/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.26661342325041043,
+                "left_shoulder_roll_joint": 0.12145404161381684,
+                "left_shoulder_yaw_joint": -0.03380214518322842,
+                "left_elbow_joint": -0.22854369242822378,
+                "left_wrist_roll_joint": 1.3300019425594598,
+                "left_wrist_pitch_joint": 0.13118266476524912,
+                "left_wrist_yaw_joint": 1.385922208475347
+              },
+              "grip_marker_error_m": 3.048937524923199e-11,
+              "wrist_rotation_frobenius_error": 3.215258826246972e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.005013626084599299,
+                "pair": [
+                  "Follow/left_wrist_roll_link@PhysX",
+                  "Follow/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.264301188455373,
+                "left_shoulder_roll_joint": 0.18054004218480374,
+                "left_shoulder_yaw_joint": -0.09498939521633482,
+                "left_elbow_joint": -0.23219633673422757,
+                "left_wrist_roll_joint": 1.2835816601186958,
+                "left_wrist_pitch_joint": 0.20253620268845407,
+                "left_wrist_yaw_joint": 1.4032331223679002
+              },
+              "grip_marker_error_m": 3.717715339991928e-11,
+              "wrist_rotation_frobenius_error": 3.273452464131664e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0049806827123315064,
+                "pair": [
+                  "Follow/left_wrist_roll_link@PhysX",
+                  "Follow/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.26406498617347895,
+                "left_shoulder_roll_joint": 0.18396914913373855,
+                "left_shoulder_yaw_joint": -0.09852056829314944,
+                "left_elbow_joint": -0.23244285918066315,
+                "left_wrist_roll_joint": 1.2808351778520335,
+                "left_wrist_pitch_joint": 0.20665254620687604,
+                "left_wrist_yaw_joint": 1.404322190334971
+              },
+              "grip_marker_error_m": 2.1145397181088407e-10,
+              "wrist_rotation_frobenius_error": 6.628348406932132e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.004739104776834803,
+                "pair": [
+                  "Follow/left_wrist_roll_link@PhysX",
+                  "Follow/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.26199508802971916,
+                "left_shoulder_roll_joint": 0.20908233733061615,
+                "left_shoulder_yaw_joint": -0.12433856314640027,
+                "left_elbow_joint": -0.23436517109010516,
+                "left_wrist_roll_joint": 1.2605208307632747,
+                "left_wrist_pitch_joint": 0.2367191574453186,
+                "left_wrist_yaw_joint": 1.4125940788552225
+              },
+              "grip_marker_error_m": 3.167058274952879e-11,
+              "wrist_rotation_frobenius_error": 3.30463364358713e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.00435221318080722,
+                "pair": [
+                  "Follow/left_wrist_roll_link@PhysX",
+                  "Follow/left_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "left_shoulder_pitch_joint": 0.2574792488544365,
+                "left_shoulder_roll_joint": 0.24892996257890765,
+                "left_shoulder_yaw_joint": -0.16521507056492607,
+                "left_elbow_joint": -0.23784288229715617,
+                "left_wrist_roll_joint": 1.2274883460105006,
+                "left_wrist_pitch_joint": 0.28414474205444873,
+                "left_wrist_yaw_joint": 1.4268339241667694
+              },
+              "grip_marker_error_m": 3.2011790053401437e-11,
+              "wrist_rotation_frobenius_error": 3.3945430338181764e-10
+            }
+          ]
+        },
+        "right": {
+          "pair_count": 655,
+          "sampled_valid_ik_branches": 51,
+          "baseline": {
+            "distance": {
+              "distance_m": -0.06862150190332257,
+              "pair": [
+                "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+                "Follow/right_shoulder_yaw_link@PhysX"
+              ],
+              "collision": true,
+              "collision_pair": [
+                "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+                "Follow/right_shoulder_yaw_link@PhysX"
+              ],
+              "collision_distance_m": -0.06862150190332257
+            },
+            "angle_by_name_rad": {
+              "right_shoulder_pitch_joint": 0.017468816008429772,
+              "right_shoulder_roll_joint": 0.47393371063897777,
+              "right_shoulder_yaw_joint": -0.7958694675361341,
+              "right_elbow_joint": -0.2652298168478188,
+              "right_wrist_roll_joint": -1.8091487530684822,
+              "right_wrist_pitch_joint": -0.6883875092862134,
+              "right_wrist_yaw_joint": -1.3606227724821465
+            },
+            "grip_marker_error_m": 4.8296062292309433e-08,
+            "wrist_rotation_frobenius_error": 4.1858121531581003e-07
+          },
+          "best": {
+            "distance": {
+              "distance_m": 0.006100239837301604,
+              "pair": [
+                "Follow/right_wrist_roll_link@PhysX",
+                "Follow/right_wrist_yaw_link@PhysX"
+              ],
+              "collision": false,
+              "collision_pair": null,
+              "collision_distance_m": null
+            },
+            "angle_by_name_rad": {
+              "right_shoulder_pitch_joint": 0.263972591650855,
+              "right_shoulder_roll_joint": -0.03628839162281025,
+              "right_shoulder_yaw_joint": -0.0563344100841854,
+              "right_elbow_joint": -0.22522532619420318,
+              "right_wrist_roll_joint": -1.394564181151878,
+              "right_wrist_pitch_joint": 0.026722649646240333,
+              "right_wrist_yaw_joint": -1.3654874949068672
+            },
+            "grip_marker_error_m": 9.047048644660741e-11,
+            "wrist_rotation_frobenius_error": 3.5360035351670746e-10
+          },
+          "feasible_candidate_count": 21,
+          "candidates": [
+            {
+              "distance": {
+                "distance_m": 0.006100239837301604,
+                "pair": [
+                  "Follow/right_wrist_roll_link@PhysX",
+                  "Follow/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.263972591650855,
+                "right_shoulder_roll_joint": -0.03628839162281025,
+                "right_shoulder_yaw_joint": -0.0563344100841854,
+                "right_elbow_joint": -0.22522532619420318,
+                "right_wrist_roll_joint": -1.394564181151878,
+                "right_wrist_pitch_joint": 0.026722649646240333,
+                "right_wrist_yaw_joint": -1.3654874949068672
+              },
+              "grip_marker_error_m": 9.047048644660741e-11,
+              "wrist_rotation_frobenius_error": 3.5360035351670746e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.005835821830445366,
+                "pair": [
+                  "Follow/right_wrist_roll_link@PhysX",
+                  "Follow/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.26606903215649413,
+                "right_shoulder_roll_joint": -0.07513318438829569,
+                "right_shoulder_yaw_joint": -0.014896288425063011,
+                "right_elbow_joint": -0.226447517740408,
+                "right_wrist_roll_joint": -1.3653844072433923,
+                "right_wrist_pitch_joint": 0.07458244629330615,
+                "right_wrist_yaw_joint": -1.3741706830526892
+              },
+              "grip_marker_error_m": 2.8669889200306238e-11,
+              "wrist_rotation_frobenius_error": 3.227624037440376e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.00582618738611577,
+                "pair": [
+                  "Follow/right_wrist_roll_link@PhysX",
+                  "Follow/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.26611768592195356,
+                "right_shoulder_roll_joint": -0.07657510358253869,
+                "right_shoulder_yaw_joint": -0.013370759692341498,
+                "right_elbow_joint": -0.22650212469651815,
+                "right_wrist_roll_joint": -1.3642933106389072,
+                "right_wrist_pitch_joint": 0.07635086518058352,
+                "right_wrist_yaw_joint": -1.374513185862563
+              },
+              "grip_marker_error_m": 3.058424785729485e-11,
+              "wrist_rotation_frobenius_error": 3.223195049905074e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.005742001786467875,
+                "pair": [
+                  "Follow/right_wrist_roll_link@PhysX",
+                  "Follow/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.2664567944668465,
+                "right_shoulder_roll_joint": -0.08924577718841784,
+                "right_shoulder_yaw_joint": -1.3148363648868874e-13,
+                "right_elbow_joint": -0.22701036835809793,
+                "right_wrist_roll_joint": -1.354677734210849,
+                "right_wrist_pitch_joint": 0.09186659383654788,
+                "right_wrist_yaw_joint": -1.377586074922678
+              },
+              "grip_marker_error_m": 3.053283270895248e-11,
+              "wrist_rotation_frobenius_error": 3.216712301749659e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.0054002716784376315,
+                "pair": [
+                  "Follow/right_wrist_roll_link@PhysX",
+                  "Follow/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.26623958893561933,
+                "right_shoulder_roll_joint": -0.14022180737363682,
+                "right_shoulder_yaw_joint": 0.053255670735664,
+                "right_elbow_joint": -0.22957074152772255,
+                "right_wrist_roll_joint": -1.3154156479404682,
+                "right_wrist_pitch_joint": 0.15387252869957982,
+                "right_wrist_yaw_joint": -1.3911243301383718
+              },
+              "grip_marker_error_m": 3.0558412769162814e-11,
+              "wrist_rotation_frobenius_error": 3.2208626970939186e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.004979352769204684,
+                "pair": [
+                  "Follow/right_wrist_roll_link@PhysX",
+                  "Follow/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.2640669700959998,
+                "right_shoulder_roll_joint": -0.18396914998695818,
+                "right_shoulder_yaw_joint": 0.09845633509150119,
+                "right_elbow_joint": -0.23243088167598172,
+                "right_wrist_roll_joint": -1.2808214873191912,
+                "right_wrist_pitch_joint": 0.20658844548281116,
+                "right_wrist_yaw_joint": -1.4043175182046659
+              },
+              "grip_marker_error_m": 1.9923336049881366e-10,
+              "wrist_rotation_frobenius_error": 6.951352269167735e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.004937752617436811,
+                "pair": [
+                  "Follow/right_wrist_roll_link@PhysX",
+                  "Follow/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.2637530068013021,
+                "right_shoulder_roll_joint": -0.18829952931789842,
+                "right_shoulder_yaw_joint": 0.10291337828057981,
+                "right_elbow_joint": -0.2327476434679607,
+                "right_wrist_roll_joint": -1.2773440753181002,
+                "right_wrist_pitch_joint": 0.21178287857828587,
+                "right_wrist_yaw_joint": -1.4057065761132783
+              },
+              "grip_marker_error_m": 4.657560408527219e-11,
+              "wrist_rotation_frobenius_error": 3.4375716859399336e-10
+            },
+            {
+              "distance": {
+                "distance_m": 0.004189095165569575,
+                "pair": [
+                  "Follow/right_wrist_roll_link@PhysX",
+                  "Follow/right_wrist_yaw_link@PhysX"
+                ],
+                "collision": false,
+                "collision_pair": null,
+                "collision_distance_m": null
+              },
+              "angle_by_name_rad": {
+                "right_shoulder_pitch_joint": 0.2552050847869953,
+                "right_shoulder_roll_joint": -0.2651975290906737,
+                "right_shoulder_yaw_joint": 0.18183370067712987,
+                "right_elbow_joint": -0.23940371862758872,
+                "right_wrist_roll_joint": -1.2136750286741729,
+                "right_wrist_pitch_joint": 0.30334279403268616,
+                "right_wrist_yaw_joint": -1.433057241995746
+              },
+              "grip_marker_error_m": 3.3166346495602825e-11,
+              "wrist_rotation_frobenius_error": 3.4383746458599104e-10
+            }
+          ]
+        },
+        "combined_self_geometry": {
+          "distance_m": -0.01890797963832889,
+          "pair": [
+            "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "Follow/waist_yaw_link"
+          ],
+          "collision": true,
+          "collision_pair": [
+            "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "Follow/waist_yaw_link"
+          ],
+          "collision_distance_m": -0.01890797963832889
+        }
+      }
+    }
+  }
+}

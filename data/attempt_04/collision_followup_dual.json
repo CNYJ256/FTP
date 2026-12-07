@@ -1,0 +1,786 @@
+{
+  "scope": "Only torso-to-waist-yaw self geometry substituted. Stock PhysX geometry and other pairs retain their selected rules. The original PhysX articulation has self-collisions disabled.",
+  "component_envelope": {
+    "torso": [
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_0",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 3778,
+        "source_vertices": 1891,
+        "max_support_plane_residual_m": 5.551115123125783e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_1",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 9664,
+        "source_vertices": 4812,
+        "max_support_plane_residual_m": 5.551115123125783e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_2",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 50,
+        "source_vertices": 27,
+        "max_support_plane_residual_m": 5.551115123125783e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_3",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 56,
+        "source_vertices": 30,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_4",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 70,
+        "source_vertices": 37,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_5",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 144,
+        "source_vertices": 74,
+        "max_support_plane_residual_m": 6.938893903907228e-18
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_6",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 144,
+        "source_vertices": 74,
+        "max_support_plane_residual_m": 2.0816681711721685e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_7",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 6,
+        "source_vertices": 5,
+        "max_support_plane_residual_m": 6.938893903907228e-18
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_8",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 18,
+        "source_vertices": 11,
+        "max_support_plane_residual_m": 1.3877787807814457e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_9",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 10,
+        "source_vertices": 7,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_10",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 7622,
+        "source_vertices": 3793,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_11",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 144,
+        "source_vertices": 74,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_12",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 144,
+        "source_vertices": 74,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_13",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 1352,
+        "source_vertices": 678,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_14",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 2336,
+        "source_vertices": 1146,
+        "max_support_plane_residual_m": 1.3877787807814457e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_15",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 1304,
+        "source_vertices": 642,
+        "max_support_plane_residual_m": 6.938893903907228e-18
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_16",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 3276,
+        "source_vertices": 1636,
+        "max_support_plane_residual_m": 5.551115123125783e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_17",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 3276,
+        "source_vertices": 1636,
+        "max_support_plane_residual_m": 5.551115123125783e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_18",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 5378,
+        "source_vertices": 2691,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_19",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 5378,
+        "source_vertices": 2691,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_20",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 3068,
+        "source_vertices": 1536,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_21",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 4192,
+        "source_vertices": 2098,
+        "max_support_plane_residual_m": 5.551115123125783e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/head_link/mesh#component_0",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 18654,
+        "source_vertices": 9327,
+        "max_support_plane_residual_m": 5.551115123125783e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/logo_link/mesh#component_0",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 116,
+        "source_vertices": 60,
+        "max_support_plane_residual_m": 1.3877787807814457e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/logo_link/mesh#component_1",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 322,
+        "source_vertices": 163,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/logo_link/mesh#component_2",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 166,
+        "source_vertices": 85,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/logo_link/mesh#component_3",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 438,
+        "source_vertices": 221,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/logo_link/mesh#component_4",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 236,
+        "source_vertices": 121,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/logo_link/mesh#component_5",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 546,
+        "source_vertices": 275,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/logo_link/mesh#component_6",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 444,
+        "source_vertices": 224,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/logo_link/mesh#component_7",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 534,
+        "source_vertices": 269,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/logo_link/mesh#component_8",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 532,
+        "source_vertices": 268,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/logo_link/mesh#component_9",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 474,
+        "source_vertices": 239,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/logo_link/mesh#component_10",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 280,
+        "source_vertices": 142,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/logo_link/mesh#component_11",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 172,
+        "source_vertices": 88,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/logo_link/mesh#component_12",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 484,
+        "source_vertices": 244,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/torso_link/visuals/logo_link/mesh#component_13",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 122,
+        "source_vertices": 63,
+        "max_support_plane_residual_m": 2.7755575615628914e-17
+      }
+    ],
+    "waist": [
+      {
+        "shape": "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_0",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 396,
+        "source_vertices": 200,
+        "max_support_plane_residual_m": 1.3877787807814457e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_1",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 3322,
+        "source_vertices": 1627,
+        "max_support_plane_residual_m": 1.3877787807814457e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_2",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 5196,
+        "source_vertices": 2539,
+        "max_support_plane_residual_m": 3.066007516641137e-17
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_3",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 752,
+        "source_vertices": 368,
+        "max_support_plane_residual_m": 6.938893903907228e-18
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_4",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 1366,
+        "source_vertices": 683,
+        "max_support_plane_residual_m": 6.938893903907228e-18
+      },
+      {
+        "shape": "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_5",
+        "method": "convex hull of all exact source component vertices",
+        "source_triangles": 1366,
+        "source_vertices": 683,
+        "max_support_plane_residual_m": 1.0408340855860843e-17
+      }
+    ],
+    "angle_sweep": {
+      "samples": 289,
+      "points_per_joint": 17,
+      "joint_names": [
+        "waist_roll_joint",
+        "waist_pitch_joint"
+      ],
+      "limits_deg": [
+        [
+          -29.79380226135254,
+          29.79380226135254
+        ],
+        [
+          -29.79380226135254,
+          29.79380226135254
+        ]
+      ],
+      "closest_m": -0.024931730850994677,
+      "largest_m": -0.010506634454227205,
+      "largest_clearance_angles_deg": [
+        0.0,
+        -3.7242252826690674
+      ],
+      "collision_samples": 289
+    }
+  },
+  "capped_solid_scope": "The voxel cover contains every original triangle and synthetic boundary cap. Interior fill conservatively includes all cavities closed by those surfaces. The result describes the explicitly capped offline mesh reconstruction. The source meshes have non-manifold edges and the geometry of the physical joint beyond those source surfaces is unverified.",
+  "capping_records": [
+    {
+      "prim": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh",
+      "original_triangles": 51410,
+      "nonmanifold_welded_edges": 35,
+      "welded_open_edges": 14,
+      "cap_triangles": 14,
+      "synthetic_caps": [
+        {
+          "vertices_body_xyz_m": [
+            [
+              0.06632835417985916,
+              -0.056428611278533936,
+              0.17664363980293274
+            ],
+            [
+              0.06640328466892242,
+              -0.0564035102725029,
+              0.17694970965385437
+            ],
+            [
+              0.06673501431941986,
+              -0.056251611560583115,
+              0.17895209789276123
+            ],
+            [
+              0.06677009910345078,
+              -0.05621722340583801,
+              0.17936217784881592
+            ],
+            [
+              0.06680317223072052,
+              -0.05618482828140259,
+              0.1797487586736679
+            ],
+            [
+              0.06681246310472488,
+              -0.05617570877075195,
+              0.17985734343528748
+            ],
+            [
+              0.06681423634290695,
+              -0.05617398023605347,
+              0.1798781156539917
+            ],
+            [
+              0.06788650155067444,
+              -0.052447643131017685,
+              0.179457426071167
+            ],
+            [
+              0.06788535416126251,
+              -0.052448417991399765,
+              0.1794293224811554
+            ],
+            [
+              0.06787877529859543,
+              -0.05245208367705345,
+              0.17938069999217987
+            ],
+            [
+              0.0678289607167244,
+              -0.052479833364486694,
+              0.17901238799095154
+            ],
+            [
+              0.06768470257520676,
+              -0.05256018787622452,
+              0.17794588208198547
+            ],
+            [
+              0.06754733622074127,
+              -0.05263666808605194,
+              0.1769302934408188
+            ],
+            [
+              0.06741056591272354,
+              -0.052678197622299194,
+              0.17633210122585297
+            ]
+          ],
+          "diameter_m": 0.005117941361917033
+        }
+      ]
+    },
+    {
+      "prim": "/World/G1_Lead/Asset/torso_link/visuals/head_link/mesh",
+      "original_triangles": 18654,
+      "nonmanifold_welded_edges": 0,
+      "welded_open_edges": 0,
+      "cap_triangles": 0,
+      "synthetic_caps": []
+    },
+    {
+      "prim": "/World/G1_Lead/Asset/torso_link/visuals/logo_link/mesh",
+      "original_triangles": 4866,
+      "nonmanifold_welded_edges": 0,
+      "welded_open_edges": 4,
+      "cap_triangles": 4,
+      "synthetic_caps": [
+        {
+          "vertices_body_xyz_m": [
+            [
+              -0.06332747684791684,
+              0.04118071123957634,
+              0.23469218611717224
+            ],
+            [
+              -0.0632968326099217,
+              0.04138016328215599,
+              0.23506101965904236
+            ],
+            [
+              -0.06326670246198773,
+              0.041679710149765015,
+              0.2353551983833313
+            ],
+            [
+              -0.0632968251593411,
+              0.04138016328215599,
+              0.23506101965904236
+            ]
+          ],
+          "diameter_m": 0.000832032874009143
+        }
+      ]
+    },
+    {
+      "prim": "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh",
+      "original_triangles": 12398,
+      "nonmanifold_welded_edges": 12,
+      "welded_open_edges": 0,
+      "cap_triangles": 0,
+      "synthetic_caps": []
+    }
+  ],
+  "control_poses": {
+    "archive_first_pose": {
+      "waist_roll_pitch_deg": [
+        0.0,
+        0.0
+      ],
+      "waist_synthetic_translation_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_triangle_pairs": [
+        {
+          "prim": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh",
+          "intersection": false,
+          "unsigned_surface_distance_m": 0.002467427664357022
+        },
+        {
+          "prim": "/World/G1_Lead/Asset/torso_link/visuals/head_link/mesh",
+          "intersection": false,
+          "unsigned_surface_distance_m": 0.27310713886245
+        },
+        {
+          "prim": "/World/G1_Lead/Asset/torso_link/visuals/logo_link/mesh",
+          "intersection": false,
+          "unsigned_surface_distance_m": 0.2088623568143089
+        }
+      ],
+      "torso_and_waist_component_hulls": {
+        "distance_m": -0.010545310640825189,
+        "pair": [
+          "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_15",
+          "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_1"
+        ],
+        "collision": true,
+        "collision_pair": [
+          "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_15",
+          "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_1"
+        ],
+        "collision_distance_m": -0.010545310640825189,
+        "all_colliding_components": [
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_1",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_1"
+            ],
+            "signed_distance_m": -0.007688954507744648
+          },
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_1",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_3"
+            ],
+            "signed_distance_m": -0.0076889542654235855
+          },
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_15",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_1"
+            ],
+            "signed_distance_m": -0.010545310640825189
+          },
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_15",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_3"
+            ],
+            "signed_distance_m": -0.0020136559855007587
+          }
+        ]
+      },
+      "capped_mesh_solid_proxies": [
+        {
+          "voxel_width_m": 0.001,
+          "exact_triangle_box_sat_near_other_body": false,
+          "torso_skin_voxels": 2786697,
+          "torso_solid_voxels": 5957936,
+          "waist_skin_voxels": 72987,
+          "waist_solid_voxels": 137391,
+          "shared_cells": 0,
+          "shared_volume_m3": 0.0,
+          "certified_positive_clearance_lower_bound_m": 0.0005040171699309126
+        }
+      ]
+    },
+    "original_triangle_intersection_control": {
+      "waist_roll_pitch_deg": [
+        0.0,
+        0.0
+      ],
+      "waist_synthetic_translation_m": [
+        0.0,
+        0.0,
+        0.025
+      ],
+      "original_triangle_pairs": [
+        {
+          "prim": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh",
+          "intersection": true,
+          "unsigned_surface_distance_m": 0.0
+        },
+        {
+          "prim": "/World/G1_Lead/Asset/torso_link/visuals/head_link/mesh",
+          "intersection": false,
+          "unsigned_surface_distance_m": 0.2483398546789587
+        },
+        {
+          "prim": "/World/G1_Lead/Asset/torso_link/visuals/logo_link/mesh",
+          "intersection": false,
+          "unsigned_surface_distance_m": 0.18466059737206045
+        }
+      ],
+      "torso_and_waist_component_hulls": {
+        "distance_m": -0.032688954500620565,
+        "pair": [
+          "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_1",
+          "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_1"
+        ],
+        "collision": true,
+        "collision_pair": [
+          "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_1",
+          "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_1"
+        ],
+        "collision_distance_m": -0.032688954500620565,
+        "all_colliding_components": [
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_1",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_1"
+            ],
+            "signed_distance_m": -0.032688954500620565
+          },
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_1",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_3"
+            ],
+            "signed_distance_m": -0.03268895425830142
+          },
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_1",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_4"
+            ],
+            "signed_distance_m": -0.010675781797092557
+          },
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_1",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_5"
+            ],
+            "signed_distance_m": -0.010680621795181188
+          },
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_5",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_1"
+            ],
+            "signed_distance_m": -0.005924813391235106
+          },
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_5",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_3"
+            ],
+            "signed_distance_m": -0.0013471054009884214
+          },
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_6",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_1"
+            ],
+            "signed_distance_m": -0.006014002545245845
+          },
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_6",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_3"
+            ],
+            "signed_distance_m": -0.00138320009403361
+          },
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_14",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_1"
+            ],
+            "signed_distance_m": -0.02181689225822951
+          },
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_14",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_3"
+            ],
+            "signed_distance_m": -0.011293795085631947
+          },
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_15",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_0"
+            ],
+            "signed_distance_m": -0.008708450001166983
+          },
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_15",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_1"
+            ],
+            "signed_distance_m": -0.030845587561191348
+          },
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_15",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_2"
+            ],
+            "signed_distance_m": -0.008908450200243709
+          },
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_15",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_3"
+            ],
+            "signed_distance_m": -0.009593569160707426
+          },
+          {
+            "pair": [
+              "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_21",
+              "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_1"
+            ],
+            "signed_distance_m": -0.013438561544118896
+          }
+        ]
+      },
+      "capped_mesh_solid_proxies": [
+        {
+          "voxel_width_m": 0.001,
+          "exact_triangle_box_sat_near_other_body": false,
+          "torso_skin_voxels": 2786697,
+          "torso_solid_voxels": 5957936,
+          "waist_skin_voxels": 72987,
+          "waist_solid_voxels": 137391,
+          "shared_cells": 6146,
+          "shared_volume_m3": 6.146e-06,
+          "certified_positive_clearance_lower_bound_m": 0.0,
+          "overlap_by_surface_and_fill": {
+            "both_source_surface_envelopes": 2707,
+            "only_torso_interior_fill": 787,
+            "only_waist_interior_fill": 2056,
+            "both_interiors": 596
+          },
+          "overlap_corner_min_m": [
+            -0.02,
+            -0.03,
+            0.035
+          ],
+          "overlap_corner_max_m": [
+            0.013000000000000001,
+            0.03,
+            0.079
+          ]
+        }
+      ]
+    },
+    "separation_control": {
+      "waist_roll_pitch_deg": [
+        0.0,
+        0.0
+      ],
+      "waist_synthetic_translation_m": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "original_triangle_pairs": [
+        {
+          "prim": "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh",
+          "intersection": false,
+          "unsigned_surface_distance_m": 0.3986300163733179
+        },
+        {
+          "prim": "/World/G1_Lead/Asset/torso_link/visuals/head_link/mesh",
+          "intersection": false,
+          "unsigned_surface_distance_m": 0.5103566937124341
+        },
+        {
+          "prim": "/World/G1_Lead/Asset/torso_link/visuals/logo_link/mesh",
+          "intersection": false,
+          "unsigned_surface_distance_m": 0.4514636388879486
+        }
+      ],
+      "torso_and_waist_component_hulls": {
+        "distance_m": 0.3986300163733179,
+        "pair": [
+          "/World/G1_Lead/Asset/torso_link/visuals/torso_link_rev_1_0/mesh#component_21",
+          "/World/G1_Lead/Asset/waist_yaw_link/visuals/waist_yaw_link_rev_1_0/mesh#component_0"
+        ],
+        "collision": false,
+        "collision_pair": null,
+        "collision_distance_m": null
+      },
+      "capped_mesh_solid_proxies": [
+        {
+          "voxel_width_m": 0.001,
+          "exact_triangle_box_sat_near_other_body": false,
+          "torso_skin_voxels": 2786697,
+          "torso_solid_voxels": 5957936,
+          "waist_skin_voxels": 72987,
+          "waist_solid_voxels": 137391,
+          "shared_cells": 0,
+          "shared_volume_m3": 0.0,
+          "certified_positive_clearance_lower_bound_m": 0.375
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "wrist_marker_m": [
+    0.117,
+    0.0,
+    0.0
+  ],
+  "max_allowed_pad_embed_m": 0.0008,
+  "model": "Current experiment's palm visual convex hull and unchanged solid bar. Two inscribed spheres centered at the wrist-local marker and the bar center imply the stated translational lower bound for any wrist orientation or digit posture. The source-triangle winding is diagnostic; the bound is for the accepted convex hull model.",
+  "sides": {
+    "left": {
+      "palm_prim": "/World/G1_Lead/Asset/left_hand/left_hand_palm_link/visuals/left_hand_palm_link/mesh",
+      "palm_hull_inscribed_ball_radius_m": 0.010890207593060017,
+      "nearest_exit_direction_in_wrist": [
+        0.41914778508310474,
+        -0.9079180184613543,
+        -7.754440871598403e-05
+      ],
+      "bar_inscribed_ball_radius_m": 0.005499999999999949,
+      "allowed_grasp_position_error_m": 0.002,
+      "translation_separation_lower_bound_m": 0.014390207593059966,
+      "minimum_nominal_marker_shift_to_avoid_that_bound_m": 0.013590207593059966,
+      "original_triangle_winding_about_marker": -3.533949646070574e-17,
+      "passes_necessary_condition": false
+    },
+    "right": {
+      "palm_prim": "/World/G1_Lead/Asset/right_hand/right_hand_palm_link/visuals/right_hand_palm_link/mesh",
+      "palm_hull_inscribed_ball_radius_m": 0.010890176523110189,
+      "nearest_exit_direction_in_wrist": [
+        0.41914781891299147,
+        0.9079180028450952,
+        -7.752584197452229e-05
+      ],
+      "bar_inscribed_ball_radius_m": 0.005499999999999949,
+      "allowed_grasp_position_error_m": 0.002,
+      "translation_separation_lower_bound_m": 0.014390176523110138,
+      "minimum_nominal_marker_shift_to_avoid_that_bound_m": 0.013590176523110137,
+      "original_triangle_winding_about_marker": 1.0601848938211722e-16,
+      "passes_necessary_condition": false
+    }
+  }
+}

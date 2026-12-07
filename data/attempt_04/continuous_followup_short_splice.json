@@ -1,0 +1,436 @@
+{
+  "root_drop_m": 0.003,
+  "exit_rest_s": 39.0,
+  "windows_hz": 120,
+  "course_hz": 0,
+  "approach_m": 0.024,
+  "release_m": 0.028,
+  "held_arm_seed_source": "grasp_followup_arm.json",
+  "original": {
+    "grasp": {
+      "max_joint_step_deg": 184.99999999780894,
+      "max_joint_step_interval_s": [
+        1.125,
+        1.1666666666666667
+      ],
+      "max_joint_step_joint": "right_wrist_yaw_joint",
+      "max_joint_step_role": "Lead",
+      "speed_exceeded_intervals": 4,
+      "acceleration_exceeded_intervals": 9,
+      "pchip_peaks": {
+        "velocity_rad_s": {
+          "original_time_s": 0.9133574073599641,
+          "time_s": 0.9133574073599641,
+          "original_segment_s": [
+            0.91,
+            0.9166666666666666
+          ],
+          "role": "Follow",
+          "joint": "left_shoulder_yaw_joint",
+          "magnitude": 241.64900946954774,
+          "limit": 37.00000009899864,
+          "limit_ratio": 6.5310542925130335
+        },
+        "acceleration_rad_s2": {
+          "original_time_s": 0.91,
+          "time_s": 0.91,
+          "original_segment_s": [
+            0.91,
+            0.9166666666666666
+          ],
+          "role": "Follow",
+          "joint": "left_shoulder_yaw_joint",
+          "magnitude": 143949.77049918214,
+          "limit": 370.0000009899864,
+          "limit_ratio": 389.0534327406068
+        }
+      }
+    },
+    "release": {
+      "max_joint_step_deg": 179.04268621211745,
+      "max_joint_step_interval_s": [
+        38.541666666666664,
+        38.583333333333336
+      ],
+      "max_joint_step_joint": "right_wrist_yaw_joint",
+      "max_joint_step_role": "Lead",
+      "speed_exceeded_intervals": 2,
+      "acceleration_exceeded_intervals": 5,
+      "pchip_peaks": {
+        "velocity_rad_s": {
+          "original_time_s": 38.5625,
+          "time_s": 38.5625,
+          "original_segment_s": [
+            38.541666666666664,
+            38.583333333333336
+          ],
+          "role": "Lead",
+          "joint": "right_wrist_yaw_joint",
+          "magnitude": 112.49583753658136,
+          "limit": 21.999998792063103,
+          "limit_ratio": 5.113447441513782
+        },
+        "acceleration_rad_s2": {
+          "original_time_s": 38.541666666666664,
+          "time_s": 38.541666666666664,
+          "original_segment_s": [
+            38.541666666666664,
+            38.583333333333336
+          ],
+          "role": "Lead",
+          "joint": "right_wrist_yaw_joint",
+          "magnitude": 10799.600403510583,
+          "limit": 219.999987920631,
+          "limit_ratio": 49.089095438526726
+        }
+      }
+    }
+  },
+  "spliced": {
+    "grasp": {
+      "max_joint_step_deg": 2.4917461777391594,
+      "max_joint_step_interval_s": [
+        1.175,
+        1.1833333333333333
+      ],
+      "max_joint_step_joint": "left_wrist_yaw_joint",
+      "max_joint_step_role": "Lead",
+      "speed_exceeded_intervals": 0,
+      "acceleration_exceeded_intervals": 0,
+      "pchip_peaks": {
+        "velocity_rad_s": {
+          "original_time_s": 1.1794445120993386,
+          "time_s": 1.1794445120993386,
+          "original_segment_s": [
+            1.175,
+            1.1833333333333333
+          ],
+          "role": "Lead",
+          "joint": "left_wrist_yaw_joint",
+          "magnitude": 5.219371843090698,
+          "limit": 21.999998792063103,
+          "limit_ratio": 0.23724418771212302
+        },
+        "acceleration_rad_s2": {
+          "original_time_s": 0.91,
+          "time_s": 0.91,
+          "original_segment_s": [
+            0.9083333333333333,
+            0.91
+          ],
+          "role": "Lead",
+          "joint": "left_knee_joint",
+          "magnitude": 154.73058417940825,
+          "limit": 199.99998901875549,
+          "limit_ratio": 0.7736529633754031
+        }
+      }
+    },
+    "release": {
+      "max_joint_step_deg": 3.1510017305063798,
+      "max_joint_step_interval_s": [
+        38.7,
+        38.708333333333336
+      ],
+      "max_joint_step_joint": "left_wrist_yaw_joint",
+      "max_joint_step_role": "Follow",
+      "speed_exceeded_intervals": 0,
+      "acceleration_exceeded_intervals": 2,
+      "pchip_peaks": {
+        "velocity_rad_s": {
+          "original_time_s": 38.52777777777778,
+          "time_s": 38.52777777777778,
+          "original_segment_s": [
+            38.525,
+            38.53333333333333
+          ],
+          "role": "Lead",
+          "joint": "left_hand_index_0_joint",
+          "magnitude": 5.769011528329948,
+          "limit": 11.99999934112533,
+          "limit_ratio": 0.480750987090383
+        },
+        "acceleration_rad_s2": {
+          "original_time_s": 38.4,
+          "time_s": 38.4,
+          "original_segment_s": [
+            38.391666666666666,
+            38.4
+          ],
+          "role": "Follow",
+          "joint": "left_wrist_pitch_joint",
+          "magnitude": 2011.9327974148373,
+          "limit": 219.999987920631,
+          "limit_ratio": 9.14514958128397
+        }
+      }
+    }
+  },
+  "original_four_hand_pass": 144,
+  "original_sample_count": 144,
+  "spliced_four_hand_pass": 621,
+  "sample_count": 642,
+  "first_grasp_failure": {
+    "time_s": 1.3666666666666667,
+    "phase": "crouch",
+    "passed": false,
+    "hands": {
+      "Lead_left": {
+        "passed": false,
+        "errors": [
+          "unexpected_package_intersection"
+        ],
+        "contact_allowed": false,
+        "hold_required": false,
+        "separation_required": false,
+        "grasp_point_error_m": 0.06413157603758729,
+        "unexpected": {
+          "distance_m": -0.0019145743808990211,
+          "pair": [
+            "Lead/left_hand_index_1_link",
+            "Carton/Lead_left_handle"
+          ],
+          "collision": true,
+          "collision_pair": [
+            "Lead/left_hand_index_1_link",
+            "Carton/Lead_left_handle"
+          ],
+          "collision_distance_m": -0.0019145743808990211
+        },
+        "bar_distances": [
+          {
+            "part": "Lead/left_hand_index_0_link",
+            "gap_m": 0.009143124374190847
+          },
+          {
+            "part": "Lead/left_hand_index_1_link",
+            "gap_m": -0.0019145743808990211
+          },
+          {
+            "part": "Lead/left_hand_middle_0_link",
+            "gap_m": 0.051776615885052765
+          },
+          {
+            "part": "Lead/left_hand_middle_1_link",
+            "gap_m": 0.04769667304744483
+          },
+          {
+            "part": "Lead/left_hand_thumb_0_link",
+            "gap_m": 0.08703827289563876
+          },
+          {
+            "part": "Lead/left_hand_thumb_1_link",
+            "gap_m": 0.07026891240349498
+          },
+          {
+            "part": "Lead/left_hand_thumb_2_link",
+            "gap_m": 0.06948150430772256
+          },
+          {
+            "part": "Lead/left_hand_palm_link",
+            "gap_m": 0.04853986691519918
+          }
+        ],
+        "pad_contacts": [],
+        "opposing_contacts": null,
+        "excessive_pad_depths": [],
+        "worst_forbidden_source_triangle_intersection": true
+      },
+      "Lead_right": {
+        "passed": false,
+        "errors": [
+          "unexpected_package_intersection"
+        ],
+        "contact_allowed": false,
+        "hold_required": false,
+        "separation_required": false,
+        "grasp_point_error_m": 0.06366753453537041,
+        "unexpected": {
+          "distance_m": -0.0028952153456015114,
+          "pair": [
+            "Lead/right_hand_index_1_link",
+            "Carton/Lead_right_handle"
+          ],
+          "collision": true,
+          "collision_pair": [
+            "Lead/right_hand_index_1_link",
+            "Carton/Lead_right_handle"
+          ],
+          "collision_distance_m": -0.0028952153456015114
+        },
+        "bar_distances": [
+          {
+            "part": "Lead/right_hand_index_0_link",
+            "gap_m": 0.009421733010689715
+          },
+          {
+            "part": "Lead/right_hand_index_1_link",
+            "gap_m": -0.0028952153456015114
+          },
+          {
+            "part": "Lead/right_hand_middle_0_link",
+            "gap_m": 0.0527889737196099
+          },
+          {
+            "part": "Lead/right_hand_middle_1_link",
+            "gap_m": 0.047911035748117496
+          },
+          {
+            "part": "Lead/right_hand_thumb_0_link",
+            "gap_m": 0.08944653035771327
+          },
+          {
+            "part": "Lead/right_hand_thumb_1_link",
+            "gap_m": 0.07603693601479791
+          },
+          {
+            "part": "Lead/right_hand_thumb_2_link",
+            "gap_m": 0.07039182530060394
+          },
+          {
+            "part": "Lead/right_hand_palm_link",
+            "gap_m": 0.048811698106866364
+          }
+        ],
+        "pad_contacts": [],
+        "opposing_contacts": null,
+        "excessive_pad_depths": [],
+        "worst_forbidden_source_triangle_intersection": true
+      },
+      "Follow_left": {
+        "passed": true,
+        "errors": [],
+        "contact_allowed": false,
+        "hold_required": false,
+        "separation_required": false,
+        "grasp_point_error_m": 0.1384785035564777,
+        "unexpected": {
+          "distance_m": 0.0015944117601170982,
+          "pair": [
+            "Follow/left_hand_index_1_link",
+            "Carton/carton"
+          ],
+          "collision": false,
+          "collision_pair": null,
+          "collision_distance_m": null
+        },
+        "bar_distances": [
+          {
+            "part": "Follow/left_hand_index_0_link",
+            "gap_m": 0.06714722219026209
+          },
+          {
+            "part": "Follow/left_hand_index_1_link",
+            "gap_m": 0.07529939613234127
+          },
+          {
+            "part": "Follow/left_hand_middle_0_link",
+            "gap_m": 0.11847346646151495
+          },
+          {
+            "part": "Follow/left_hand_middle_1_link",
+            "gap_m": 0.12036906096026391
+          },
+          {
+            "part": "Follow/left_hand_thumb_0_link",
+            "gap_m": 0.12605404846192772
+          },
+          {
+            "part": "Follow/left_hand_thumb_1_link",
+            "gap_m": 0.13108447423214487
+          },
+          {
+            "part": "Follow/left_hand_thumb_2_link",
+            "gap_m": 0.14037027920648598
+          },
+          {
+            "part": "Follow/left_hand_palm_link",
+            "gap_m": 0.07353407822267942
+          }
+        ],
+        "pad_contacts": [],
+        "opposing_contacts": null,
+        "excessive_pad_depths": []
+      },
+      "Follow_right": {
+        "passed": true,
+        "errors": [],
+        "contact_allowed": false,
+        "hold_required": false,
+        "separation_required": false,
+        "grasp_point_error_m": 0.13846940021906454,
+        "unexpected": {
+          "distance_m": 0.001561772314067733,
+          "pair": [
+            "Follow/right_hand_index_1_link",
+            "Carton/carton"
+          ],
+          "collision": false,
+          "collision_pair": null,
+          "collision_distance_m": null
+        },
+        "bar_distances": [
+          {
+            "part": "Follow/right_hand_index_0_link",
+            "gap_m": 0.06722619288087703
+          },
+          {
+            "part": "Follow/right_hand_index_1_link",
+            "gap_m": 0.07453333014335886
+          },
+          {
+            "part": "Follow/right_hand_middle_0_link",
+            "gap_m": 0.1185658817181122
+          },
+          {
+            "part": "Follow/right_hand_middle_1_link",
+            "gap_m": 0.12017810554238569
+          },
+          {
+            "part": "Follow/right_hand_thumb_0_link",
+            "gap_m": 0.12592584992414754
+          },
+          {
+            "part": "Follow/right_hand_thumb_1_link",
+            "gap_m": 0.13201415530255592
+          },
+          {
+            "part": "Follow/right_hand_thumb_2_link",
+            "gap_m": 0.14416806078578623
+          },
+          {
+            "part": "Follow/right_hand_palm_link",
+            "gap_m": 0.07352918137014701
+          }
+        ],
+        "pad_contacts": [],
+        "opposing_contacts": null,
+        "excessive_pad_depths": []
+      }
+    }
+  },
+  "failing_time_s": [
+    1.3666666666666667,
+    1.375,
+    1.3833333333333333,
+    1.3916666666666666,
+    1.4,
+    1.4083333333333334,
+    1.4166666666666667,
+    1.425,
+    1.4333333333333333,
+    1.4416666666666667,
+    1.45,
+    1.475,
+    1.4833333333333334,
+    1.4916666666666667,
+    1.5,
+    1.5083333333333333,
+    1.5166666666666666,
+    1.525,
+    1.5333333333333334,
+    1.5416666666666667,
+    1.55
+  ],
+  "npz_readback_equal": true
+}

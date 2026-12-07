@@ -1,0 +1,176 @@
+{
+  "source": "grasp_followup_windows.npz",
+  "source_sha256": "d47941160b74ffc8e83ad7905a3ce93b896a13f0ab731b731d1497b3aab95a38",
+  "sample_count": 144,
+  "grasp_passed": 144,
+  "passed_geometry_and_tracking": 0,
+  "maximum_grasp_tracking_error_m": 1.112509088485975e-08,
+  "maximum_foot_tracking_error_m": 1.0961831550134495e-05,
+  "maximum_support_height_error_m": 1.3648515030754808e-05,
+  "self_collision_pairs": [
+    {
+      "pair": [
+        "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+        "Lead/waist_yaw_link"
+      ],
+      "samples": 144,
+      "first_time_s": 0.0,
+      "first_distance_m": -0.01890797963832889
+    },
+    {
+      "pair": [
+        "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+        "Follow/waist_yaw_link"
+      ],
+      "samples": 144,
+      "first_time_s": 0.0,
+      "first_distance_m": -0.01890797963832889
+    },
+    {
+      "pair": [
+        "Lead/right_wrist_roll_link@PhysX",
+        "Lead/right_wrist_yaw_link@PhysX"
+      ],
+      "samples": 17,
+      "first_time_s": 1.125,
+      "first_distance_m": -0.0005898693792339941
+    },
+    {
+      "pair": [
+        "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+        "Lead/left_shoulder_yaw_link@PhysX"
+      ],
+      "samples": 99,
+      "first_time_s": 1.125,
+      "first_distance_m": -0.00033422682932230914
+    },
+    {
+      "pair": [
+        "Lead/left_wrist_roll_link@PhysX",
+        "Lead/left_wrist_yaw_link@PhysX"
+      ],
+      "samples": 17,
+      "first_time_s": 1.125,
+      "first_distance_m": -0.0005843993852952963
+    },
+    {
+      "pair": [
+        "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+        "Lead/right_shoulder_yaw_link@PhysX"
+      ],
+      "samples": 98,
+      "first_time_s": 1.25,
+      "first_distance_m": -0.0006241737616400344
+    },
+    {
+      "pair": [
+        "Follow/right_wrist_roll_link@PhysX",
+        "Follow/right_wrist_yaw_link@PhysX"
+      ],
+      "samples": 15,
+      "first_time_s": 1.25,
+      "first_distance_m": -0.0020674855088023063
+    },
+    {
+      "pair": [
+        "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+        "Follow/left_shoulder_yaw_link@PhysX"
+      ],
+      "samples": 97,
+      "first_time_s": 1.25,
+      "first_distance_m": -0.0074720788525124435
+    },
+    {
+      "pair": [
+        "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+        "Follow/right_shoulder_yaw_link@PhysX"
+      ],
+      "samples": 97,
+      "first_time_s": 1.25,
+      "first_distance_m": -0.006253382962728971
+    },
+    {
+      "pair": [
+        "Follow/left_wrist_roll_link@PhysX",
+        "Follow/left_wrist_yaw_link@PhysX"
+      ],
+      "samples": 15,
+      "first_time_s": 1.25,
+      "first_distance_m": -0.002064694713207022
+    },
+    {
+      "pair": [
+        "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+        "Lead/right_shoulder_roll_link@PhysX"
+      ],
+      "samples": 95,
+      "first_time_s": 1.3333333333333333,
+      "first_distance_m": -0.004477805477683628
+    },
+    {
+      "pair": [
+        "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+        "Lead/left_shoulder_roll_link@PhysX"
+      ],
+      "samples": 95,
+      "first_time_s": 1.3333333333333333,
+      "first_distance_m": -0.00438278149101583
+    },
+    {
+      "pair": [
+        "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+        "Follow/left_shoulder_roll_link@PhysX"
+      ],
+      "samples": 94,
+      "first_time_s": 1.375,
+      "first_distance_m": -0.0013988636515943743
+    },
+    {
+      "pair": [
+        "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+        "Follow/right_shoulder_roll_link@PhysX"
+      ],
+      "samples": 94,
+      "first_time_s": 1.375,
+      "first_distance_m": -0.0012986764562661413
+    },
+    {
+      "pair": [
+        "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+        "Lead/left_elbow_link@PhysX"
+      ],
+      "samples": 92,
+      "first_time_s": 1.4166666666666667,
+      "first_distance_m": -0.0062066689686147035
+    },
+    {
+      "pair": [
+        "Lead/torso_link/torso_link_rev_1_0/mesh@PhysX",
+        "Lead/right_elbow_link@PhysX"
+      ],
+      "samples": 92,
+      "first_time_s": 1.4166666666666667,
+      "first_distance_m": -0.006709928034788259
+    },
+    {
+      "pair": [
+        "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+        "Follow/right_elbow_link@PhysX"
+      ],
+      "samples": 91,
+      "first_time_s": 1.4583333333333333,
+      "first_distance_m": -0.005814020801963152
+    },
+    {
+      "pair": [
+        "Follow/torso_link/torso_link_rev_1_0/mesh@PhysX",
+        "Follow/left_elbow_link@PhysX"
+      ],
+      "samples": 91,
+      "first_time_s": 1.4583333333333333,
+      "first_distance_m": -0.006551668937745951
+    }
+  ],
+  "external_collision_samples": {},
+  "scope": "Original PhysX-based geometry plus the four-hand check; no temporal interpolation or derivative test"
+}

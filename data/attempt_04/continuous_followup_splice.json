@@ -1,0 +1,173 @@
+{
+  "root_drop_m": 0.003,
+  "exit_rest_s": 39.0,
+  "windows_hz": 120,
+  "held_arm_seed_source": "grasp_followup_arm.json",
+  "original": {
+    "grasp": {
+      "max_joint_step_deg": 184.99999999780894,
+      "max_joint_step_interval_s": [
+        1.125,
+        1.1666666666666667
+      ],
+      "max_joint_step_joint": "right_wrist_yaw_joint",
+      "max_joint_step_role": "Lead",
+      "speed_exceeded_intervals": 4,
+      "acceleration_exceeded_intervals": 9,
+      "pchip_peaks": {
+        "velocity_rad_s": {
+          "original_time_s": 0.9133574073599641,
+          "time_s": 0.9133574073599641,
+          "original_segment_s": [
+            0.91,
+            0.9166666666666666
+          ],
+          "role": "Follow",
+          "joint": "left_shoulder_yaw_joint",
+          "magnitude": 241.64900946954774,
+          "limit": 37.00000009899864,
+          "limit_ratio": 6.5310542925130335
+        },
+        "acceleration_rad_s2": {
+          "original_time_s": 0.91,
+          "time_s": 0.91,
+          "original_segment_s": [
+            0.91,
+            0.9166666666666666
+          ],
+          "role": "Follow",
+          "joint": "left_shoulder_yaw_joint",
+          "magnitude": 143949.77049918214,
+          "limit": 370.0000009899864,
+          "limit_ratio": 389.0534327406068
+        }
+      }
+    },
+    "release": {
+      "max_joint_step_deg": 179.04268621211745,
+      "max_joint_step_interval_s": [
+        38.541666666666664,
+        38.583333333333336
+      ],
+      "max_joint_step_joint": "right_wrist_yaw_joint",
+      "max_joint_step_role": "Lead",
+      "speed_exceeded_intervals": 2,
+      "acceleration_exceeded_intervals": 5,
+      "pchip_peaks": {
+        "velocity_rad_s": {
+          "original_time_s": 38.5625,
+          "time_s": 38.5625,
+          "original_segment_s": [
+            38.541666666666664,
+            38.583333333333336
+          ],
+          "role": "Lead",
+          "joint": "right_wrist_yaw_joint",
+          "magnitude": 112.49583753658136,
+          "limit": 21.999998792063103,
+          "limit_ratio": 5.113447441513782
+        },
+        "acceleration_rad_s2": {
+          "original_time_s": 38.541666666666664,
+          "time_s": 38.541666666666664,
+          "original_segment_s": [
+            38.541666666666664,
+            38.583333333333336
+          ],
+          "role": "Lead",
+          "joint": "right_wrist_yaw_joint",
+          "magnitude": 10799.600403510583,
+          "limit": 219.999987920631,
+          "limit_ratio": 49.089095438526726
+        }
+      }
+    }
+  },
+  "spliced": {
+    "grasp": {
+      "max_joint_step_deg": 4.508226928280073,
+      "max_joint_step_interval_s": [
+        1.6,
+        1.6083333333333334
+      ],
+      "max_joint_step_joint": "right_wrist_pitch_joint",
+      "max_joint_step_role": "Lead",
+      "speed_exceeded_intervals": 0,
+      "acceleration_exceeded_intervals": 5,
+      "pchip_peaks": {
+        "velocity_rad_s": {
+          "original_time_s": 1.55565485637811,
+          "time_s": 1.55565485637811,
+          "original_segment_s": [
+            1.55,
+            1.5583333333333333
+          ],
+          "role": "Lead",
+          "joint": "left_wrist_pitch_joint",
+          "magnitude": 10.403484877613238,
+          "limit": 21.999998792063103,
+          "limit_ratio": 0.4728857022195148
+        },
+        "acceleration_rad_s2": {
+          "original_time_s": 1.55,
+          "time_s": 1.55,
+          "original_segment_s": [
+            1.55,
+            1.5583333333333333
+          ],
+          "role": "Lead",
+          "joint": "left_wrist_pitch_joint",
+          "magnitude": 3679.4868629680377,
+          "limit": 219.999987920631,
+          "limit_ratio": 16.7249412045217
+        }
+      }
+    },
+    "release": {
+      "max_joint_step_deg": 8.963972510282616,
+      "max_joint_step_interval_s": [
+        38.2,
+        38.208333333333336
+      ],
+      "max_joint_step_joint": "right_shoulder_yaw_joint",
+      "max_joint_step_role": "Lead",
+      "speed_exceeded_intervals": 0,
+      "acceleration_exceeded_intervals": 5,
+      "pchip_peaks": {
+        "velocity_rad_s": {
+          "original_time_s": 38.20304690295798,
+          "time_s": 38.20304690295798,
+          "original_segment_s": [
+            38.2,
+            38.208333333333336
+          ],
+          "role": "Lead",
+          "joint": "right_wrist_pitch_joint",
+          "magnitude": 23.427902632651126,
+          "limit": 21.999998792063103,
+          "limit_ratio": 1.0649047235904014
+        },
+        "acceleration_rad_s2": {
+          "original_time_s": 38.208333333333336,
+          "time_s": 38.208333333333336,
+          "original_segment_s": [
+            38.2,
+            38.208333333333336
+          ],
+          "role": "Lead",
+          "joint": "right_wrist_pitch_joint",
+          "magnitude": 7623.001043398962,
+          "limit": 219.999987920631,
+          "limit_ratio": 34.650006645223534
+        }
+      }
+    }
+  },
+  "original_four_hand_pass": 144,
+  "original_sample_count": 144,
+  "spliced_four_hand_pass": 642,
+  "sample_count": 642,
+  "first_grasp_failure": null,
+  "failing_time_s": [],
+  "npz_readback_equal": true
+}
