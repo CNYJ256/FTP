@@ -1,0 +1,52 @@
+{
+  "role": "Lead",
+  "foot": "right",
+  "offset_world_xyz_m_at_stance": [
+    0,
+    -0.02,
+    0
+  ],
+  "swing_in_original_s": [
+    25.49958052327939,
+    26.244855579114326
+  ],
+  "stance_original_s": [
+    26.244855579114326,
+    26.55867121904569
+  ],
+  "swing_out_original_s": [
+    26.55867121904569,
+    26.76659367074583
+  ],
+  "changed_native_poses": 152,
+  "time_scale": 6.0,
+  "duration_s": 252.0,
+  "continuous_joint_peaks": {
+    "velocity_rad_s": {
+      "original_time_s": 38.3042759863078,
+      "time_s": 229.8256559178468,
+      "original_segment_s": [
+        38.3,
+        38.30833333333333
+      ],
+      "role": "Follow",
+      "joint": "right_hand_index_1_joint",
+      "magnitude": 2.0058124069120624,
+      "limit": 11.99999934112533,
+      "limit_ratio": 0.1671510430869709
+    },
+    "acceleration_rad_s2": {
+      "original_time_s": 35.416666666666664,
+      "time_s": 212.5,
+      "original_segment_s": [
+        35.416666666666664,
+        35.425
+      ],
+      "role": "Lead",
+      "joint": "right_knee_joint",
+      "magnitude": 71.3635017533197,
+      "limit": 199.99998901875549,
+      "limit_ratio": 0.3568175283581011
+    }
+  }
+}
