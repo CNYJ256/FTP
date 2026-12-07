@@ -1,0 +1,199 @@
+{
+  "test": "FCL BVH intersection of original USD visual triangles with triangles or strap solids",
+  "openusd_version": "0.26.11",
+  "stock_authored_pose": [
+    {
+      "links": [
+        "left_knee_link",
+        "left_ankle_roll_link"
+      ],
+      "revolute_connections": [
+        {
+          "name": "left_ankle_pitch_joint",
+          "links": [
+            "left_knee_link",
+            "left_ankle_pitch_link"
+          ]
+        },
+        {
+          "name": "left_ankle_roll_joint",
+          "links": [
+            "left_ankle_pitch_link",
+            "left_ankle_roll_link"
+          ]
+        }
+      ],
+      "surface_intersection": true
+    },
+    {
+      "links": [
+        "right_knee_link",
+        "right_ankle_roll_link"
+      ],
+      "revolute_connections": [
+        {
+          "name": "right_ankle_pitch_joint",
+          "links": [
+            "right_knee_link",
+            "right_ankle_pitch_link"
+          ]
+        },
+        {
+          "name": "right_ankle_roll_joint",
+          "links": [
+            "right_ankle_pitch_link",
+            "right_ankle_roll_link"
+          ]
+        }
+      ],
+      "surface_intersection": true
+    }
+  ],
+  "stock_usd_filtered_pairs_api_prims": [],
+  "experimental_poses": [
+    {
+      "time_s": 0.0,
+      "phase": "approach",
+      "pair": [
+        "Lead/left_ankle_roll_link",
+        "Lead/left_knee_link"
+      ],
+      "surface_intersection": true
+    },
+    {
+      "time_s": 0.0,
+      "phase": "approach",
+      "pair": [
+        "Lead/right_ankle_roll_link",
+        "Lead/right_knee_link"
+      ],
+      "surface_intersection": true
+    },
+    {
+      "time_s": 0.0,
+      "phase": "approach",
+      "pair": [
+        "Follow/left_ankle_roll_link",
+        "Follow/left_knee_link"
+      ],
+      "surface_intersection": true
+    },
+    {
+      "time_s": 0.0,
+      "phase": "approach",
+      "pair": [
+        "Follow/right_ankle_roll_link",
+        "Follow/right_knee_link"
+      ],
+      "surface_intersection": true
+    },
+    {
+      "time_s": 1.45,
+      "phase": "crouch",
+      "pair": [
+        "Lead/left_hand_middle_1_link",
+        "Carton/Lead_left_strap"
+      ],
+      "surface_intersection": true
+    },
+    {
+      "time_s": 1.45,
+      "phase": "crouch",
+      "pair": [
+        "Lead/right_hand_middle_1_link",
+        "Carton/Lead_right_strap"
+      ],
+      "surface_intersection": true
+    },
+    {
+      "time_s": 1.5,
+      "phase": "crouch",
+      "pair": [
+        "Lead/right_hand_middle_1_link",
+        "Carton/Lead_right_strap"
+      ],
+      "surface_intersection": true
+    },
+    {
+      "time_s": 1.625,
+      "phase": "crouch",
+      "pair": [
+        "Follow/left_hand_middle_1_link",
+        "Carton/Follow_left_strap"
+      ],
+      "surface_intersection": true
+    },
+    {
+      "time_s": 1.86,
+      "phase": "grasp",
+      "pair": [
+        "Lead/left_hand_middle_0_link",
+        "Carton/Lead_left_strap"
+      ],
+      "surface_intersection": true
+    },
+    {
+      "time_s": 1.86,
+      "phase": "grasp",
+      "pair": [
+        "Lead/right_hand_middle_0_link",
+        "Carton/Lead_right_strap"
+      ],
+      "surface_intersection": true
+    },
+    {
+      "time_s": 1.86,
+      "phase": "grasp",
+      "pair": [
+        "Follow/left_hand_middle_0_link",
+        "Carton/Follow_left_strap"
+      ],
+      "surface_intersection": true
+    },
+    {
+      "time_s": 1.86,
+      "phase": "grasp",
+      "pair": [
+        "Follow/right_hand_middle_0_link",
+        "Carton/Follow_right_strap"
+      ],
+      "surface_intersection": true
+    },
+    {
+      "time_s": 2.95,
+      "phase": "lift",
+      "pair": [
+        "Lead/left_hand_middle_0_link",
+        "Carton/Lead_left_strap"
+      ],
+      "surface_intersection": true
+    },
+    {
+      "time_s": 2.95,
+      "phase": "lift",
+      "pair": [
+        "Lead/right_hand_middle_0_link",
+        "Carton/Lead_right_strap"
+      ],
+      "surface_intersection": true
+    },
+    {
+      "time_s": 2.95,
+      "phase": "lift",
+      "pair": [
+        "Follow/left_hand_middle_0_link",
+        "Carton/Follow_left_strap"
+      ],
+      "surface_intersection": true
+    },
+    {
+      "time_s": 2.95,
+      "phase": "lift",
+      "pair": [
+        "Follow/right_hand_middle_0_link",
+        "Carton/Follow_right_strap"
+      ],
+      "surface_intersection": true
+    }
+  ]
+}

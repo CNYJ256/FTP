@@ -1,0 +1,1506 @@
+{
+  "sampling": {
+    "sample_count": 2323,
+    "min_dt_s": 4.848300513060622e-06,
+    "max_dt_s": 0.041666666666671404,
+    "max_center_or_root_step_m": 0.018064433103654975,
+    "max_yaw_step_deg": 0.7988128867373092
+  },
+  "clearances": {
+    "Carton_wall": {
+      "minimum": {
+        "time_s": 29.875,
+        "phase": "bedroom_door",
+        "distance_m": 0.029999999999999805,
+        "pair": [
+          "Carton/carton",
+          "d02_jamb_A"
+        ]
+      },
+      "collision_samples": 0,
+      "first_collision": null
+    },
+    "Lead_wall": {
+      "minimum": {
+        "time_s": 28.0,
+        "phase": "bedroom_align",
+        "distance_m": -0.06068370311615823,
+        "pair": [
+          "Lead/right_shoulder_yaw_link",
+          "d02_jamb_B"
+        ]
+      },
+      "collision_samples": 44,
+      "first_collision": {
+        "time_s": 27.458333333333332,
+        "phase": "bedroom_align",
+        "check": "Lead_wall",
+        "pair": [
+          "Lead/left_elbow_link",
+          "d02_jamb_B"
+        ],
+        "distance_m": -0.0009175594674349432
+      }
+    },
+    "Follow_wall": {
+      "minimum": {
+        "time_s": 9.458333333333334,
+        "phase": "entry_turn",
+        "distance_m": 0.048543698178640085,
+        "pair": [
+          "Follow/left_shoulder_yaw_link",
+          "d01_jamb_B"
+        ]
+      },
+      "collision_samples": 0,
+      "first_collision": null
+    },
+    "d01_lintel": {
+      "minimum": {
+        "time_s": 4.25,
+        "phase": "entry",
+        "distance_m": 0.13250000000000006,
+        "pair": [
+          "Carton/top_strap_+1",
+          "d01_lintel"
+        ]
+      },
+      "collision_samples": 0,
+      "first_collision": null
+    },
+    "d02_lintel": {
+      "minimum": {
+        "time_s": 29.875,
+        "phase": "bedroom_door",
+        "distance_m": 0.13250000000000006,
+        "pair": [
+          "Carton/top_strap_+1",
+          "d02_lintel"
+        ]
+      },
+      "collision_samples": 0,
+      "first_collision": null
+    },
+    "inter_robot": {
+      "minimum": {
+        "time_s": 22.854166666666664,
+        "phase": "bedroom_align",
+        "distance_m": 0.9837162496566819,
+        "pair": [
+          "Lead/right_hand_middle_0_link",
+          "Follow/left_hand_middle_0_link"
+        ]
+      },
+      "collision_samples": 0,
+      "first_collision": null
+    },
+    "Lead_self": {
+      "minimum": {
+        "time_s": 13.583333333333334,
+        "phase": "living_carry",
+        "distance_m": -0.03457539638408473,
+        "pair": [
+          "Lead/right_ankle_roll_link",
+          "Lead/right_knee_link"
+        ]
+      },
+      "collision_samples": 2323,
+      "first_collision": {
+        "time_s": 0.0,
+        "phase": "approach",
+        "check": "Lead_self",
+        "pair": [
+          "Lead/left_ankle_roll_link",
+          "Lead/left_knee_link"
+        ],
+        "distance_m": -0.029741913330095224
+      }
+    },
+    "Lead_package": {
+      "minimum": {
+        "time_s": 29.854166666666664,
+        "phase": "bedroom_door",
+        "distance_m": -0.034433715870601844,
+        "pair": [
+          "Lead/right_knee_link",
+          "Carton/carton"
+        ]
+      },
+      "collision_samples": 2103,
+      "first_collision": {
+        "time_s": 1.3333333333333333,
+        "phase": "crouch",
+        "check": "Lead_package",
+        "pair": [
+          "Lead/right_hand_middle_1_link",
+          "Carton/Lead_right_strap"
+        ],
+        "distance_m": -0.0002943564489408246
+      }
+    },
+    "Lead_foot_floor": {
+      "minimum": {
+        "time_s": 37.60416666666667,
+        "phase": "lower",
+        "distance_m": 0.0035812340767557432,
+        "pair": [
+          "Lead/right_ankle_roll_link",
+          "floor"
+        ]
+      },
+      "collision_samples": 0,
+      "first_collision": null
+    },
+    "Lead_body_floor": {
+      "minimum": {
+        "time_s": 1.7916666666666667,
+        "phase": "grasp",
+        "distance_m": 0.028045541693706988,
+        "pair": [
+          "Lead/right_knee_link",
+          "floor"
+        ]
+      },
+      "collision_samples": 0,
+      "first_collision": null
+    },
+    "Follow_self": {
+      "minimum": {
+        "time_s": 14.208333333333334,
+        "phase": "living_carry",
+        "distance_m": -0.034769551075923076,
+        "pair": [
+          "Follow/right_ankle_roll_link",
+          "Follow/right_knee_link"
+        ]
+      },
+      "collision_samples": 2323,
+      "first_collision": {
+        "time_s": 0.0,
+        "phase": "approach",
+        "check": "Follow_self",
+        "pair": [
+          "Follow/left_ankle_roll_link",
+          "Follow/left_knee_link"
+        ],
+        "distance_m": -0.029741913330118178
+      }
+    },
+    "Follow_package": {
+      "minimum": {
+        "time_s": 9.020833333333332,
+        "phase": "entry_turn",
+        "distance_m": -0.020247061350104956,
+        "pair": [
+          "Follow/right_hand_middle_0_link",
+          "Carton/Follow_right_strap"
+        ]
+      },
+      "collision_samples": 2100,
+      "first_collision": {
+        "time_s": 1.4583333333333333,
+        "phase": "crouch",
+        "check": "Follow_package",
+        "pair": [
+          "Follow/right_hand_middle_1_link",
+          "Carton/Follow_right_strap"
+        ],
+        "distance_m": -0.0023842178142155796
+      }
+    },
+    "Follow_foot_floor": {
+      "minimum": {
+        "time_s": 37.60416666666667,
+        "phase": "lower",
+        "distance_m": 0.0035812340767557432,
+        "pair": [
+          "Follow/right_ankle_roll_link",
+          "floor"
+        ]
+      },
+      "collision_samples": 0,
+      "first_collision": null
+    },
+    "Follow_body_floor": {
+      "minimum": {
+        "time_s": 1.7916666666666667,
+        "phase": "grasp",
+        "distance_m": 0.028045541693706988,
+        "pair": [
+          "Follow/right_knee_link",
+          "floor"
+        ]
+      },
+      "collision_samples": 0,
+      "first_collision": null
+    },
+    "carton_floor": {
+      "minimum": {
+        "time_s": 0.0,
+        "phase": "approach",
+        "distance_m": 0.0,
+        "pair": [
+          "Carton/carton",
+          "floor"
+        ]
+      },
+      "collision_samples": 0,
+      "first_collision": null
+    }
+  },
+  "kinematics": {
+    "hand_error_m": {
+      "value": 0.0001467477444431012,
+      "time_s": 32.875,
+      "phase": "bedroom_door",
+      "role": "Lead",
+      "part": "right"
+    },
+    "foot_error_m": {
+      "value": 1.2598637345031512e-05,
+      "time_s": 12.770833333333332,
+      "phase": "entry_turn",
+      "role": "Follow",
+      "part": "right"
+    },
+    "support_drift_m": {
+      "value": 1.2650586838523904e-05,
+      "time_s": 10.708333333333334,
+      "phase": "entry_turn",
+      "role": "Lead",
+      "part": "right"
+    },
+    "support_target_drift_m": {
+      "value": 0.0,
+      "time_s": 0.0,
+      "phase": "approach",
+      "role": "Lead",
+      "part": "left"
+    },
+    "joint_delta_rad": {
+      "value": 1.784396012606304,
+      "time_s": 1.0799999999999998,
+      "phase": "crouch",
+      "role": "Follow",
+      "part": "right_wrist_yaw_joint"
+    },
+    "joint_rate_rad_s": {
+      "value": 47.41542687889655,
+      "time_s": 38.5625,
+      "phase": "release",
+      "role": "Lead",
+      "part": "right_wrist_yaw_joint"
+    },
+    "joint_limit_excess_rad": {
+      "value": 0.0,
+      "time_s": 0.0,
+      "phase": "approach",
+      "role": "Lead",
+      "part": "left_ankle_pitch_joint"
+    }
+  },
+  "first_failure": {
+    "time_s": 0.0,
+    "phase": "approach",
+    "check": "Lead_self",
+    "pair": [
+      "Lead/left_ankle_roll_link",
+      "Lead/left_knee_link"
+    ],
+    "distance_m": -0.029741913330095224
+  },
+  "failure_by_check": [
+    {
+      "time_s": 0.0,
+      "phase": "approach",
+      "check": "Lead_self",
+      "pair": [
+        "Lead/left_ankle_roll_link",
+        "Lead/left_knee_link"
+      ],
+      "distance_m": -0.029741913330095224
+    },
+    {
+      "time_s": 0.0,
+      "phase": "approach",
+      "check": "Follow_self",
+      "pair": [
+        "Follow/left_ankle_roll_link",
+        "Follow/left_knee_link"
+      ],
+      "distance_m": -0.029741913330118178
+    },
+    {
+      "value": 0.5279079042568156,
+      "time_s": 0.9583333333333334,
+      "phase": "crouch",
+      "role": "Lead",
+      "part": "left_wrist_pitch_joint",
+      "check": "joint_delta_rad",
+      "limit": 0.3490658503988659,
+      "out_of_tolerance_samples": 6
+    },
+    {
+      "time_s": 1.3333333333333333,
+      "phase": "crouch",
+      "check": "Lead_package",
+      "pair": [
+        "Lead/right_hand_middle_1_link",
+        "Carton/Lead_right_strap"
+      ],
+      "distance_m": -0.0002943564489408246
+    },
+    {
+      "time_s": 1.4583333333333333,
+      "phase": "crouch",
+      "check": "Follow_package",
+      "pair": [
+        "Follow/right_hand_middle_1_link",
+        "Carton/Follow_right_strap"
+      ],
+      "distance_m": -0.0023842178142155796
+    },
+    {
+      "time_s": 27.458333333333332,
+      "phase": "bedroom_align",
+      "check": "Lead_wall",
+      "pair": [
+        "Lead/left_elbow_link",
+        "d02_jamb_B"
+      ],
+      "distance_m": -0.0009175594674349432
+    }
+  ],
+  "sample_pass_count": 0,
+  "passed_prefix_s": null,
+  "phase_sample_counts": {
+    "approach": 25,
+    "crouch": 26,
+    "grasp": 5,
+    "lift": 30,
+    "entry": 263,
+    "entry_turn": 315,
+    "living_carry": 431,
+    "bedroom_align": 409,
+    "bedroom_door": 357,
+    "target_align": 211,
+    "lower": 54,
+    "release": 52,
+    "lead_retreat": 64,
+    "follow_retreat": 63,
+    "complete": 18
+  },
+  "door_pass_times_s": {
+    "d01": {
+      "Carton": {
+        "first_overlap_s": 4.145833333333334,
+        "center_s": 5.914687672867757,
+        "fully_inside_s": 8.729166666666668
+      },
+      "Lead": {
+        "first_overlap_s": 3.229166666666667,
+        "center_s": 3.78538998934223,
+        "fully_inside_s": 4.958333333333333
+      },
+      "Follow": {
+        "first_overlap_s": 6.729166666666666,
+        "center_s": 9.075138761368503,
+        "fully_inside_s": 10.3125
+      }
+    },
+    "d02": {
+      "Carton": {
+        "first_overlap_s": 29.8125,
+        "center_s": 30.796527557496706,
+        "fully_inside_s": 31.59371203888005
+      },
+      "Lead": {
+        "first_overlap_s": 24.541666666666668,
+        "center_s": 29.670336136385473,
+        "fully_inside_s": 30.291666666666668
+      },
+      "Follow": {
+        "first_overlap_s": 31.270833333333336,
+        "center_s": 31.750446470335184,
+        "fully_inside_s": 32.041666666666664
+      }
+    }
+  },
+  "door_windows": {
+    "d01": {
+      "interval_s": [
+        3.229166666666667,
+        10.3125
+      ],
+      "checks": {
+        "Carton_wall": {
+          "distance_m": 0.03999999999999915,
+          "time_s": 4.25,
+          "pair": [
+            "Carton/carton",
+            "d01_jamb_B"
+          ],
+          "collision_samples": 0
+        },
+        "Lead_wall": {
+          "distance_m": 0.09113408543306001,
+          "time_s": 9.3125,
+          "pair": [
+            "Lead/right_shoulder_yaw_link",
+            "G3"
+          ],
+          "collision_samples": 0
+        },
+        "Follow_wall": {
+          "distance_m": 0.048543698178640085,
+          "time_s": 9.458333333333334,
+          "pair": [
+            "Follow/left_shoulder_yaw_link",
+            "d01_jamb_B"
+          ],
+          "collision_samples": 0
+        },
+        "d01_lintel": {
+          "distance_m": 0.13250000000000006,
+          "time_s": 4.25,
+          "pair": [
+            "Carton/top_strap_+1",
+            "d01_lintel"
+          ],
+          "collision_samples": 0
+        }
+      }
+    },
+    "d02": {
+      "interval_s": [
+        24.541666666666668,
+        32.041666666666664
+      ],
+      "checks": {
+        "Carton_wall": {
+          "distance_m": 0.029999999999999805,
+          "time_s": 29.875,
+          "pair": [
+            "Carton/carton",
+            "d02_jamb_A"
+          ],
+          "collision_samples": 0
+        },
+        "Lead_wall": {
+          "distance_m": -0.06068370311615823,
+          "time_s": 28.0,
+          "pair": [
+            "Lead/right_shoulder_yaw_link",
+            "d02_jamb_B"
+          ],
+          "collision_samples": 44
+        },
+        "Follow_wall": {
+          "distance_m": 0.18562312679890525,
+          "time_s": 31.354166666666664,
+          "pair": [
+            "Follow/right_hand_palm_link",
+            "d02_jamb_A"
+          ],
+          "collision_samples": 0
+        },
+        "d02_lintel": {
+          "distance_m": 0.13250000000000006,
+          "time_s": 29.875,
+          "pair": [
+            "Carton/top_strap_+1",
+            "d02_lintel"
+          ],
+          "collision_samples": 0
+        }
+      }
+    }
+  },
+  "all_objects_fully_through_both_doors": true,
+  "final_xy_error_m": 0.0,
+  "final_yaw_error_deg": 0.0,
+  "final_carton_bottom_m": 0.0,
+  "final_carton_clearance_m": {
+    "Lead": 0.44900242560001125,
+    "Follow": 0.35492314320173535
+  },
+  "final_grip_weight": [
+    0.0,
+    0.0
+  ],
+  "completion_poses_reached": true,
+  "task_passed": false,
+  "course": {
+    "variant": "baseline",
+    "coordinate_system": "USD world, +Z up, metres and degrees, right-handed",
+    "duration_s": 42.0,
+    "entry_waypoints_s_xy_yaw": [
+      [
+        3.05,
+        8.15,
+        -9.6857,
+        0.0
+      ],
+      [
+        5.65,
+        7.19,
+        -9.6857,
+        0.0
+      ],
+      [
+        7.65,
+        6.43,
+        -9.6857,
+        0.0
+      ],
+      [
+        8.55,
+        6.38,
+        -9.59,
+        -12.0
+      ],
+      [
+        9.55,
+        6.3,
+        -9.435,
+        -32.0
+      ],
+      [
+        10.5,
+        6.23,
+        -9.28,
+        -53.0
+      ],
+      [
+        11.55,
+        6.12,
+        -9.15,
+        -76.0
+      ],
+      [
+        12.3,
+        6.1,
+        -9.06,
+        -90.0
+      ],
+      [
+        13.25,
+        6.12,
+        -8.88,
+        -90.0
+      ]
+    ],
+    "entry_reused_until_s": 13.25,
+    "suffix_waypoints_s_xy_yaw": [
+      [
+        13.25,
+        6.12,
+        -8.88,
+        -90.0
+      ],
+      [
+        14.45,
+        6.195,
+        -8.58,
+        -90.0
+      ],
+      [
+        18.6,
+        6.385,
+        -7.0,
+        -90.0
+      ],
+      [
+        22.8,
+        6.7,
+        -5.23,
+        -90.0
+      ],
+      [
+        25.8,
+        6.7,
+        -4.93,
+        -0.0
+      ],
+      [
+        28.8,
+        6.7,
+        -3.1603,
+        -0.0
+      ],
+      [
+        34.464641788482645,
+        3.45,
+        -3.1603,
+        -0.0
+      ],
+      [
+        36.8,
+        2.7,
+        -2.05,
+        -90.0
+      ]
+    ],
+    "suffix_interpolation": "smoothstep along each preserved straight pose segment",
+    "phase_starts_s": {
+      "approach": 0.0,
+      "crouch": 0.81,
+      "grasp": 1.76,
+      "lift": 1.9,
+      "entry": 3.05,
+      "entry_turn": 7.65,
+      "living_carry": 13.25,
+      "bedroom_align": 22.8,
+      "bedroom_door": 28.8,
+      "target_align": 34.464641788482645,
+      "lower": 36.8,
+      "release": 37.9,
+      "lead_retreat": 38.949999999999996,
+      "follow_retreat": 40.15,
+      "complete": 41.35
+    },
+    "four_hand_hold_s": [
+      1.86,
+      37.9
+    ],
+    "nominal_standoff_m": 0.8,
+    "local_lead_standoff_m": 0.72,
+    "local_lead_standoff_transition_s": [
+      [
+        22.8,
+        28.8
+      ],
+      [
+        32.3,
+        33.3
+      ]
+    ],
+    "carry_bottom_m": 0.075,
+    "retreat_distances_m": {
+      "Lead": 0.42,
+      "Follow": 0.32
+    }
+  },
+  "entry": {
+    "sampling": {
+      "sample_count": 665,
+      "min_dt_s": 0.00014927979954570958,
+      "max_dt_s": 0.04166666666666696,
+      "max_center_or_root_step_m": 0.011094599400498062,
+      "max_yaw_step_deg": 0.5161484706909647
+    },
+    "clearances": {
+      "Carton_wall": {
+        "minimum": {
+          "time_s": 4.25,
+          "phase": "entry",
+          "distance_m": 0.03999999999999915,
+          "pair": [
+            "Carton/carton",
+            "d01_jamb_B"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "Lead_wall": {
+        "minimum": {
+          "time_s": 9.3125,
+          "phase": "entry_turn",
+          "distance_m": 0.09113408543306001,
+          "pair": [
+            "Lead/right_shoulder_yaw_link",
+            "G3"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "Follow_wall": {
+        "minimum": {
+          "time_s": 9.458333333333334,
+          "phase": "entry_turn",
+          "distance_m": 0.048543698178640085,
+          "pair": [
+            "Follow/left_shoulder_yaw_link",
+            "d01_jamb_B"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "d01_lintel": {
+        "minimum": {
+          "time_s": 4.25,
+          "phase": "entry",
+          "distance_m": 0.13250000000000006,
+          "pair": [
+            "Carton/top_strap_+1",
+            "d01_lintel"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "d02_lintel": {
+        "minimum": {
+          "time_s": 13.25,
+          "phase": "living_carry",
+          "distance_m": 4.521681650232432,
+          "pair": [
+            "Lead/torso_link/mesh",
+            "d02_lintel"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "inter_robot": {
+        "minimum": {
+          "time_s": 12.270833333333332,
+          "phase": "entry_turn",
+          "distance_m": 0.9837166896134742,
+          "pair": [
+            "Lead/right_hand_middle_0_link",
+            "Follow/left_hand_middle_0_link"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "Lead_self": {
+        "minimum": {
+          "time_s": 12.125,
+          "phase": "entry_turn",
+          "distance_m": -0.034184975617085014,
+          "pair": [
+            "Lead/right_ankle_roll_link",
+            "Lead/right_knee_link"
+          ]
+        },
+        "collision_samples": 665,
+        "first_collision": {
+          "time_s": 0.0,
+          "phase": "approach",
+          "check": "Lead_self",
+          "pair": [
+            "Lead/left_ankle_roll_link",
+            "Lead/left_knee_link"
+          ],
+          "distance_m": -0.029741913330095224
+        }
+      },
+      "Lead_package": {
+        "minimum": {
+          "time_s": 10.375,
+          "phase": "entry_turn",
+          "distance_m": -0.020247061553560642,
+          "pair": [
+            "Lead/right_hand_middle_0_link",
+            "Carton/Lead_right_strap"
+          ]
+        },
+        "collision_samples": 625,
+        "first_collision": {
+          "time_s": 1.3333333333333333,
+          "phase": "crouch",
+          "check": "Lead_package",
+          "pair": [
+            "Lead/right_hand_middle_1_link",
+            "Carton/Lead_right_strap"
+          ],
+          "distance_m": -0.0002943564489408246
+        }
+      },
+      "Lead_foot_floor": {
+        "minimum": {
+          "time_s": 2.2916666666666665,
+          "phase": "lift",
+          "distance_m": 0.0035813006485166457,
+          "pair": [
+            "Lead/left_ankle_roll_link",
+            "floor"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "Lead_body_floor": {
+        "minimum": {
+          "time_s": 1.7916666666666667,
+          "phase": "grasp",
+          "distance_m": 0.028045541693706988,
+          "pair": [
+            "Lead/right_knee_link",
+            "floor"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "Follow_self": {
+        "minimum": {
+          "time_s": 3.6666666666666665,
+          "phase": "entry",
+          "distance_m": -0.03415986657349813,
+          "pair": [
+            "Follow/right_ankle_roll_link",
+            "Follow/right_knee_link"
+          ]
+        },
+        "collision_samples": 665,
+        "first_collision": {
+          "time_s": 0.0,
+          "phase": "approach",
+          "check": "Follow_self",
+          "pair": [
+            "Follow/left_ankle_roll_link",
+            "Follow/left_knee_link"
+          ],
+          "distance_m": -0.029741913330118178
+        }
+      },
+      "Follow_package": {
+        "minimum": {
+          "time_s": 9.020833333333332,
+          "phase": "entry_turn",
+          "distance_m": -0.020247061350104956,
+          "pair": [
+            "Follow/right_hand_middle_0_link",
+            "Carton/Follow_right_strap"
+          ]
+        },
+        "collision_samples": 622,
+        "first_collision": {
+          "time_s": 1.4583333333333333,
+          "phase": "crouch",
+          "check": "Follow_package",
+          "pair": [
+            "Follow/right_hand_middle_1_link",
+            "Carton/Follow_right_strap"
+          ],
+          "distance_m": -0.0023842178142155796
+        }
+      },
+      "Follow_foot_floor": {
+        "minimum": {
+          "time_s": 2.2916666666666665,
+          "phase": "lift",
+          "distance_m": 0.0035813006485166457,
+          "pair": [
+            "Follow/left_ankle_roll_link",
+            "floor"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "Follow_body_floor": {
+        "minimum": {
+          "time_s": 1.7916666666666667,
+          "phase": "grasp",
+          "distance_m": 0.028045541693706988,
+          "pair": [
+            "Follow/right_knee_link",
+            "floor"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "carton_floor": {
+        "minimum": {
+          "time_s": 0.0,
+          "phase": "approach",
+          "distance_m": 0.0,
+          "pair": [
+            "Carton/carton",
+            "floor"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      }
+    },
+    "kinematics": {
+      "hand_error_m": {
+        "value": 0.00014397876149315226,
+        "time_s": 2.75,
+        "phase": "lift",
+        "role": "Lead",
+        "part": "left"
+      },
+      "foot_error_m": {
+        "value": 1.2598637345031512e-05,
+        "time_s": 12.770833333333332,
+        "phase": "entry_turn",
+        "role": "Follow",
+        "part": "right"
+      },
+      "support_drift_m": {
+        "value": 1.2650586838523904e-05,
+        "time_s": 10.708333333333334,
+        "phase": "entry_turn",
+        "role": "Lead",
+        "part": "right"
+      },
+      "support_target_drift_m": {
+        "value": 0.0,
+        "time_s": 0.0,
+        "phase": "approach",
+        "role": "Lead",
+        "part": "left"
+      },
+      "joint_delta_rad": {
+        "value": 1.784396012606304,
+        "time_s": 1.0799999999999998,
+        "phase": "crouch",
+        "role": "Follow",
+        "part": "right_wrist_yaw_joint"
+      },
+      "joint_rate_rad_s": {
+        "value": 46.5494611984256,
+        "time_s": 1.0799999999999998,
+        "phase": "crouch",
+        "role": "Follow",
+        "part": "right_wrist_yaw_joint"
+      },
+      "joint_limit_excess_rad": {
+        "value": 0.0,
+        "time_s": 0.0,
+        "phase": "approach",
+        "role": "Lead",
+        "part": "left_ankle_pitch_joint"
+      }
+    },
+    "first_failure": {
+      "time_s": 0.0,
+      "phase": "approach",
+      "check": "Lead_self",
+      "pair": [
+        "Lead/left_ankle_roll_link",
+        "Lead/left_knee_link"
+      ],
+      "distance_m": -0.029741913330095224
+    },
+    "failure_by_check": [
+      {
+        "time_s": 0.0,
+        "phase": "approach",
+        "check": "Lead_self",
+        "pair": [
+          "Lead/left_ankle_roll_link",
+          "Lead/left_knee_link"
+        ],
+        "distance_m": -0.029741913330095224
+      },
+      {
+        "time_s": 0.0,
+        "phase": "approach",
+        "check": "Follow_self",
+        "pair": [
+          "Follow/left_ankle_roll_link",
+          "Follow/left_knee_link"
+        ],
+        "distance_m": -0.029741913330118178
+      },
+      {
+        "value": 0.5279079042568156,
+        "time_s": 0.9583333333333334,
+        "phase": "crouch",
+        "role": "Lead",
+        "part": "left_wrist_pitch_joint",
+        "check": "joint_delta_rad",
+        "limit": 0.3490658503988659,
+        "out_of_tolerance_samples": 4
+      },
+      {
+        "time_s": 1.3333333333333333,
+        "phase": "crouch",
+        "check": "Lead_package",
+        "pair": [
+          "Lead/right_hand_middle_1_link",
+          "Carton/Lead_right_strap"
+        ],
+        "distance_m": -0.0002943564489408246
+      },
+      {
+        "time_s": 1.4583333333333333,
+        "phase": "crouch",
+        "check": "Follow_package",
+        "pair": [
+          "Follow/right_hand_middle_1_link",
+          "Carton/Follow_right_strap"
+        ],
+        "distance_m": -0.0023842178142155796
+      }
+    ],
+    "sample_pass_count": 0,
+    "passed_prefix_s": null,
+    "phase_sample_counts": {
+      "approach": 25,
+      "crouch": 26,
+      "grasp": 5,
+      "lift": 30,
+      "entry": 263,
+      "entry_turn": 315,
+      "living_carry": 1
+    }
+  },
+  "coarse": {
+    "sampling": {
+      "sample_count": 1009,
+      "min_dt_s": 0.0416666666666643,
+      "max_dt_s": 0.041666666666671404,
+      "max_center_or_root_step_m": 0.05604843919348635,
+      "max_yaw_step_deg": 2.4080459505159197
+    },
+    "clearances": {
+      "Carton_wall": {
+        "minimum": {
+          "time_s": 29.875,
+          "phase": "bedroom_door",
+          "distance_m": 0.029999999999999805,
+          "pair": [
+            "Carton/carton",
+            "d02_jamb_A"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "Lead_wall": {
+        "minimum": {
+          "time_s": 28.0,
+          "phase": "bedroom_align",
+          "distance_m": -0.06068370311615823,
+          "pair": [
+            "Lead/right_shoulder_yaw_link",
+            "d02_jamb_B"
+          ]
+        },
+        "collision_samples": 16,
+        "first_collision": {
+          "time_s": 27.458333333333332,
+          "phase": "bedroom_align",
+          "check": "Lead_wall",
+          "pair": [
+            "Lead/left_elbow_link",
+            "d02_jamb_B"
+          ],
+          "distance_m": -0.0009175594674349432
+        }
+      },
+      "Follow_wall": {
+        "minimum": {
+          "time_s": 9.458333333333334,
+          "phase": "entry_turn",
+          "distance_m": 0.048543698178640085,
+          "pair": [
+            "Follow/left_shoulder_yaw_link",
+            "d01_jamb_B"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "d01_lintel": {
+        "minimum": {
+          "time_s": 4.25,
+          "phase": "entry",
+          "distance_m": 0.13250000000000006,
+          "pair": [
+            "Carton/top_strap_+1",
+            "d01_lintel"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "d02_lintel": {
+        "minimum": {
+          "time_s": 29.875,
+          "phase": "bedroom_door",
+          "distance_m": 0.13250000000000006,
+          "pair": [
+            "Carton/top_strap_+1",
+            "d02_lintel"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "inter_robot": {
+        "minimum": {
+          "time_s": 22.833333333333332,
+          "phase": "bedroom_align",
+          "distance_m": 0.9837163105734441,
+          "pair": [
+            "Lead/right_hand_middle_0_link",
+            "Follow/left_hand_middle_0_link"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "Lead_self": {
+        "minimum": {
+          "time_s": 13.583333333333334,
+          "phase": "living_carry",
+          "distance_m": -0.03457539638408473,
+          "pair": [
+            "Lead/right_ankle_roll_link",
+            "Lead/right_knee_link"
+          ]
+        },
+        "collision_samples": 1009,
+        "first_collision": {
+          "time_s": 0.0,
+          "phase": "approach",
+          "check": "Lead_self",
+          "pair": [
+            "Lead/left_ankle_roll_link",
+            "Lead/left_knee_link"
+          ],
+          "distance_m": -0.029741913330095224
+        }
+      },
+      "Lead_package": {
+        "minimum": {
+          "time_s": 31.208333333333332,
+          "phase": "bedroom_door",
+          "distance_m": -0.03302602672652721,
+          "pair": [
+            "Lead/right_knee_link",
+            "Carton/carton"
+          ]
+        },
+        "collision_samples": 886,
+        "first_collision": {
+          "time_s": 1.3333333333333333,
+          "phase": "crouch",
+          "check": "Lead_package",
+          "pair": [
+            "Lead/right_hand_middle_1_link",
+            "Carton/Lead_right_strap"
+          ],
+          "distance_m": -0.0002943564489408246
+        }
+      },
+      "Lead_foot_floor": {
+        "minimum": {
+          "time_s": 2.2916666666666665,
+          "phase": "lift",
+          "distance_m": 0.0035813006485166457,
+          "pair": [
+            "Lead/left_ankle_roll_link",
+            "floor"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "Lead_body_floor": {
+        "minimum": {
+          "time_s": 1.7916666666666667,
+          "phase": "grasp",
+          "distance_m": 0.028045541693706988,
+          "pair": [
+            "Lead/right_knee_link",
+            "floor"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "Follow_self": {
+        "minimum": {
+          "time_s": 14.208333333333334,
+          "phase": "living_carry",
+          "distance_m": -0.034769551075923076,
+          "pair": [
+            "Follow/right_ankle_roll_link",
+            "Follow/right_knee_link"
+          ]
+        },
+        "collision_samples": 1009,
+        "first_collision": {
+          "time_s": 0.0,
+          "phase": "approach",
+          "check": "Follow_self",
+          "pair": [
+            "Follow/left_ankle_roll_link",
+            "Follow/left_knee_link"
+          ],
+          "distance_m": -0.029741913330118178
+        }
+      },
+      "Follow_package": {
+        "minimum": {
+          "time_s": 9.041666666666666,
+          "phase": "entry_turn",
+          "distance_m": -0.0202470613497268,
+          "pair": [
+            "Follow/right_hand_middle_0_link",
+            "Carton/Follow_right_strap"
+          ]
+        },
+        "collision_samples": 883,
+        "first_collision": {
+          "time_s": 1.4583333333333333,
+          "phase": "crouch",
+          "check": "Follow_package",
+          "pair": [
+            "Follow/right_hand_middle_1_link",
+            "Carton/Follow_right_strap"
+          ],
+          "distance_m": -0.0023842178142155796
+        }
+      },
+      "Follow_foot_floor": {
+        "minimum": {
+          "time_s": 2.2916666666666665,
+          "phase": "lift",
+          "distance_m": 0.0035813006485166457,
+          "pair": [
+            "Follow/left_ankle_roll_link",
+            "floor"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "Follow_body_floor": {
+        "minimum": {
+          "time_s": 1.7916666666666667,
+          "phase": "grasp",
+          "distance_m": 0.028045541693706988,
+          "pair": [
+            "Follow/right_knee_link",
+            "floor"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      },
+      "carton_floor": {
+        "minimum": {
+          "time_s": 0.0,
+          "phase": "approach",
+          "distance_m": 0.0,
+          "pair": [
+            "Carton/carton",
+            "floor"
+          ]
+        },
+        "collision_samples": 0,
+        "first_collision": null
+      }
+    },
+    "kinematics": {
+      "hand_error_m": {
+        "value": 0.0001467477444431012,
+        "time_s": 32.875,
+        "phase": "bedroom_door",
+        "role": "Lead",
+        "part": "right"
+      },
+      "foot_error_m": {
+        "value": 1.2134746308101435e-05,
+        "time_s": 18.166666666666668,
+        "phase": "living_carry",
+        "role": "Lead",
+        "part": "left"
+      },
+      "support_drift_m": {
+        "value": 1.2603064468422824e-05,
+        "time_s": 23.583333333333332,
+        "phase": "bedroom_align",
+        "role": "Follow",
+        "part": "right"
+      },
+      "support_target_drift_m": {
+        "value": 0.0,
+        "time_s": 0.0,
+        "phase": "approach",
+        "role": "Lead",
+        "part": "left"
+      },
+      "joint_delta_rad": {
+        "value": 1.7827372378612822,
+        "time_s": 1.0833333333333333,
+        "phase": "crouch",
+        "role": "Follow",
+        "part": "right_wrist_yaw_joint"
+      },
+      "joint_rate_rad_s": {
+        "value": 42.78569370867093,
+        "time_s": 1.0833333333333333,
+        "phase": "crouch",
+        "role": "Follow",
+        "part": "right_wrist_yaw_joint"
+      },
+      "joint_limit_excess_rad": {
+        "value": 0.0,
+        "time_s": 0.0,
+        "phase": "approach",
+        "role": "Lead",
+        "part": "left_ankle_pitch_joint"
+      }
+    },
+    "first_failure": {
+      "time_s": 0.0,
+      "phase": "approach",
+      "check": "Lead_self",
+      "pair": [
+        "Lead/left_ankle_roll_link",
+        "Lead/left_knee_link"
+      ],
+      "distance_m": -0.029741913330095224
+    },
+    "failure_by_check": [
+      {
+        "time_s": 0.0,
+        "phase": "approach",
+        "check": "Lead_self",
+        "pair": [
+          "Lead/left_ankle_roll_link",
+          "Lead/left_knee_link"
+        ],
+        "distance_m": -0.029741913330095224
+      },
+      {
+        "time_s": 0.0,
+        "phase": "approach",
+        "check": "Follow_self",
+        "pair": [
+          "Follow/left_ankle_roll_link",
+          "Follow/left_knee_link"
+        ],
+        "distance_m": -0.029741913330118178
+      },
+      {
+        "value": 0.6332982060016994,
+        "time_s": 0.9583333333333334,
+        "phase": "crouch",
+        "role": "Lead",
+        "part": "left_wrist_pitch_joint",
+        "check": "joint_delta_rad",
+        "limit": 0.3490658503988659,
+        "out_of_tolerance_samples": 6
+      },
+      {
+        "time_s": 1.3333333333333333,
+        "phase": "crouch",
+        "check": "Lead_package",
+        "pair": [
+          "Lead/right_hand_middle_1_link",
+          "Carton/Lead_right_strap"
+        ],
+        "distance_m": -0.0002943564489408246
+      },
+      {
+        "time_s": 1.4583333333333333,
+        "phase": "crouch",
+        "check": "Follow_package",
+        "pair": [
+          "Follow/right_hand_middle_1_link",
+          "Carton/Follow_right_strap"
+        ],
+        "distance_m": -0.0023842178142155796
+      },
+      {
+        "time_s": 27.458333333333332,
+        "phase": "bedroom_align",
+        "check": "Lead_wall",
+        "pair": [
+          "Lead/left_elbow_link",
+          "d02_jamb_B"
+        ],
+        "distance_m": -0.0009175594674349432
+      }
+    ],
+    "sample_pass_count": 0,
+    "passed_prefix_s": null,
+    "phase_sample_counts": {
+      "approach": 20,
+      "crouch": 23,
+      "grasp": 3,
+      "lift": 28,
+      "entry": 110,
+      "entry_turn": 134,
+      "living_carry": 230,
+      "bedroom_align": 144,
+      "bedroom_door": 136,
+      "target_align": 56,
+      "lower": 26,
+      "release": 25,
+      "lead_retreat": 29,
+      "follow_retreat": 29,
+      "complete": 16
+    }
+  },
+  "entry_to_living_join_at_13_25_s": {
+    "Carton": {
+      "one_sided_position_difference_m": 3.1459889227947247e-06,
+      "incoming_speed_m_s": 1.8698447650460934e-06,
+      "outgoing_speed_m_s": 7.158153386536769e-07
+    },
+    "Lead": {
+      "one_sided_position_difference_m": 3.1459889227947247e-06,
+      "incoming_speed_m_s": 1.8698430267510174e-06,
+      "outgoing_speed_m_s": 7.158170619726765e-07
+    },
+    "Follow": {
+      "one_sided_position_difference_m": 3.1459889227947247e-06,
+      "incoming_speed_m_s": 1.8698430267510174e-06,
+      "outgoing_speed_m_s": 7.158170619726765e-07
+    },
+    "Lead_left_foot_target": {
+      "one_sided_position_difference_m": 0.0,
+      "incoming_speed_m_s": 8.881851959378541e-13,
+      "outgoing_speed_m_s": 8.881851959378541e-13
+    },
+    "Lead_right_foot_target": {
+      "one_sided_position_difference_m": 5.26622670162717e-06,
+      "incoming_speed_m_s": 3.469446951953614e-15,
+      "outgoing_speed_m_s": 5.423175208694192e-06
+    },
+    "Follow_left_foot_target": {
+      "one_sided_position_difference_m": 5.267153742801997e-06,
+      "incoming_speed_m_s": 3.469446951953614e-15,
+      "outgoing_speed_m_s": 5.4272688739945985e-06
+    },
+    "Follow_right_foot_target": {
+      "one_sided_position_difference_m": 0.0,
+      "incoming_speed_m_s": 8.881851959378541e-13,
+      "outgoing_speed_m_s": 8.881851959378541e-13
+    }
+  },
+  "limits": {
+    "hand_error_m": 0.002,
+    "foot_error_m": 0.002,
+    "support_drift_m": 0.002,
+    "support_target_drift_m": 1e-07,
+    "joint_delta_rad": 0.3490658503988659,
+    "joint_limit_excess_rad": 1e-07
+  },
+  "wall_height_m": 2.4,
+  "door_clear_height_m": 2.0,
+  "carton_size_m": [
+    1.02,
+    0.75,
+    1.79
+  ],
+  "floor_source": "data/attempt_01/floorplan.json",
+  "carton_source": "data/attempt_01/sofa.json",
+  "openusd_version": "0.26.11",
+  "python_fcl_version": "0.7.0.11",
+  "geometry_solver_fallbacks": {
+    "penetration_roundoff_bound": 447,
+    "penetration_sat": 6951,
+    "penetration_second_solver": 5
+  },
+  "d02_clear_width_override_m": null,
+  "ground_penetration_tolerance_m": 0.002
+}
