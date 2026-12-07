@@ -1,0 +1,24 @@
+Isaac Sim 6.2 headless PhysX startup
+
+By installing or using Omniverse Kit, I agree to the terms of NVIDIA OMNIVERSE LICENSE AGREEMENT (EULA)
+in https://docs.omniverse.nvidia.com/platform/latest/common/NVIDIA_Omniverse_License_Agreement.html
+
+Unable to bootstrap inner kit kernel: EULA not accepted. Set OMNI_KIT_ACCEPT_EULA=YES to accept the EULA non-interactively.
+ERROR conda.cli.main_run:execute(127): `conda run python scripts/attempt_04/physics_smoke.py` failed. (See above for error)
+Do you accept the EULA? (Yes/No):
+
+Standard Isaac Sim experience, after setting OMNI_KIT_ACCEPT_EULA=YES (excerpt)
+Failed to resolve extension dependencies.
+No versions of isaacsim.anim.robot.schema that satisfies: isaacsim.exp.base-6.2.0 depends on isaacsim.anim.robot.schema version *
+
+Minimal PhysX experience, after setting OMNI_KIT_ACCEPT_EULA=YES (excerpt)
+Isaac Sim 6.2 headless PhysX startup
+PhysX stepped 36 times at 0.008333333 s. Final cube center z=0.100000 m.
+Kit closed
+PhysX probe exit status: 0
+
+G1 standing, same minimal experience (excerpt)
+PhysX standing: 43 driven DOFs, 360 records at 120 Hz
+Standing passed=True
+Kit closed
+Standing trial exit status: 0
