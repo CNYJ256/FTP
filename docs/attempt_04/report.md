@@ -126,6 +126,21 @@
 
 最终 NPZ 保存 **5,041 × 2 × 43** 的具名关节角、原时和新时、支撑与接触事件、箱体和基座位姿、手脚目标及重建值。独立从正常入口重建源文件的 SHA-256 一致，并核对了最终 NPZ 的读回位置、时钟、判定和哈希。通过区间为 **[0, 252] s**，`task_passed=True`。双机结论覆盖所检几何、关节和时间网格的运动学参考。动力学实测覆盖标准 Kit 的单机无载站立。[合格运动学参考](../../data/attempt_04/accepted/reference_motion.npz)
 
+## 双机搬运视频
+
+成片使用合格的 0–252 s 双机运动学参考，以 6 倍速回放从就位、抓取、起抬、过两道门到箱体落地、松手和撤离的完整过程。后机在片中约 10.28 s 和 32.21 s 通过入户门和主卧门，箱体在 37.90 s 落地。回放使用 0.8 m 半高墙，USD 的 `/World/Cameras/Move` 为跟拍机位，`/World/Cameras/Overhead` 为俯视机位。[MP4 成片](../../render/attempt_04/dual_move.mp4) · [USD 回放](../../usd/attempt_04/dual_move.usdc) · [合格运动学参考](../../data/attempt_04/accepted/reference_motion.npz)
+
+用 OpenUSD 26.11 打开回放场景并核对源 NPZ 哈希及资产引用。逐帧核对 1,009 个姿态的阶段标签、四个腕部握持标记和四个踝点，世界坐标最大差异低于 10⁻⁸ m。当前会话的 Isaac Sim 无界面采集停在 NVIDIA 许可提示，改用 Blender 5.3.0 EEVEE 从同一 USD 渲染。成片前目检了抓取、主卧门通行及落位松手三个样片。成片为 1280 × 720、24 fps 的 H.264 MP4，时长 42.041667 s，FFprobe 完整解码 1,009 帧。
+
+从仓库根目录复跑。将 `$attempt04Blender` 设为 Blender 可执行文件的路径。样片可用 `--reuse-scene --excerpt 30 32.5 --video <样片路径>`，时间参数采用视频时间。[回放入口](../../scripts/attempt_04/render_replay.py) · [独立 OpenUSD 安装](../attempt_03/report.md#查看和复跑)
+
+```powershell
+$attempt04Usd = Join-Path $env:TEMP 'isaac-attempt03-openusd'
+conda run --no-capture-output -n torch python scripts/attempt_04/render_replay.py --openusd-path $attempt04Usd --build-only
+conda run --no-capture-output -n torch python scripts/attempt_04/render_replay.py --openusd-path $attempt04Usd --blender $attempt04Blender --reuse-scene
+conda run --no-capture-output -n torch python scripts/attempt_04/render_replay.py --openusd-path $attempt04Usd --verify-only
+```
+
 ## 复跑
 
 Windows 下从仓库根目录在 Conda `torch` 中运行。离线检查使用 Python 3.12.13、独立 OpenUSD 26.11 及 python-fcl 0.7.0.11。[环境安装](../attempt_03/report.md#查看和复跑)
