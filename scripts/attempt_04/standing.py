@@ -7,7 +7,7 @@ from pathlib import Path
 
 import numpy as np
 
-from physics_smoke import PHYSICS_HZ, create_stage, manual_simulation, simulation_app
+from physics_smoke import PHYSICS_HZ, create_stage, experience_name, manual_simulation, simulation_app
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -172,7 +172,8 @@ def summarize(rows, height, self_collision):
     )
     rows.update(base_tilt_deg=tilt, joint_tracking_error_deg=joint_error, both_feet_contact=both_contact)
     return dict(
-        isaac_sim=version("isaacsim"), backend="PhysX CPU, stock PhysX variant, force position drives",
+        isaac_sim=version("isaacsim"), kit_experience=experience_name(),
+        backend="PhysX CPU, stock PhysX variant, force position drives",
         free_floating_base=True, self_collision_enabled=self_collision, gravity_m_s2=9.81,
         floor_static_friction=0.8, floor_dynamic_friction=0.7, floor_restitution=0.0,
         initial_pelvis_height_m=height, initial_joint_target_source="reference_motion.npz, Lead, 0 s",
@@ -215,6 +216,7 @@ def main():
             np.testing.assert_array_equal(readback["time_s"], rows["time_s"])
             np.testing.assert_array_equal(readback["joint_angle_rad"], rows["joint_angle_rad"])
         print(f"Standing passed={result['passed']}; saved {trace} and {report}", flush=True)
+        del stage
     print("Kit closed", flush=True)
 
 

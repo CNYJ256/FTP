@@ -22,3 +22,13 @@ PhysX standing: 43 driven DOFs, 360 records at 120 Hz
 Standing passed=True
 Kit closed
 Standing trial exit status: 0
+
+Standard Isaac Sim experience, after installing the three 6.2.0.0 extscache wheels (excerpt)
+[ext: isaacsim.anim.robot.schema-0.1.1] startup
+PhysX stepped 36 times at 0.008333333 s. Final cube center z=0.100000 m.
+Simulation App Shutting Down
+Standard probe exit status with Kit fast shutdown: 0
+PhysX standing: 43 driven DOFs, 360 records at 120 Hz
+Standing passed=True
+Simulation App Shutting Down
+Standard standing exit status with Kit fast shutdown: 0

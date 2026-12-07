@@ -1,20 +1,28 @@
 """Start Isaac Sim, step a falling cube with PhysX, and close Kit."""
 
 from contextlib import contextmanager
+from os import environ
 from pathlib import Path
 from traceback import print_exc
 
 
 PHYSICS_HZ = 120
 EXPERIENCE = Path(__file__).with_name("physics_headless.kit")
+STANDARD_EXPERIENCE = "isaacsim.exp.base.python.kit"
+
+
+def experience_name():
+    return STANDARD_EXPERIENCE if environ.get("ISAAC_ATTEMPT04_STANDARD_KIT") == "1" else EXPERIENCE.name
 
 
 @contextmanager
 def simulation_app():
     from isaacsim import SimulationApp
 
-    app = SimulationApp({"headless": True, "multi_gpu": False, "fast_shutdown": False},
-                        experience=str(EXPERIENCE))
+    standard = experience_name() == STANDARD_EXPERIENCE
+    experience = Path(environ["EXP_PATH"], STANDARD_EXPERIENCE) if standard else EXPERIENCE
+    app = SimulationApp({"headless": True, "multi_gpu": False, "fast_shutdown": standard},
+                        experience=str(experience))
     try:
         yield app
     except BaseException:
@@ -85,6 +93,7 @@ def main():
                 raise RuntimeError(f"Unexpected cube height after gravity and ground contact: {z:.6f} m")
             print(f"PhysX stepped {steps} times at {dt:.9f} s. Final cube center z={z:.6f} m.",
                   flush=True)
+        del cube, body, stage
     print("Kit closed", flush=True)
 
 
