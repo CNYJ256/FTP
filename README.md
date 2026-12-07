@@ -58,3 +58,7 @@ USD 从第 0 帧播放。`/World/Cameras/Move` 用于观看起抬和过门，`/W
 ```powershell
 conda run -n torch python scripts/attempt_02/preview.py
 ```
+
+## 实验三的全流程验证
+
+双 G1 候选轨迹沿用实验二的入户动作，调整主卧门前的箱体路线，再进入主卧落位、松手并分步退开。调整消除了基线前机与主卧门垛的冲突。完整候选仍检出机器人自身相交、手与竖向绑带相交及腕关节突变，未通过实验三验收。[实验三报告与复跑](docs/attempt_03/report.md) · [MP4](render/attempt_03/dual_move.mp4) · [USD](usd/attempt_03/dual_move.usdc) · [运动学参考轨迹](data/attempt_03/reference_motion.npz)
