@@ -150,7 +150,7 @@ def verify_scene(path, rows, indices):
     return max_marker_error
 
 
-def render_blender(stage_path, directory, first, stop):
+def render_blender(stage_path, directory, first, stop, size=SIZE):
     import bpy
     from mathutils import Vector
 
@@ -205,7 +205,7 @@ def render_blender(stage_path, directory, first, stop):
     scene.world.node_tree.nodes.get("Background").inputs[0].default_value = (.19, .23, .29, 1)
     scene.render.engine = "BLENDER_EEVEE"
     scene.eevee.taa_render_samples = 8
-    scene.render.resolution_x, scene.render.resolution_y = SIZE
+    scene.render.resolution_x, scene.render.resolution_y = size
     scene.render.resolution_percentage = 100
     scene.render.fps = FPS
     scene.render.image_settings.file_format = "PNG"
