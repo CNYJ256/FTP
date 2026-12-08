@@ -108,6 +108,29 @@ PhysX 读回试件质量 0.500 kg，质心在试件局部 `(0, 0, 0.650)` m，�
 
 冻结该目标后用正式入口独立重置三次，每轮读回 2,412 个逐步观测和 124,065 条接触记录，三次均通过。三轮的目标、轨迹及原始接触文件分别与通过几何复查的第七版同哈希。输入可由 `step.py`、`step_landing.py` 与 `step_grip.py` 依次重建，全部 187 个具名关键帧与冻结输入一致。[正式回合 1](../../data/attempt_05/runs/loaded_step_0p5kg/run_01/verification.json) · [回合 2](../../data/attempt_05/runs/loaded_step_0p5kg/run_02/verification.json) · [回合 3](../../data/attempt_05/runs/loaded_step_0p5kg/run_03/verification.json)
 
+### 七版带载一步回放
+
+用 `loaded_step_v1` 至 `loaded_step_v7` 的 PhysX 反馈重建 43 路关节、基座和试件位姿。七段均采用同一机位，按实测时间以 1280 × 720、24 fps 输出 H.264 MP4。每段保留第一帧与最后一帧实测观测，画面标注仿真时间、动作阶段及该回合验收结果。表中时刻为仿真终点，视频时长包含最后一帧的显示时间。
+
+| 视频 | 仿真终点 | 实测结果 |
+| --- | ---: | --- |
+| [第 1 版](../../render/attempt_05/loaded_step_v1.mp4) | 13.500 s | 换支撑后失握，跌倒终止 |
+| [第 2 版](../../render/attempt_05/loaded_step_v2.mp4) | 14.875 s | 落脚后双脚支撑未恢复，跌倒终止 |
+| [第 3 版](../../render/attempt_05/loaded_step_v3.mp4) | 14.442 s | 右脚提前接地，未能停稳后跌倒 |
+| [第 4 版](../../render/attempt_05/loaded_step_v4.mp4) | 20.100 s | 完成时序，下降时碰到锚件 |
+| [第 5 版](../../render/attempt_05/loaded_step_v5.mp4) | 20.100 s | 完成时序，仍有锚件接触和足底漂移 |
+| [第 6 版](../../render/attempt_05/loaded_step_v6.mp4) | 20.100 s | 完成时序，仍有锚件接触和足底漂移 |
+| [第 7 版](../../render/attempt_05/loaded_step_v7.mp4) | 20.100 s | 带载一步、放下和释放通过 |
+
+以 Blender 5.3 EEVEE 离线渲染。生成过程中逐帧回读基座、试件、两腕和两踝的位置，FFprobe 完整解码检查每段交付视频。[源轨迹哈希和视频校验记录](../../render/attempt_05/validation.json)
+
+```powershell
+$attempt05Usd = Join-Path $env:TEMP 'isaac-attempt03-openusd'
+conda run --no-capture-output -n torch python scripts/attempt_05/render_replay.py --blender $attempt05Blender --openusd-path $attempt05Usd
+```
+
+将 `$attempt05Blender` 指向 Blender 可执行文件，FFmpeg 和 FFprobe 需在 `PATH` 中。附加 `--versions 7` 可独立复跑第 7 版。
+
 ## 复跑无载基线
 
 从仓库根目录运行。已阅读并同意 NVIDIA Omniverse EULA 时，在当前 PowerShell 会话按[实验四的标准 Kit 启动说明](../attempt_04/report.md#复跑)设置 `OMNI_KIT_ACCEPT_EULA`。
