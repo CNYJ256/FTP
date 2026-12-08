@@ -1,0 +1,745 @@
+{
+  "policy_hz": 50,
+  "weight_fetch_command": "conda run -n torch python scripts/attempt_06/policies.py --fetch-weights",
+  "weights": {
+    "motion.pt": {
+      "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_rl_gym/276801e46c5d433564f24658bac64f254b7d2d4b/deploy/pre_train/g1/motion.pt",
+      "sha256": "cf668f75b90d1abf73d2b87612a6e76bccc61ff7e083b63582d3f6aaa3c1759d"
+    },
+    "GR00T-WholeBodyControl-Balance.onnx": {
+      "url": "https://media.githubusercontent.com/media/NVlabs/GR00T-WholeBodyControl/1e1ec4f5f27e6c3e03048f693bd7c60cce04afda/decoupled_wbc/sim2mujoco/resources/robots/g1/policy/GR00T-WholeBodyControl-Balance.onnx",
+      "sha256": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18"
+    },
+    "GR00T-WholeBodyControl-Walk.onnx": {
+      "url": "https://media.githubusercontent.com/media/NVlabs/GR00T-WholeBodyControl/1e1ec4f5f27e6c3e03048f693bd7c60cce04afda/decoupled_wbc/sim2mujoco/resources/robots/g1/policy/GR00T-WholeBodyControl-Walk.onnx",
+      "sha256": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407"
+    }
+  },
+  "controllers": {
+    "unitree": {
+      "ref": "276801e46c5d433564f24658bac64f254b7d2d4b",
+      "action_names": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_hip_yaw_joint",
+        "left_knee_joint",
+        "left_ankle_pitch_joint",
+        "left_ankle_roll_joint",
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint",
+        "right_hip_yaw_joint",
+        "right_knee_joint",
+        "right_ankle_pitch_joint",
+        "right_ankle_roll_joint"
+      ],
+      "observation_joint_order": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_hip_yaw_joint",
+        "left_knee_joint",
+        "left_ankle_pitch_joint",
+        "left_ankle_roll_joint",
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint",
+        "right_hip_yaw_joint",
+        "right_knee_joint",
+        "right_ankle_pitch_joint",
+        "right_ankle_roll_joint"
+      ],
+      "network_state_on_reset": "zero LSTM hidden and cell states, zero previous action",
+      "observation_layout": [
+        "base_omega * 0.25",
+        "base_projected_gravity",
+        "command * [2, 2, 0.25]",
+        "relative_joint_radians",
+        "joint_rad_s * 0.05",
+        "previous_raw_action",
+        "sin_phase",
+        "cos_phase"
+      ],
+      "action_scale_rad": 0.25,
+      "parameters_by_joint": {
+        "left_hip_pitch_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -2.5307,
+            2.8798
+          ],
+          "default_rad": -0.10000000149011612,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 88
+        },
+        "left_hip_roll_joint": {
+          "axis_in_joint_frame": [
+            1,
+            0,
+            0
+          ],
+          "limits_rad": [
+            -0.5236,
+            2.9671
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 139
+        },
+        "left_hip_yaw_joint": {
+          "axis_in_joint_frame": [
+            0,
+            0,
+            1
+          ],
+          "limits_rad": [
+            -2.7576,
+            2.7576
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 88
+        },
+        "left_knee_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -0.087267,
+            2.8798
+          ],
+          "default_rad": 0.30000001192092896,
+          "kp_nm_per_rad": 150.0,
+          "kd_nm_per_rad_s": 4.0,
+          "effort_limit_nm": 139
+        },
+        "left_ankle_pitch_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -0.87267,
+            0.5236
+          ],
+          "default_rad": -0.20000000298023224,
+          "kp_nm_per_rad": 40.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 50
+        },
+        "left_ankle_roll_joint": {
+          "axis_in_joint_frame": [
+            1,
+            0,
+            0
+          ],
+          "limits_rad": [
+            -0.2618,
+            0.2618
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 40.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 50
+        },
+        "right_hip_pitch_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -2.5307,
+            2.8798
+          ],
+          "default_rad": -0.10000000149011612,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 88
+        },
+        "right_hip_roll_joint": {
+          "axis_in_joint_frame": [
+            1,
+            0,
+            0
+          ],
+          "limits_rad": [
+            -2.9671,
+            0.5236
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 139
+        },
+        "right_hip_yaw_joint": {
+          "axis_in_joint_frame": [
+            0,
+            0,
+            1
+          ],
+          "limits_rad": [
+            -2.7576,
+            2.7576
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 88
+        },
+        "right_knee_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -0.087267,
+            2.8798
+          ],
+          "default_rad": 0.30000001192092896,
+          "kp_nm_per_rad": 150.0,
+          "kd_nm_per_rad_s": 4.0,
+          "effort_limit_nm": 139
+        },
+        "right_ankle_pitch_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -0.87267,
+            0.5236
+          ],
+          "default_rad": -0.20000000298023224,
+          "kp_nm_per_rad": 40.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 50
+        },
+        "right_ankle_roll_joint": {
+          "axis_in_joint_frame": [
+            1,
+            0,
+            0
+          ],
+          "limits_rad": [
+            -0.2618,
+            0.2618
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 40.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 50
+        }
+      }
+    },
+    "wbc": {
+      "ref": "1e1ec4f5f27e6c3e03048f693bd7c60cce04afda",
+      "action_names": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_hip_yaw_joint",
+        "left_knee_joint",
+        "left_ankle_pitch_joint",
+        "left_ankle_roll_joint",
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint",
+        "right_hip_yaw_joint",
+        "right_knee_joint",
+        "right_ankle_pitch_joint",
+        "right_ankle_roll_joint",
+        "waist_yaw_joint",
+        "waist_roll_joint",
+        "waist_pitch_joint"
+      ],
+      "observation_joint_order": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_hip_yaw_joint",
+        "left_knee_joint",
+        "left_ankle_pitch_joint",
+        "left_ankle_roll_joint",
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint",
+        "right_hip_yaw_joint",
+        "right_knee_joint",
+        "right_ankle_pitch_joint",
+        "right_ankle_roll_joint",
+        "waist_yaw_joint",
+        "waist_roll_joint",
+        "waist_pitch_joint",
+        "left_shoulder_pitch_joint",
+        "left_shoulder_roll_joint",
+        "left_shoulder_yaw_joint",
+        "left_elbow_joint",
+        "left_wrist_roll_joint",
+        "left_wrist_pitch_joint",
+        "left_wrist_yaw_joint",
+        "right_shoulder_pitch_joint",
+        "right_shoulder_roll_joint",
+        "right_shoulder_yaw_joint",
+        "right_elbow_joint",
+        "right_wrist_roll_joint",
+        "right_wrist_pitch_joint",
+        "right_wrist_yaw_joint"
+      ],
+      "network_state_on_reset": "five zero frames precede the first live frame, zero previous action",
+      "observation_layout": [
+        "command * [2, 2, 0.5]",
+        "height_m",
+        "rpy_rad",
+        "base_omega * 0.5",
+        "base_projected_gravity",
+        "relative_joint_radians",
+        "joint_rad_s * 0.05",
+        "previous_raw_action"
+      ],
+      "action_scale_rad": 0.25,
+      "parameters_by_joint": {
+        "left_hip_pitch_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -2.5307,
+            2.8798
+          ],
+          "default_rad": -0.10000000149011612,
+          "kp_nm_per_rad": 150.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 88
+        },
+        "left_hip_roll_joint": {
+          "axis_in_joint_frame": [
+            1,
+            0,
+            0
+          ],
+          "limits_rad": [
+            -0.5236,
+            2.9671
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 150.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 139
+        },
+        "left_hip_yaw_joint": {
+          "axis_in_joint_frame": [
+            0,
+            0,
+            1
+          ],
+          "limits_rad": [
+            -2.7576,
+            2.7576
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 150.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 88
+        },
+        "left_knee_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -0.087267,
+            2.8798
+          ],
+          "default_rad": 0.30000001192092896,
+          "kp_nm_per_rad": 200.0,
+          "kd_nm_per_rad_s": 4.0,
+          "effort_limit_nm": 139
+        },
+        "left_ankle_pitch_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -0.87267,
+            0.5236
+          ],
+          "default_rad": -0.20000000298023224,
+          "kp_nm_per_rad": 40.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 50
+        },
+        "left_ankle_roll_joint": {
+          "axis_in_joint_frame": [
+            1,
+            0,
+            0
+          ],
+          "limits_rad": [
+            -0.2618,
+            0.2618
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 40.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 50
+        },
+        "right_hip_pitch_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -2.5307,
+            2.8798
+          ],
+          "default_rad": -0.10000000149011612,
+          "kp_nm_per_rad": 150.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 88
+        },
+        "right_hip_roll_joint": {
+          "axis_in_joint_frame": [
+            1,
+            0,
+            0
+          ],
+          "limits_rad": [
+            -2.9671,
+            0.5236
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 150.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 139
+        },
+        "right_hip_yaw_joint": {
+          "axis_in_joint_frame": [
+            0,
+            0,
+            1
+          ],
+          "limits_rad": [
+            -2.7576,
+            2.7576
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 150.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 88
+        },
+        "right_knee_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -0.087267,
+            2.8798
+          ],
+          "default_rad": 0.30000001192092896,
+          "kp_nm_per_rad": 200.0,
+          "kd_nm_per_rad_s": 4.0,
+          "effort_limit_nm": 139
+        },
+        "right_ankle_pitch_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -0.87267,
+            0.5236
+          ],
+          "default_rad": -0.20000000298023224,
+          "kp_nm_per_rad": 40.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 50
+        },
+        "right_ankle_roll_joint": {
+          "axis_in_joint_frame": [
+            1,
+            0,
+            0
+          ],
+          "limits_rad": [
+            -0.2618,
+            0.2618
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 40.0,
+          "kd_nm_per_rad_s": 2.0,
+          "effort_limit_nm": 50
+        },
+        "waist_yaw_joint": {
+          "axis_in_joint_frame": [
+            0,
+            0,
+            1
+          ],
+          "limits_rad": [
+            -2.618,
+            2.618
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 250.0,
+          "kd_nm_per_rad_s": 5.0,
+          "effort_limit_nm": 88
+        },
+        "waist_roll_joint": {
+          "axis_in_joint_frame": [
+            1,
+            0,
+            0
+          ],
+          "limits_rad": [
+            -0.52,
+            0.52
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 250.0,
+          "kd_nm_per_rad_s": 5.0,
+          "effort_limit_nm": 50
+        },
+        "waist_pitch_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -0.52,
+            0.52
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 250.0,
+          "kd_nm_per_rad_s": 5.0,
+          "effort_limit_nm": 50
+        },
+        "left_shoulder_pitch_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -3.0892,
+            2.6704
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 0.5,
+          "effort_limit_nm": 25
+        },
+        "left_shoulder_roll_joint": {
+          "axis_in_joint_frame": [
+            1,
+            0,
+            0
+          ],
+          "limits_rad": [
+            -1.5882,
+            2.2515
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 0.5,
+          "effort_limit_nm": 25
+        },
+        "left_shoulder_yaw_joint": {
+          "axis_in_joint_frame": [
+            0,
+            0,
+            1
+          ],
+          "limits_rad": [
+            -2.618,
+            2.618
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 0.5,
+          "effort_limit_nm": 25
+        },
+        "left_elbow_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -1.0472,
+            2.0944
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 0.5,
+          "effort_limit_nm": 25
+        },
+        "left_wrist_roll_joint": {
+          "axis_in_joint_frame": [
+            1,
+            0,
+            0
+          ],
+          "limits_rad": [
+            -1.97222,
+            1.97222
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 0.5,
+          "effort_limit_nm": 25
+        },
+        "left_wrist_pitch_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -1.61443,
+            1.61443
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 0.5,
+          "effort_limit_nm": 5
+        },
+        "left_wrist_yaw_joint": {
+          "axis_in_joint_frame": [
+            0,
+            0,
+            1
+          ],
+          "limits_rad": [
+            -1.61443,
+            1.61443
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 0.5,
+          "effort_limit_nm": 5
+        },
+        "right_shoulder_pitch_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -3.0892,
+            2.6704
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 0.5,
+          "effort_limit_nm": 25
+        },
+        "right_shoulder_roll_joint": {
+          "axis_in_joint_frame": [
+            1,
+            0,
+            0
+          ],
+          "limits_rad": [
+            -2.2515,
+            1.5882
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 0.5,
+          "effort_limit_nm": 25
+        },
+        "right_shoulder_yaw_joint": {
+          "axis_in_joint_frame": [
+            0,
+            0,
+            1
+          ],
+          "limits_rad": [
+            -2.618,
+            2.618
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 0.5,
+          "effort_limit_nm": 25
+        },
+        "right_elbow_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -1.0472,
+            2.0944
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 0.5,
+          "effort_limit_nm": 25
+        },
+        "right_wrist_roll_joint": {
+          "axis_in_joint_frame": [
+            1,
+            0,
+            0
+          ],
+          "limits_rad": [
+            -1.97222,
+            1.97222
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 0.5,
+          "effort_limit_nm": 25
+        },
+        "right_wrist_pitch_joint": {
+          "axis_in_joint_frame": [
+            0,
+            1,
+            0
+          ],
+          "limits_rad": [
+            -1.61443,
+            1.61443
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 0.5,
+          "effort_limit_nm": 5
+        },
+        "right_wrist_yaw_joint": {
+          "axis_in_joint_frame": [
+            0,
+            0,
+            1
+          ],
+          "limits_rad": [
+            -1.61443,
+            1.61443
+          ],
+          "default_rad": 0.0,
+          "kp_nm_per_rad": 100.0,
+          "kd_nm_per_rad_s": 0.5,
+          "effort_limit_nm": 5
+        }
+      }
+    }
+  }
+}
