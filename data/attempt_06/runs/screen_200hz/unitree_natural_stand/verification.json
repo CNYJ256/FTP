@@ -1,0 +1,97 @@
+{
+  "passed": false,
+  "task": "stand",
+  "arm_mode": "natural",
+  "samples": 6000,
+  "time_step_s": 0.005,
+  "limits": {
+    "standing_duration_s": 30.0,
+    "stop_recovery_s": 2.0,
+    "stop_observation_s": 1.0,
+    "foot_normal_n": 10.0,
+    "double_support_fraction": 0.95,
+    "base_speed_mps": 0.05,
+    "base_min_height_m": 0.45,
+    "base_tilt_deg": 45.0,
+    "endpoint_error_m": 0.1,
+    "cross_track_m": 0.15,
+    "turn_yaw_error_deg": 10.0,
+    "turn_translation_m": 0.15,
+    "wrist_position_error_m": 0.03
+  },
+  "first_failure": {
+    "check": "stop_speed",
+    "step": 400,
+    "time_s": 2.005,
+    "phase": "stand",
+    "value": 0.17533650994300842,
+    "limit": 0.05,
+    "component": "pelvis"
+  },
+  "failures": [
+    {
+      "check": "stop_speed",
+      "step": 400,
+      "time_s": 2.005,
+      "phase": "stand",
+      "value": 0.17533650994300842,
+      "limit": 0.05,
+      "component": "pelvis"
+    },
+    {
+      "check": "double_support_fraction",
+      "step": 404,
+      "time_s": 2.025,
+      "phase": "stand",
+      "foot_normal_n": [
+        0.0,
+        382.6516418457031
+      ],
+      "window_end_s": 30.0,
+      "value": 0.11625,
+      "limit": 0.95,
+      "component": "left"
+    }
+  ],
+  "metrics": {
+    "lowest_pelvis_height_m": {
+      "step": 3277,
+      "time_s": 16.39,
+      "phase": "stand",
+      "value": 0.7336152791976929,
+      "component": "pelvis"
+    },
+    "max_pelvis_tilt_deg": {
+      "step": 3219,
+      "time_s": 16.1,
+      "phase": "stand",
+      "value": 10.424224853515625,
+      "component": "pelvis"
+    },
+    "required_end_time_s": 30.0,
+    "first_double_support_after_stop_s": 0.005,
+    "stop_window": {
+      "start_s": 2.0,
+      "end_s": 30.0,
+      "samples": 5600,
+      "double_support_fraction": 0.11625,
+      "individual_support_fraction": {
+        "left": 0.5216071428571428,
+        "right": 0.5946428571428571
+      },
+      "peak_base_speed_mps": {
+        "step": 2341,
+        "time_s": 11.71,
+        "phase": "stand",
+        "value": 0.4951523244380951,
+        "component": "pelvis"
+      }
+    }
+  },
+  "policy_trace_alignment": {
+    "aligned": true,
+    "policy_samples": 1499,
+    "physics_steps_per_policy_update": 4,
+    "last_policy_time_s": 29.98
+  }
+}
