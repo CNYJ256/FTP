@@ -1,0 +1,1342 @@
+{
+  "old": {
+    "physical_feedback": {
+      "trial": "data/attempt_05/runs/old_pinch_0p5kg/run_01",
+      "active_bar_normal_event_counts": {
+        "close": {
+          "left": {
+            "index": 131
+          },
+          "right": {
+            "index": 227
+          }
+        },
+        "lift": {
+          "left": {
+            "index": 7,
+            "thumb": 87
+          },
+          "right": {
+            "index": 12,
+            "thumb": 84
+          }
+        },
+        "hold": {
+          "left": {
+            "thumb": 372
+          },
+          "right": {
+            "thumb": 372
+          }
+        },
+        "lower": {
+          "left": {
+            "thumb": 84,
+            "index": 6
+          },
+          "right": {
+            "thumb": 85,
+            "index": 10
+          }
+        },
+        "land": {
+          "left": {
+            "index": 60
+          },
+          "right": {
+            "index": 120
+          }
+        }
+      },
+      "measurements": [
+        {
+          "time_s": 4.3,
+          "phase": "close",
+          "box_xyz_m": [
+            0.36000072956085205,
+            4.0999657358042896e-07,
+            0.0004697442054748535
+          ],
+          "box_intrinsic_xyz_deg": [
+            -9.64962579902085e-05,
+            -0.3165583067500552,
+            -0.00046072587383986266
+          ],
+          "box_ground_contact": true,
+          "hands": {
+            "left": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": 0.0020373615575487803,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.006492632094820628
+                },
+                "adjustment_rad": 0.1,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0010824981017592626,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.0029598471160571303
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": -0.0006750886569469865,
+                  "nearest_other_part": "left_strap",
+                  "other_gap_m": 0.01762305980449496
+                },
+                "adjustment_rad": -0.055,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.002807949154869295,
+                  "nearest_other_part": "left_strap",
+                  "other_gap_m": 0.01938841627304142
+                }
+              },
+              "wrist_position_readback_error_m": 1.0866223199547419e-07
+            },
+            "right": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": 0.003576298730581259,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.01806459085134977
+                },
+                "adjustment_rad": -0.125,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0011180557235725799,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.02044128634202702
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": -0.0006207673494297342,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.017492351456309767
+                },
+                "adjustment_rad": 0.11,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.004877724979377833,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.021121306482200414
+                }
+              },
+              "wrist_position_readback_error_m": 8.543321757724734e-08
+            }
+          }
+        },
+        {
+          "time_s": 4.8,
+          "phase": "close",
+          "box_xyz_m": [
+            0.3599989712238312,
+            -4.517005152138154e-07,
+            0.0001443624496459961
+          ],
+          "box_intrinsic_xyz_deg": [
+            2.9200727772597427e-05,
+            -0.09731834766816193,
+            -0.00014973573195907708
+          ],
+          "box_ground_contact": true,
+          "hands": {
+            "left": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": 0.00289699506722486,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.007307594487952185
+                },
+                "adjustment_rad": 0.1,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.00023043848381767342,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.003757529069768892
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": -0.0007306356487008499,
+                  "nearest_other_part": "left_strap",
+                  "other_gap_m": 0.017785806982352142
+                },
+                "adjustment_rad": -0.055,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0028844688836359533,
+                  "nearest_other_part": "left_strap",
+                  "other_gap_m": 0.019504396400099933
+                }
+              },
+              "wrist_position_readback_error_m": 1.0497557920530864e-07
+            },
+            "right": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": 0.004478722890554849,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.018776021425125914
+                },
+                "adjustment_rad": -0.125,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0002116968485676309,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.0211585239035972
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": -0.0006869256056642345,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.01760626825407772
+                },
+                "adjustment_rad": 0.11,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.004936945242076846,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.021145035681062924
+                }
+              },
+              "wrist_position_readback_error_m": 1.8543662435601118e-07
+            }
+          }
+        },
+        {
+          "time_s": 5.1,
+          "phase": "close",
+          "box_xyz_m": [
+            0.35999974608421326,
+            1.3207049960328732e-06,
+            0.00023066997528076172
+          ],
+          "box_intrinsic_xyz_deg": [
+            -0.00018572413679737514,
+            -0.15568531121648854,
+            -0.00028180471866589467
+          ],
+          "box_ground_contact": true,
+          "hands": {
+            "left": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": 0.0026449898290868304,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.007086460371397851
+                },
+                "adjustment_rad": 0.1,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0004772422676330677,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.0035437991723029356
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": -0.0007211411268690844,
+                  "nearest_other_part": "left_strap",
+                  "other_gap_m": 0.017811066907069968
+                },
+                "adjustment_rad": -0.055,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.002864541849080555,
+                  "nearest_other_part": "left_strap",
+                  "other_gap_m": 0.01954369174083789
+                }
+              },
+              "wrist_position_readback_error_m": 1.0694431178502222e-07
+            },
+            "right": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": 0.004195752216882505,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.01862175264391553
+                },
+                "adjustment_rad": -0.125,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0004941444588743341,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.021002741639109125
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": -0.0006561310250336949,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.017624524685984848
+                },
+                "adjustment_rad": 0.11,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.004899715232756748,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.021188134506092943
+                }
+              },
+              "wrist_position_readback_error_m": 2.4089038735277764e-07
+            }
+          }
+        },
+        {
+          "time_s": 5.3,
+          "phase": "lift",
+          "box_xyz_m": [
+            0.3594096302986145,
+            0.006291278637945652,
+            0.0059909820556640625
+          ],
+          "box_intrinsic_xyz_deg": [
+            0.439701746780013,
+            -0.1186239963237719,
+            0.1428157308025459
+          ],
+          "box_ground_contact": false,
+          "hands": {
+            "left": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.00018653563181098167,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.004670949626661399
+                },
+                "adjustment_rad": 0.1,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.003173388089037115,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.0012991689855997052
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.0017412414419370466,
+                  "nearest_other_part": "left_strap",
+                  "other_gap_m": 0.017702284081264213
+                },
+                "adjustment_rad": -0.055,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0003709496754073263,
+                  "nearest_other_part": "left_strap",
+                  "other_gap_m": 0.019507923888225833
+                }
+              },
+              "wrist_position_readback_error_m": 2.538189335722803e-07
+            },
+            "right": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.0003928700876205853,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.01766336611247412
+                },
+                "adjustment_rad": -0.125,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.005071938076874783,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.019798494811761297
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.004065766863383344,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.018161852639580176
+                },
+                "adjustment_rad": 0.11,
+                "adjusted_pad": {
+                  "rod_gap_m": 6.684843928678599e-05,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.021890243638603965
+                }
+              },
+              "wrist_position_readback_error_m": 1.620684049687385e-07
+            }
+          }
+        },
+        {
+          "time_s": 5.9,
+          "phase": "lift",
+          "box_xyz_m": [
+            0.34317806363105774,
+            0.0022570148576050997,
+            0.04464977979660034
+          ],
+          "box_intrinsic_xyz_deg": [
+            0.21878527438008097,
+            0.9781209516207383,
+            0.007191719563799266
+          ],
+          "box_ground_contact": false,
+          "hands": {
+            "left": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.0001994560913331707,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.004393596764815797
+                },
+                "adjustment_rad": 0.1,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0032938289369182174,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.0009556152833605991
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.0016875637517608161,
+                  "nearest_other_part": "left_strap",
+                  "other_gap_m": 0.01831489806114856
+                },
+                "adjustment_rad": -0.055,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.00041508236294581077,
+                  "nearest_other_part": "left_strap",
+                  "other_gap_m": 0.02009081243556618
+                }
+              },
+              "wrist_position_readback_error_m": 1.0860360234862026e-07
+            },
+            "right": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.0004492296878700354,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.0176684798771977
+                },
+                "adjustment_rad": -0.125,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.005132120082160363,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.02002185458123788
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.003019304181656999,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.018574010711868056
+                },
+                "adjustment_rad": 0.11,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0009530253348945055,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.022234445031672462
+                }
+              },
+              "wrist_position_readback_error_m": 1.2160834195013396e-07
+            }
+          }
+        },
+        {
+          "time_s": 6.5,
+          "phase": "hold",
+          "box_xyz_m": [
+            0.3580603301525116,
+            0.004332918673753738,
+            0.04334664344787598
+          ],
+          "box_intrinsic_xyz_deg": [
+            0.3475038225888582,
+            0.005786139474730428,
+            0.09047750839216087
+          ],
+          "box_ground_contact": false,
+          "hands": {
+            "left": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.00020684092673427053,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.004505585346543303
+                },
+                "adjustment_rad": 0.1,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.003183346106896231,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.0010622953541674946
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.001795173680218197,
+                  "nearest_other_part": "left_strap",
+                  "other_gap_m": 0.017927505677344455
+                },
+                "adjustment_rad": -0.055,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.00032522639594171585,
+                  "nearest_other_part": "left_strap",
+                  "other_gap_m": 0.0197411245185387
+                }
+              },
+              "wrist_position_readback_error_m": 1.2356730375635137e-07
+            },
+            "right": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.00039326694123223443,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.017862916595281327
+                },
+                "adjustment_rad": -0.125,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.005078851655946223,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.02003372720160471
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.003745936979255127,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.01828515291056583
+                },
+                "adjustment_rad": 0.11,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0002332575133556103,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.022022281425771714
+                }
+              },
+              "wrist_position_readback_error_m": 2.4109183447050285e-07
+            }
+          }
+        },
+        {
+          "time_s": 7.5,
+          "phase": "hold",
+          "box_xyz_m": [
+            0.34343910217285156,
+            0.0032009019050747156,
+            0.043989598751068115
+          ],
+          "box_intrinsic_xyz_deg": [
+            0.2840776353846299,
+            0.9756495721527925,
+            0.04235709100276651
+          ],
+          "box_ground_contact": false,
+          "hands": {
+            "left": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.00021303336664507593,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.004341413510785088
+                },
+                "adjustment_rad": 0.1,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.003285527880965105,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.0008949441976837129
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.0018255295327657868,
+                  "nearest_other_part": "left_strap",
+                  "other_gap_m": 0.01838866126725487
+                },
+                "adjustment_rad": -0.055,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.00027047413318631125,
+                  "nearest_other_part": "left_strap",
+                  "other_gap_m": 0.020165183928041123
+                }
+              },
+              "wrist_position_readback_error_m": 9.78716559165765e-08
+            },
+            "right": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.000436536813428444,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.017818523001956393
+                },
+                "adjustment_rad": -0.125,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.005124808036824719,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.02010654944092733
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.003459831462855284,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.01873213409478131
+                },
+                "adjustment_rad": 0.11,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.00047265633310111284,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.02239634043718458
+                }
+              },
+              "wrist_position_readback_error_m": 9.109613434499915e-08
+            }
+          }
+        },
+        {
+          "time_s": 8.95,
+          "phase": "hold",
+          "box_xyz_m": [
+            0.34535205364227295,
+            0.003310815431177616,
+            0.04395163059234619
+          ],
+          "box_intrinsic_xyz_deg": [
+            0.2859329408450907,
+            0.8460414532151291,
+            0.05749595145731082
+          ],
+          "box_ground_contact": false,
+          "hands": {
+            "left": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.00021373484889456546,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.00435278407952277
+                },
+                "adjustment_rad": 0.1,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0032742828000434767,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.0009108538776537538
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.0018183075722952933,
+                  "nearest_other_part": "left_strap",
+                  "other_gap_m": 0.0183461419968056
+                },
+                "adjustment_rad": -0.055,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0002795941993290321,
+                  "nearest_other_part": "left_strap",
+                  "other_gap_m": 0.02012745574934897
+                }
+              },
+              "wrist_position_readback_error_m": 2.533488508743829e-07
+            },
+            "right": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.00042891726234271137,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.017828485547568662
+                },
+                "adjustment_rad": -0.125,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.005119130744214007,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.02012301839836761
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.0034735095995916537,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.018698364361652477
+                },
+                "adjustment_rad": 0.11,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.00046037768268751805,
+                  "nearest_other_part": "right_strap",
+                  "other_gap_m": 0.02237165090502965
+                }
+              },
+              "wrist_position_readback_error_m": 5.037327024039153e-08
+            }
+          }
+        }
+      ]
+    },
+    "nominal_command_thumb_bound": {
+      "sampled_keyframes": 24,
+      "pad_embed_limit_m": 0.001,
+      "by_hand": [
+        {
+          "hand": "left",
+          "maximum_scale": 0.17495107446040561,
+          "limiting_time_s": 4.85
+        },
+        {
+          "hand": "right",
+          "maximum_scale": 0.355711491395905,
+          "limiting_time_s": 4.85
+        }
+      ],
+      "maximum_common_scale": 0.17495107446040561
+    }
+  },
+  "new": {
+    "physical_feedback": {
+      "trial": "data/attempt_05/runs/new_pinch_0p5kg/run_01",
+      "active_bar_normal_event_counts": {
+        "close": {
+          "left": {
+            "index": 131
+          },
+          "right": {
+            "index": 227
+          }
+        },
+        "lift": {
+          "left": {
+            "index": 7,
+            "thumb": 87
+          },
+          "right": {
+            "index": 12,
+            "thumb": 84
+          }
+        },
+        "hold": {
+          "left": {
+            "thumb": 372
+          },
+          "right": {
+            "thumb": 372
+          }
+        },
+        "lower": {
+          "left": {
+            "thumb": 84,
+            "index": 5
+          },
+          "right": {
+            "thumb": 85,
+            "index": 7
+          }
+        },
+        "land": {
+          "left": {
+            "index": 60
+          },
+          "right": {
+            "index": 72
+          }
+        }
+      },
+      "measurements": [
+        {
+          "time_s": 4.3,
+          "phase": "close",
+          "box_xyz_m": [
+            0.36000075936317444,
+            4.64505262698367e-07,
+            0.0004661679267883301
+          ],
+          "box_intrinsic_xyz_deg": [
+            -6.262796048877084e-05,
+            -0.3142615577887822,
+            -0.0005399558066186657
+          ],
+          "box_ground_contact": true,
+          "hands": {
+            "left": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": 0.002042020503760218,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.006491791828968164
+                },
+                "adjustment_rad": 0.1,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0010768854793068285,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.002949944293427409
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": -0.0006767660782724044,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.032560967731198785
+                },
+                "adjustment_rad": -0.055,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.002836704821093275,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.03261256394380049
+                }
+              },
+              "wrist_position_readback_error_m": 1.4435844605680495e-07
+            },
+            "right": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": 0.0035650569421982227,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.023067810951303568
+                },
+                "adjustment_rad": -0.125,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.001125385140215137,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.022847671911376263
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": -0.0006205786698274844,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.03259021802070229
+                },
+                "adjustment_rad": 0.11,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.004898710376815237,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.03274713930937629
+                }
+              },
+              "wrist_position_readback_error_m": 1.3891777228869556e-07
+            }
+          }
+        },
+        {
+          "time_s": 4.8,
+          "phase": "close",
+          "box_xyz_m": [
+            0.35999977588653564,
+            -3.220217195121222e-07,
+            0.0001392960548400879
+          ],
+          "box_intrinsic_xyz_deg": [
+            -0.0001295865318812121,
+            -0.09398316392332598,
+            -0.0002358112821166652
+          ],
+          "box_ground_contact": true,
+          "hands": {
+            "left": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": 0.0029330325357528743,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.007373567470376969
+                },
+                "adjustment_rad": 0.1,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.00018764533625800265,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.0037880744820500056
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": -0.0007338549476075231,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.03260519377059307
+                },
+                "adjustment_rad": -0.055,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.002876923769079091,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.03264975163030127
+                }
+              },
+              "wrist_position_readback_error_m": 1.3681518650128269e-07
+            },
+            "right": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": 0.004431411678535431,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.02366206038128879
+                },
+                "adjustment_rad": -0.125,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0002583527882155974,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.023397014778613428
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": -0.0006755781632487683,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.032615321636426504
+                },
+                "adjustment_rad": 0.11,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.004919375530982505,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.0327549195387494
+                }
+              },
+              "wrist_position_readback_error_m": 9.843396044876226e-08
+            }
+          }
+        },
+        {
+          "time_s": 5.1,
+          "phase": "close",
+          "box_xyz_m": [
+            0.3599998950958252,
+            -1.3419995070762525e-07,
+            0.00022715330123901367
+          ],
+          "box_intrinsic_xyz_deg": [
+            3.812050356718971e-05,
+            -0.15301625786210474,
+            -0.00022316322847934397
+          ],
+          "box_ground_contact": true,
+          "hands": {
+            "left": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": 0.002628063151322145,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.007148180716973597
+                },
+                "adjustment_rad": 0.1,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0004985674633700092,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.0035101725793138805
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": -0.000695952481037965,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.032615718271155746
+                },
+                "adjustment_rad": -0.055,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0028388293668916466,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.032659081451835416
+                }
+              },
+              "wrist_position_readback_error_m": 1.684843474031776e-07
+            },
+            "right": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": 0.004189471019549043,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.02348836644741027
+                },
+                "adjustment_rad": -0.125,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0005002118407008789,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.023235132386507193
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": -0.000652453258716808,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.032601402825872386
+                },
+                "adjustment_rad": 0.11,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.004893211521205811,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.032744752990265365
+                }
+              },
+              "wrist_position_readback_error_m": 9.34334831874648e-08
+            }
+          }
+        },
+        {
+          "time_s": 5.3,
+          "phase": "lift",
+          "box_xyz_m": [
+            0.3593217134475708,
+            0.006212231703102589,
+            0.005991756916046143
+          ],
+          "box_intrinsic_xyz_deg": [
+            0.44158643246284657,
+            -0.10934733879709309,
+            0.13568666899725032
+          ],
+          "box_ground_contact": false,
+          "hands": {
+            "left": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.00019168770837480994,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.004737042762548385
+                },
+                "adjustment_rad": 0.1,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.003181196629290647,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.0012407493991139155
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.0017194156178394048,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.03247353135952435
+                },
+                "adjustment_rad": -0.055,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.00039329889400133763,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.03246884120600785
+                }
+              },
+              "wrist_position_readback_error_m": 1.2332680271199472e-07
+            },
+            "right": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.000390254450061994,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.02159648847971592
+                },
+                "adjustment_rad": -0.125,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.00507034312868663,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.021560185317709122
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.004062410101958279,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.034829232006346196
+                },
+                "adjustment_rad": 0.11,
+                "adjusted_pad": {
+                  "rod_gap_m": 7.265088969986523e-05,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.03474395922510657
+                }
+              },
+              "wrist_position_readback_error_m": 1.102374751037964e-07
+            }
+          }
+        },
+        {
+          "time_s": 5.9,
+          "phase": "lift",
+          "box_xyz_m": [
+            0.34333547949790955,
+            0.00202567083761096,
+            0.04466038942337036
+          ],
+          "box_intrinsic_xyz_deg": [
+            0.2084142886755861,
+            0.9707079262492764,
+            -0.005544748059594291
+          ],
+          "box_ground_contact": false,
+          "hands": {
+            "left": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.0002040426889556315,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.004372500473255997
+                },
+                "adjustment_rad": 0.1,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0032961749723210026,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.0009333845100635273
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.0016794758328393055,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.032403963611963654
+                },
+                "adjustment_rad": -0.055,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.00041873633307001564,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.03238389305466255
+                }
+              },
+              "wrist_position_readback_error_m": 1.4902103113768396e-07
+            },
+            "right": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.00045411564186447194,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.022072570195975576
+                },
+                "adjustment_rad": -0.125,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.005136258611340881,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.022025100090065176
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.002961039492956022,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.034605102102679176
+                },
+                "adjustment_rad": 0.11,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0010145805666882028,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.03458490171200945
+                }
+              },
+              "wrist_position_readback_error_m": 1.552934725963064e-07
+            }
+          }
+        },
+        {
+          "time_s": 6.5,
+          "phase": "hold",
+          "box_xyz_m": [
+            0.35780999064445496,
+            0.004274553619325161,
+            0.043356359004974365
+          ],
+          "box_intrinsic_xyz_deg": [
+            0.3487199217322902,
+            0.024982408716572282,
+            0.08121259383838392
+          ],
+          "box_ground_contact": false,
+          "hands": {
+            "left": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.00020122843236655854,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.004449239802589335
+                },
+                "adjustment_rad": 0.1,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.003180593093879971,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.0010454022447903934
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.0017738968186705904,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.03218156979615373
+                },
+                "adjustment_rad": -0.055,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.00033980126740039494,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.03217066328495046
+                }
+              },
+              "wrist_position_readback_error_m": 1.3257815735709165e-07
+            },
+            "right": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.0003955050670768628,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.022020440735182393
+                },
+                "adjustment_rad": -0.125,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.005080533584486703,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.021989528740133563
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.003732265201745623,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.03501266329748639
+                },
+                "adjustment_rad": 0.11,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0002427295377526033,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.03495617749311062
+                }
+              },
+              "wrist_position_readback_error_m": 1.7397586816024044e-07
+            }
+          }
+        },
+        {
+          "time_s": 7.5,
+          "phase": "hold",
+          "box_xyz_m": [
+            0.3440442979335785,
+            0.003085359465330839,
+            0.04397791624069214
+          ],
+          "box_intrinsic_xyz_deg": [
+            0.27811803849281763,
+            0.9377332716065946,
+            0.037387097113417804
+          ],
+          "box_ground_contact": false,
+          "hands": {
+            "left": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.00021800268912620672,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.004330802909081792
+                },
+                "adjustment_rad": 0.1,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.003286175316947868,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.0008814513989230852
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.0018230960775168276,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.032253891108223
+                },
+                "adjustment_rad": -0.055,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0002703940086448463,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.03222895816581624
+                }
+              },
+              "wrist_position_readback_error_m": 1.5147201881252181e-07
+            },
+            "right": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.00043643461382877836,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.02208334423996346
+                },
+                "adjustment_rad": -0.125,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0051245286069548784,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.022045731586216404
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.003437261345046883,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.034898062919348
+                },
+                "adjustment_rad": 0.11,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0004944279657130919,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.03484572447746847
+                }
+              },
+              "wrist_position_readback_error_m": 9.626117833348329e-08
+            }
+          }
+        },
+        {
+          "time_s": 8.95,
+          "phase": "hold",
+          "box_xyz_m": [
+            0.3458501100540161,
+            0.0031930420082062483,
+            0.04394441843032837
+          ],
+          "box_intrinsic_xyz_deg": [
+            0.28237817329218157,
+            0.8156348359135348,
+            0.0503444605797077
+          ],
+          "box_ground_contact": false,
+          "hands": {
+            "left": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.00021755002041422966,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.004342195897907828
+                },
+                "adjustment_rad": 0.1,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0032747949818218336,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.0008964430425516845
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.0018156779098990107,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.032240059280748266
+                },
+                "adjustment_rad": -0.055,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.0002797587829316586,
+                  "nearest_other_part": "left_anchor_b",
+                  "other_gap_m": 0.03221672874471422
+                }
+              },
+              "wrist_position_readback_error_m": 1.8547837681591746e-07
+            },
+            "right": {
+              "thumb_2": {
+                "measured_pose": {
+                  "rod_gap_m": -0.00042850194032316387,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.02208600186221454
+                },
+                "adjustment_rad": -0.125,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.005118768323363704,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.022049198209352364
+                }
+              },
+              "index_1": {
+                "measured_pose": {
+                  "rod_gap_m": 0.003447251380650086,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.03491070044062321
+                },
+                "adjustment_rad": 0.11,
+                "adjusted_pad": {
+                  "rod_gap_m": -0.00048630395993750546,
+                  "nearest_other_part": "right_anchor_a",
+                  "other_gap_m": 0.03485985345135242
+                }
+              },
+              "wrist_position_readback_error_m": 2.0134178330153733e-07
+            }
+          }
+        }
+      ]
+    },
+    "nominal_command_thumb_bound": {
+      "sampled_keyframes": 24,
+      "pad_embed_limit_m": 0.001,
+      "by_hand": [
+        {
+          "hand": "left",
+          "maximum_scale": 0.17495107446040561,
+          "limiting_time_s": 4.85
+        },
+        {
+          "hand": "right",
+          "maximum_scale": 0.355711491395905,
+          "limiting_time_s": 4.85
+        }
+      ],
+      "maximum_common_scale": 0.17495107446040561
+    }
+  }
+}

@@ -1,0 +1,949 @@
+{
+  "geometry": "new",
+  "grip": "wrap",
+  "profile": "clear_shoulders",
+  "sample_count_each_mode": 1728,
+  "sample_hz": 120.0,
+  "contact_segment_sample_hz": null,
+  "contact_segments_s": [],
+  "pose_source": "PhysX feedback at each recorded physics step, including payload and root orientation",
+  "model": "Authored 51 PhysX colliders and fixture boxes, using G1 offline FK and FCL; same-body/fixed clusters, adjacent revolute pairs and authored filtered pairs excluded from the self check. Physical self-collision is off in the stock asset. Initial self-overlaps are recorded through the unchanged settling command and audited for growth thereafter.",
+  "clearance_tolerance_m": 0.0001,
+  "allowed_pad_embed_m": 0.001,
+  "allowed_pad_gap_m": 0.003,
+  "fall_back_count": {},
+  "modes": {
+    "left+right": {
+      "path_passed": true,
+      "grasp_faces_at_keyframes_passed": true,
+      "first_failure": null,
+      "first_unexpected_fixture_overlap": null,
+      "max_observed_wrist_origin_error_m": 4.2419897560128845e-07,
+      "baseline_self_overlaps": [
+        {
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/right_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": -0.011193763266394874,
+          "most_negative_during_settle_m": -0.011208058191176155
+        },
+        {
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/left_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": -0.012024808880600237,
+          "most_negative_during_settle_m": -0.012035273180445602
+        }
+      ],
+      "phase_clearance": {
+        "settle": {
+          "fixture_unexpected_clearance": {
+            "distance_m": 0.16299671732320387,
+            "pair": [
+              "G1/right_ankle_roll_link/spheres/Sphere_04@PhysX",
+              "base"
+            ],
+            "time_s": 0.8833333333333333,
+            "phase": "settle"
+          },
+          "baseline_self_overlap": {
+            "distance_m": -0.012035273180445602,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 0.075,
+            "phase": "settle"
+          },
+          "torso_shoulder_yaw_clearance": {
+            "distance_m": -0.012035273180445602,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 0.075,
+            "phase": "settle"
+          },
+          "nonfoot_ground_clearance": {
+            "distance_m": 0.028968923772344127,
+            "pair": [
+              "G1/left_ankle_pitch_link@PhysX",
+              "ground"
+            ],
+            "time_s": 0.008333333333333333,
+            "phase": "settle"
+          }
+        },
+        "approach": {
+          "fixture_unexpected_clearance": {
+            "distance_m": 0.03376709947989499,
+            "pair": [
+              "G1/left_hand_index_0_link@PhysX",
+              "left_bar"
+            ],
+            "time_s": 3.25,
+            "phase": "approach"
+          },
+          "baseline_self_overlap": {
+            "distance_m": -0.012024675960558005,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 1.0083333333333333,
+            "phase": "approach"
+          },
+          "torso_shoulder_yaw_clearance": {
+            "distance_m": -0.012024675960558005,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 1.0083333333333333,
+            "phase": "approach"
+          },
+          "nonfoot_ground_clearance": {
+            "distance_m": 0.028979140830160878,
+            "pair": [
+              "G1/left_ankle_pitch_link@PhysX",
+              "ground"
+            ],
+            "time_s": 3.216666666666667,
+            "phase": "approach"
+          }
+        },
+        "close": {
+          "fixture_unexpected_clearance": {
+            "distance_m": 0.008132760603131381,
+            "pair": [
+              "G1/right_hand_middle_1_link@PhysX",
+              "right_anchor_b"
+            ],
+            "time_s": 4.466666666666667,
+            "phase": "close"
+          },
+          "torso_shoulder_yaw_clearance": {
+            "distance_m": 0.008723148935085882,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 3.6416666666666666,
+            "phase": "close"
+          },
+          "nonfoot_ground_clearance": {
+            "distance_m": 0.028982117250675024,
+            "pair": [
+              "G1/left_ankle_pitch_link@PhysX",
+              "ground"
+            ],
+            "time_s": 4.7,
+            "phase": "close"
+          },
+          "allowed_pad_clearance": {
+            "distance_m": -5.15821446749628e-05,
+            "pair": [
+              "left_hand_middle_1",
+              "left_bar"
+            ],
+            "time_s": 4.291666666666667,
+            "phase": "close"
+          }
+        },
+        "lift": {
+          "fixture_unexpected_clearance": {
+            "distance_m": 0.008199371004101586,
+            "pair": [
+              "G1/right_hand_middle_1_link@PhysX",
+              "right_anchor_b"
+            ],
+            "time_s": 5.116666666666666,
+            "phase": "lift"
+          },
+          "torso_shoulder_yaw_clearance": {
+            "distance_m": 0.00873705274323524,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 5.108333333333333,
+            "phase": "lift"
+          },
+          "nonfoot_ground_clearance": {
+            "distance_m": 0.028982607607801195,
+            "pair": [
+              "G1/left_ankle_pitch_link@PhysX",
+              "ground"
+            ],
+            "time_s": 5.441666666666666,
+            "phase": "lift"
+          },
+          "allowed_pad_clearance": {
+            "distance_m": -5.315568641030855e-05,
+            "pair": [
+              "left_hand_index_1",
+              "left_bar"
+            ],
+            "time_s": 5.133333333333333,
+            "phase": "lift"
+          }
+        },
+        "hold": {
+          "fixture_unexpected_clearance": {
+            "distance_m": 0.008258328643291396,
+            "pair": [
+              "G1/left_hand_middle_1_link@PhysX",
+              "left_anchor_a"
+            ],
+            "time_s": 5.941666666666666,
+            "phase": "hold"
+          },
+          "torso_shoulder_yaw_clearance": {
+            "distance_m": 0.008729874325135969,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 5.966666666666667,
+            "phase": "hold"
+          },
+          "nonfoot_ground_clearance": {
+            "distance_m": 0.028981405496932067,
+            "pair": [
+              "G1/left_ankle_pitch_link@PhysX",
+              "ground"
+            ],
+            "time_s": 7.883333333333333,
+            "phase": "hold"
+          },
+          "allowed_pad_clearance": {
+            "distance_m": -2.6290944514478335e-05,
+            "pair": [
+              "right_hand_index_1",
+              "right_bar"
+            ],
+            "time_s": 6.45,
+            "phase": "hold"
+          }
+        },
+        "lower": {
+          "fixture_unexpected_clearance": {
+            "distance_m": 0.007854462039387175,
+            "pair": [
+              "G1/left_hand_middle_1_link@PhysX",
+              "left_anchor_a"
+            ],
+            "time_s": 9.733333333333333,
+            "phase": "lower"
+          },
+          "torso_shoulder_yaw_clearance": {
+            "distance_m": 0.008714165722907266,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 9.083333333333334,
+            "phase": "lower"
+          },
+          "nonfoot_ground_clearance": {
+            "distance_m": 0.028980937276840996,
+            "pair": [
+              "G1/left_ankle_pitch_link@PhysX",
+              "ground"
+            ],
+            "time_s": 9.075,
+            "phase": "lower"
+          },
+          "allowed_pad_clearance": {
+            "distance_m": -0.0003718151824503278,
+            "pair": [
+              "right_hand_thumb_2",
+              "right_bar"
+            ],
+            "time_s": 9.758333333333333,
+            "phase": "lower"
+          }
+        },
+        "land": {
+          "fixture_unexpected_clearance": {
+            "distance_m": 0.00781185054613941,
+            "pair": [
+              "G1/left_hand_middle_1_link@PhysX",
+              "left_anchor_a"
+            ],
+            "time_s": 10.216666666666667,
+            "phase": "land"
+          },
+          "torso_shoulder_yaw_clearance": {
+            "distance_m": 0.008733220804290556,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 9.816666666666666,
+            "phase": "land"
+          },
+          "nonfoot_ground_clearance": {
+            "distance_m": 0.028979767068593277,
+            "pair": [
+              "G1/right_ankle_pitch_link@PhysX",
+              "ground"
+            ],
+            "time_s": 9.908333333333333,
+            "phase": "land"
+          },
+          "allowed_pad_clearance": {
+            "distance_m": -0.00026192469456847486,
+            "pair": [
+              "left_hand_thumb_2",
+              "left_bar"
+            ],
+            "time_s": 9.883333333333333,
+            "phase": "land"
+          }
+        },
+        "open": {
+          "fixture_unexpected_clearance": {
+            "distance_m": 0.007848675810265007,
+            "pair": [
+              "G1/left_hand_middle_1_link@PhysX",
+              "left_anchor_a"
+            ],
+            "time_s": 10.716666666666667,
+            "phase": "open"
+          },
+          "torso_shoulder_yaw_clearance": {
+            "distance_m": 0.008719213711047096,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 11.041666666666666,
+            "phase": "open"
+          },
+          "nonfoot_ground_clearance": {
+            "distance_m": 0.028981038384976614,
+            "pair": [
+              "G1/left_ankle_pitch_link@PhysX",
+              "ground"
+            ],
+            "time_s": 10.691666666666666,
+            "phase": "open"
+          },
+          "allowed_pad_clearance": {
+            "distance_m": -0.00012768722569373632,
+            "pair": [
+              "left_hand_thumb_2",
+              "left_bar"
+            ],
+            "time_s": 10.316666666666666,
+            "phase": "open"
+          }
+        },
+        "withdraw": {
+          "fixture_unexpected_clearance": {
+            "distance_m": 0.03405270702166839,
+            "pair": [
+              "G1/left_hand_index_1_link@PhysX",
+              "left_strap"
+            ],
+            "time_s": 11.566666666666666,
+            "phase": "withdraw"
+          },
+          "torso_shoulder_yaw_clearance": {
+            "distance_m": -0.011974323553156896,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 13.799999999999999,
+            "phase": "withdraw"
+          },
+          "nonfoot_ground_clearance": {
+            "distance_m": 0.028973726297664582,
+            "pair": [
+              "G1/right_ankle_pitch_link@PhysX",
+              "ground"
+            ],
+            "time_s": 13.775,
+            "phase": "withdraw"
+          },
+          "baseline_self_overlap": {
+            "distance_m": -0.011974323553156896,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 13.799999999999999,
+            "phase": "withdraw"
+          }
+        },
+        "released": {
+          "fixture_unexpected_clearance": {
+            "distance_m": 0.14784769843636736,
+            "pair": [
+              "G1/left_ankle_roll_link/spheres/Sphere_04@PhysX",
+              "base"
+            ],
+            "time_s": 13.958333333333334,
+            "phase": "released"
+          },
+          "baseline_self_overlap": {
+            "distance_m": -0.012027409017180298,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 13.933333333333334,
+            "phase": "released"
+          },
+          "torso_shoulder_yaw_clearance": {
+            "distance_m": -0.012027409017180298,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 13.933333333333334,
+            "phase": "released"
+          },
+          "nonfoot_ground_clearance": {
+            "distance_m": 0.028975525239206178,
+            "pair": [
+              "G1/left_ankle_pitch_link@PhysX",
+              "ground"
+            ],
+            "time_s": 14.133333333333333,
+            "phase": "released"
+          }
+        }
+      },
+      "grasp_faces_at_keyframes": [
+        {
+          "time_s": 5.108333333333333,
+          "phase": "lift",
+          "side": "left",
+          "wrist_origin_world_xyz_m": [
+            0.19896822011150297,
+            0.17200685059494017,
+            0.8242462950075231
+          ],
+          "wrist_to_rod_center_world_xyz_m": [
+            0.1600463232596728,
+            2.5409866499737088e-05,
+            0.03585745748491831
+          ],
+          "pads": {
+            "index_0": {
+              "gap_m": 0.0008493503670023827,
+              "witness_world_xyz_m": [
+                0.35352937666179457,
+                0.1898426784360136,
+                0.8505969807267529
+              ],
+              "normal_rod_to_hand_world": [
+                -0.2608474870717624,
+                4.5629699356168544e-05,
+                -0.965380021756343
+              ]
+            },
+            "index_1": {
+              "gap_m": -1.9499579788661235e-05,
+              "witness_world_xyz_m": [
+                0.36452468969201296,
+                0.1921830390715483,
+                0.8506192994899976
+              ],
+              "normal_rod_to_hand_world": [
+                0.5914914885521961,
+                -0.00010385275695042817,
+                -0.8063112353086195
+              ]
+            },
+            "middle_0": {
+              "gap_m": 0.0008480392671625752,
+              "witness_world_xyz_m": [
+                0.3535193789722614,
+                0.1328442953143793,
+                0.8505969880327949
+              ],
+              "normal_rod_to_hand_world": [
+                -0.2608829599245418,
+                4.563592260379779e-05,
+                -0.9653704362255829
+              ]
+            },
+            "middle_1": {
+              "gap_m": -1.2677621009639788e-05,
+              "witness_world_xyz_m": [
+                0.3645164558344389,
+                0.13508964315885513,
+                0.8506162401238849
+              ],
+              "normal_rod_to_hand_world": [
+                0.5914937397210339,
+                -0.0001020938332626764,
+                -0.806309584122423
+              ]
+            },
+            "thumb_2": {
+              "gap_m": 0.0015992715420551852,
+              "witness_world_xyz_m": [
+                0.3535026962169,
+                0.1711996317768243,
+                0.8695969686941284
+              ],
+              "normal_rod_to_hand_world": [
+                -0.9608599817164214,
+                0.00016857326962423306,
+                0.2770344150443607
+              ]
+            }
+          },
+          "supports": {
+            "index": true,
+            "middle": true,
+            "thumb_guard": true
+          }
+        },
+        {
+          "time_s": 5.108333333333333,
+          "phase": "lift",
+          "side": "right",
+          "wrist_origin_world_xyz_m": [
+            0.19896050813622113,
+            -0.17199823906752834,
+            0.8242480830047971
+          ],
+          "wrist_to_rod_center_world_xyz_m": [
+            0.1599936965909765,
+            3.050482076183414e-05,
+            0.03585571358149897
+          ],
+          "pads": {
+            "index_0": {
+              "gap_m": 0.0008607778005633608,
+              "witness_world_xyz_m": [
+                0.35345999639187864,
+                -0.2057050321254652,
+                0.8505970314279842
+              ],
+              "normal_rod_to_hand_world": [
+                -0.26098410248811105,
+                4.5653666838986236e-05,
+                -0.965343097641568
+              ]
+            },
+            "index_1": {
+              "gap_m": 5.079082128523134e-05,
+              "witness_world_xyz_m": [
+                0.36446048553837856,
+                -0.20286969336380622,
+                0.8506105844523426
+              ],
+              "normal_rod_to_hand_world": [
+                0.5913734100696442,
+                -0.00010383205617401279,
+                -0.8063978416895128
+              ]
+            },
+            "middle_0": {
+              "gap_m": 0.0008688071731858345,
+              "witness_world_xyz_m": [
+                0.3534699941638601,
+                -0.14870617895309327,
+                0.8505970241218818
+              ],
+              "normal_rod_to_hand_world": [
+                -0.2609913522780934,
+                4.5654938702606836e-05,
+                -0.9653411376045666
+              ]
+            },
+            "middle_1": {
+              "gap_m": 4.994253062623223e-05,
+              "witness_world_xyz_m": [
+                0.36447039437163703,
+                -0.14637789368544854,
+                0.8506105772112343
+              ],
+              "normal_rod_to_hand_world": [
+                0.591402406258372,
+                -0.00010383713957510012,
+                -0.8063765764763109
+              ]
+            },
+            "thumb_2": {
+              "gap_m": 0.0015415120777668373,
+              "witness_world_xyz_m": [
+                0.3534426558455041,
+                -0.17109986454539655,
+                0.8695970125700135
+              ],
+              "normal_rod_to_hand_world": [
+                -0.9610778302436509,
+                0.00016861138393151263,
+                0.2762777149615173
+              ]
+            }
+          },
+          "supports": {
+            "index": true,
+            "middle": true,
+            "thumb_guard": true
+          }
+        },
+        {
+          "time_s": 5.908333333333333,
+          "phase": "hold",
+          "side": "left",
+          "wrist_origin_world_xyz_m": [
+            0.19957227150832718,
+            0.17204129710206265,
+            0.8804961967129483
+          ],
+          "wrist_to_rod_center_world_xyz_m": [
+            0.15920388382532746,
+            0.00012700461997722234,
+            0.035496331108975765
+          ],
+          "pads": {
+            "index_0": {
+              "gap_m": 9.135276242225507e-05,
+              "witness_world_xyz_m": [
+                0.35316820236698115,
+                0.1900134694392415,
+                0.9065564110258897
+              ],
+              "normal_rod_to_hand_world": [
+                -0.25925130767507015,
+                7.277354571461006e-05,
+                -0.965809895462237
+              ]
+            },
+            "index_1": {
+              "gap_m": -1.977619956192047e-05,
+              "witness_world_xyz_m": [
+                0.36416246999938073,
+                0.1899693865642384,
+                0.9064427634271558
+              ],
+              "normal_rod_to_hand_world": [
+                0.5917671741341233,
+                0.0001698877303209221,
+                -0.8061089149460344
+              ]
+            },
+            "middle_0": {
+              "gap_m": 9.23459154245966e-05,
+              "witness_world_xyz_m": [
+                0.3531743624158622,
+                0.14440327265029373,
+                0.9065513207731389
+              ],
+              "normal_rod_to_hand_world": [
+                -0.25916053553208596,
+                5.751378133973899e-05,
+                -0.9658342577869597
+              ]
+            },
+            "middle_1": {
+              "gap_m": -2.001525913536007e-05,
+              "witness_world_xyz_m": [
+                0.3641700458556046,
+                0.1334237177273547,
+                0.9064365610803281
+              ],
+              "normal_rod_to_hand_world": [
+                0.5916697266726717,
+                0.00016988255224039772,
+                -0.8061804423818557
+              ]
+            },
+            "thumb_2": {
+              "gap_m": 0.00116789516659353,
+              "witness_world_xyz_m": [
+                0.35338246082388913,
+                0.17157969740498727,
+                0.9255531736741245
+              ],
+              "normal_rod_to_hand_world": [
+                -0.9560039347572702,
+                -0.00016185582309659484,
+                0.29335379754029
+              ]
+            }
+          },
+          "supports": {
+            "index": true,
+            "middle": true,
+            "thumb_guard": true
+          }
+        },
+        {
+          "time_s": 5.908333333333333,
+          "phase": "hold",
+          "side": "right",
+          "wrist_origin_world_xyz_m": [
+            0.199599805577047,
+            -0.17197208114361995,
+            0.8804856048594374
+          ],
+          "wrist_to_rod_center_world_xyz_m": [
+            0.15922280991095353,
+            0.00014038814539588107,
+            0.035468531395629666
+          ],
+          "pads": {
+            "index_0": {
+              "gap_m": 9.035742366147979e-05,
+              "witness_world_xyz_m": [
+                0.3532216269359077,
+                -0.20555240173356606,
+                0.9065122645322194
+              ],
+              "normal_rod_to_hand_world": [
+                -0.2595309265437266,
+                7.272739931126322e-05,
+                -0.9657347942774352
+              ]
+            },
+            "index_1": {
+              "gap_m": -2.3229364983711227e-05,
+              "witness_world_xyz_m": [
+                0.3642149489738424,
+                -0.20513143403526923,
+                0.906400233612257
+              ],
+              "normal_rod_to_hand_world": [
+                0.5917222663806987,
+                0.0001698853448327742,
+                -0.8061418799493418
+              ]
+            },
+            "middle_0": {
+              "gap_m": 9.500291781624626e-05,
+              "witness_world_xyz_m": [
+                0.35321392861430195,
+                -0.1485525353102773,
+                0.9065186259107549
+              ],
+              "normal_rod_to_hand_world": [
+                -0.25941027187878524,
+                7.27473126793386e-05,
+                -0.9657672108492829
+              ]
+            },
+            "middle_1": {
+              "gap_m": -2.2290430772174166e-05,
+              "witness_world_xyz_m": [
+                0.3642075517218058,
+                -0.14858353112173278,
+                0.9064061190894778
+              ],
+              "normal_rod_to_hand_world": [
+                0.5918416384710858,
+                0.0001698916862663422,
+                -0.8060542451402856
+              ]
+            },
+            "thumb_2": {
+              "gap_m": 0.0011885707005365297,
+              "witness_world_xyz_m": [
+                0.353428782705646,
+                -0.17139650024478967,
+                0.925514896366495
+              ],
+              "normal_rod_to_hand_world": [
+                -0.9466649087478249,
+                -0.00016381603813676087,
+                0.32221968237489407
+              ]
+            }
+          },
+          "supports": {
+            "index": true,
+            "middle": true,
+            "thumb_guard": true
+          }
+        },
+        {
+          "time_s": 9.008333333333333,
+          "phase": "lower",
+          "side": "left",
+          "wrist_origin_world_xyz_m": [
+            0.20042295562270074,
+            0.17201072402525688,
+            0.879709841494362
+          ],
+          "wrist_to_rod_center_world_xyz_m": [
+            0.15938600223516852,
+            0.0001091528638154371,
+            0.03470523856262864
+          ],
+          "pads": {
+            "index_0": {
+              "gap_m": 8.580838477933096e-05,
+              "witness_world_xyz_m": [
+                0.3541611386600666,
+                0.189973023117181,
+                0.9050063658278479
+              ],
+              "normal_rod_to_hand_world": [
+                -0.2644582417569806,
+                0.00024520343591408363,
+                -0.9643971060937924
+              ]
+            },
+            "index_1": {
+              "gap_m": -1.5972249544031573e-05,
+              "witness_world_xyz_m": [
+                0.3651557678554289,
+                0.18993227427527828,
+                0.9048430435037506
+              ],
+              "normal_rod_to_hand_world": [
+                0.5874507953775625,
+                0.0002589784256179374,
+                -0.8092598445125301
+              ]
+            },
+            "middle_0": {
+              "gap_m": 8.544078179349806e-05,
+              "witness_world_xyz_m": [
+                0.35416488660290474,
+                0.13297398065083502,
+                0.9049908457320901
+              ],
+              "normal_rod_to_hand_world": [
+                -0.2647234006625361,
+                0.00024516619142910136,
+                -0.964324354683216
+              ]
+            },
+            "middle_1": {
+              "gap_m": -1.498712588394907e-05,
+              "witness_world_xyz_m": [
+                0.36515973558149917,
+                0.13338854616442752,
+                0.904827200194636
+              ],
+              "normal_rod_to_hand_world": [
+                0.5877149753044554,
+                0.0002589435621492719,
+                -0.8090680074944968
+              ]
+            },
+            "thumb_2": {
+              "gap_m": 0.0011569686594079063,
+              "witness_world_xyz_m": [
+                0.35445696442503455,
+                0.17152905806612856,
+                0.9239990602117168
+              ],
+              "normal_rod_to_hand_world": [
+                -0.9475584261593608,
+                -0.00014932437876924985,
+                0.3195825507073644
+              ]
+            }
+          },
+          "supports": {
+            "index": true,
+            "middle": true,
+            "thumb_guard": true
+          }
+        },
+        {
+          "time_s": 9.008333333333333,
+          "phase": "lower",
+          "side": "right",
+          "wrist_origin_world_xyz_m": [
+            0.20043088269008522,
+            -0.1720100129474759,
+            0.8796613210799265
+          ],
+          "wrist_to_rod_center_world_xyz_m": [
+            0.15940069471067395,
+            0.00012990333232773543,
+            0.03466009226793676
+          ],
+          "pads": {
+            "index_0": {
+              "gap_m": 8.591452731635511e-05,
+              "witness_world_xyz_m": [
+                0.3541864430112555,
+                -0.1948577628035128,
+                0.9049015814246436
+              ],
+              "normal_rod_to_hand_world": [
+                -0.2647615215539633,
+                0.0002258510372564369,
+                -0.9643138937585309
+              ]
+            },
+            "index_1": {
+              "gap_m": -1.7696960612887397e-05,
+              "witness_world_xyz_m": [
+                0.365181310267192,
+                -0.20517631435855405,
+                0.9047362444907944
+              ],
+              "normal_rod_to_hand_world": [
+                0.5879695221836859,
+                0.00025890993649407715,
+                -0.8088830409575497
+              ]
+            },
+            "middle_0": {
+              "gap_m": 8.650651854121215e-05,
+              "witness_world_xyz_m": [
+                0.3541834014826851,
+                -0.14860193030300087,
+                0.9049141762844641
+              ],
+              "normal_rod_to_hand_world": [
+                -0.26458030007521954,
+                0.0002451862941079262,
+                -0.9643636268004864
+              ]
+            },
+            "middle_1": {
+              "gap_m": -1.935795341693423e-05,
+              "witness_world_xyz_m": [
+                0.36517717118431725,
+                -0.14863237624960268,
+                0.9047523946892138
+              ],
+              "normal_rod_to_hand_world": [
+                0.5875616901525138,
+                0.00025896379412864427,
+                -0.8091793331535814
+              ]
+            },
+            "thumb_2": {
+              "gap_m": 0.0011528371971067188,
+              "witness_world_xyz_m": [
+                0.3544795230269513,
+                -0.17154413278826264,
+                0.9239056458569554
+              ],
+              "normal_rod_to_hand_world": [
+                -0.9556157194701873,
+                -0.0003490618200758206,
+                0.2946158089059748
+              ]
+            }
+          },
+          "supports": {
+            "index": true,
+            "middle": true,
+            "thumb_guard": true
+          }
+        }
+      ]
+    }
+  },
+  "ik_failures": []
+}
