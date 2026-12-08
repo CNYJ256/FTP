@@ -458,7 +458,7 @@ def collect(stage, target, parts, drives, planned_names, schedule, physics_subst
     return rows, contact_rows, metadata
 
 
-def main():
+def main(physics_substep_choices=(1, 2)):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--geometry", choices=["new", "old"], default="new")
     parser.add_argument("--grip", choices=["wrap", "pinch"], default="wrap")
@@ -468,7 +468,7 @@ def main():
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--contact-side", choices=["left", "right", "both", "singles", "all"], default="both")
     parser.add_argument("--contact-hold-s", type=float, default=1.0)
-    parser.add_argument("--physics-substeps", type=int, choices=[1, 2], default=1)
+    parser.add_argument("--physics-substeps", type=int, choices=physics_substep_choices, default=1)
     parser.add_argument("--repeats", type=int, choices=[1, 2, 3], default=1)
     args = parser.parse_args()
     if args.mode != "contact" and args.contact_side != "both":
