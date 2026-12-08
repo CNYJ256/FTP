@@ -80,6 +80,27 @@ WBC 自然组和持件组的稳速段平面速度 RMSE 分别为 0.116 和 0.128
 
 600 Hz 的 V7 仍能保持箱底离地完成右脚一步，落脚误差约 8.63 mm。起步前的最长合格保持为 1.717 s。12.665 s 收脚时，两手对试件的竖向合力降至 −0.00332 N，低于正向承托要求。15.600 s 落箱时，右中指末节触及右锚件 B。上述结果来自原腿控制器。双时钟带载接管需要先恢复 600 Hz 原地合格保持，本轮在该前置条件处停止带载升级。[V7 600 Hz 回读](../../data/attempt_06/runs/baseline_v7_600hz/verification.json)
 
+## 对照视频
+
+六段视频以分屏同步显示 PhysX 原始反馈。画面逐帧取最接近播放时刻的实测样本，使用 43 路具名关节、基座位姿和试件刚体位姿重建。字幕标出仿真时间、速度倍率、对应的反馈值和验收结果。600 Hz 站立跌倒终止后保留该组末帧，并在画面标明时间范围。前行片地面的短线标出验收起点和目标。
+
+| 视频 | 左右对照 | 时长与倍率 |
+| --- | --- | --- |
+| [0.30 m 短前行](../../render/attempt_06/short_forward.mp4) | WBC 与宇树，同为 200 Hz 持件臂姿，无试件 | 6.96 s，1× |
+| [5 m 前行](../../render/attempt_06/long_forward.mp4) | WBC 自然臂姿与持件臂姿，无试件 | 15.25 s，2× |
+| [原地转 90°](../../render/attempt_06/turns.mp4) | WBC 持件臂姿左转与右转，初始航向和肩俯仰均偏移 −2° | 10.71 s，1× |
+| [30 s 零速站立](../../render/attempt_06/standing_clock.mp4) | WBC 持件臂姿，200 与 600 Hz 物理频率 | 15.04 s，2× |
+| [0.5 kg 原地抬放](../../render/attempt_06/loaded_lift_clock.mp4) | 120 与 600 Hz 物理频率，腕指控制均为 120 Hz | 14.46 s，1× |
+| [0.5 kg V7 带载一步](../../render/attempt_06/loaded_step_clock.mp4) | 120 与 600 Hz 物理频率下的同一 V7 目标 | 20.17 s，1× |
+
+以 Blender 5.3 EEVEE 渲染，成片均为 1280 × 720、24 fps 的 H.264 MP4。逐帧回读烘焙 USD 的机器人和试件变换，以及对应的实测腕点和踝点，标记点最大重建误差为 1.970 µm。六段成片完整解码通过，清单记录帧数、时间、源轨迹和成片 SHA-256。[视频校验清单](../../render/attempt_06/validation.json) · [渲染入口](../../scripts/attempt_06/render_compare.py)
+
+在仓库根目录运行。将 `$compareBlender` 设为本机 Blender 可执行文件，将 `$compareUsd` 设为独立 OpenUSD 26.11 的包目录。可用 `--cases short_forward` 只渲染指定对照，再用 `--excerpt 3.25 4.0` 试跑一段仿真时间。
+
+```powershell
+conda run --no-capture-output -n torch python scripts/attempt_06/render_compare.py --blender $compareBlender --openusd-path $compareUsd
+```
+
 ## 复跑与数据
 
 在已同意 NVIDIA Omniverse EULA 的 PowerShell 会话，从仓库根目录执行。实测环境为 Python 3.12.13、NumPy 2.3.1、SciPy 1.17.0、PyTorch 2.12.0+cu132、ONNX Runtime 1.26.0，以及上游对照所用的 MuJoCo 3.12.0。两套策略均在 CPU 推理。若冻结权重尚未下载，入口按固定版本获取文件并校验 SHA-256。`--output-dir` 使用新的目录。
