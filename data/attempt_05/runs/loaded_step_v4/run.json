@@ -1,0 +1,275 @@
+{
+  "mass_kg": 0.5,
+  "payload_com_pose_local": [
+    0.0,
+    0.0,
+    0.6499999761581421,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "payload_inertia_tensor_local_kg_m2": [
+    [
+      0.03893333300948143,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.033933334052562714,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.008333333767950535
+    ]
+  ],
+  "robot_mass_kg": 34.236297607421875,
+  "dof_count": 43,
+  "contact_allowed_hand_parts": [
+    "palm",
+    "index",
+    "middle",
+    "thumb"
+  ],
+  "thumb_guard_surface": {
+    "axis": "x",
+    "sign": -1
+  },
+  "termination_reason": "completed",
+  "step_balance": {
+    "roll_gain": 0.5,
+    "roll_rate_gain_s": 0.03,
+    "max_trim_rad": 0.026,
+    "active_phases": [
+      "unload",
+      "swing",
+      "recenter",
+      "standing"
+    ],
+    "land_load_gain_rad": 0.038,
+    "land_max_knee_trim_rad": 0.022
+  },
+  "physx_report_impulse_actor0_multiplier": 1,
+  "foot_report_vs_tensor_max_delta_n": 6.508827209472656e-05,
+  "contact_event_rows": 123430,
+  "payload_initial_origin_xyz_m": [
+    0.36,
+    0.0,
+    0.0
+  ],
+  "payload_authored_diagonal_inertia_kg_m2": [
+    0.038933333333333334,
+    0.03393333333333333,
+    0.008333333333333335
+  ],
+  "payload_authored_com_local_m": [
+    0.0,
+    0.0,
+    0.65
+  ],
+  "payload_inertia_proxy_dimensions_m": [
+    0.2,
+    0.4,
+    0.88
+  ],
+  "payload_sleep_threshold": 0.0,
+  "shape_parts": [
+    {
+      "name": "base",
+      "center_xyz_m": [
+        0.05,
+        0,
+        0.015
+      ],
+      "size_xyz_m": [
+        0.27,
+        0.5,
+        0.03
+      ]
+    },
+    {
+      "name": "box_face",
+      "center_xyz_m": [
+        0.14550000000000002,
+        0,
+        0.445
+      ],
+      "size_xyz_m": [
+        0.07,
+        0.5,
+        0.89
+      ]
+    },
+    {
+      "name": "left_bar",
+      "center_xyz_m": [
+        0.0,
+        0.172,
+        0.86
+      ],
+      "size_xyz_m": [
+        0.011,
+        0.124,
+        0.019
+      ]
+    },
+    {
+      "name": "left_strap",
+      "center_xyz_m": [
+        0.10800000000000001,
+        0.172,
+        0.445
+      ],
+      "size_xyz_m": [
+        0.005,
+        0.043,
+        0.89
+      ]
+    },
+    {
+      "name": "left_anchor_a",
+      "center_xyz_m": [
+        0.054000000000000006,
+        0.11299999999999999,
+        0.86
+      ],
+      "size_xyz_m": [
+        0.10800000000000001,
+        0.013,
+        0.019
+      ]
+    },
+    {
+      "name": "left_anchor_b",
+      "center_xyz_m": [
+        0.054000000000000006,
+        0.23099999999999998,
+        0.86
+      ],
+      "size_xyz_m": [
+        0.10800000000000001,
+        0.013,
+        0.019
+      ]
+    },
+    {
+      "name": "right_bar",
+      "center_xyz_m": [
+        0.0,
+        -0.172,
+        0.86
+      ],
+      "size_xyz_m": [
+        0.011,
+        0.124,
+        0.019
+      ]
+    },
+    {
+      "name": "right_strap",
+      "center_xyz_m": [
+        0.10800000000000001,
+        -0.172,
+        0.445
+      ],
+      "size_xyz_m": [
+        0.005,
+        0.043,
+        0.89
+      ]
+    },
+    {
+      "name": "right_anchor_a",
+      "center_xyz_m": [
+        0.054000000000000006,
+        -0.23099999999999998,
+        0.86
+      ],
+      "size_xyz_m": [
+        0.10800000000000001,
+        0.013,
+        0.019
+      ]
+    },
+    {
+      "name": "right_anchor_b",
+      "center_xyz_m": [
+        0.054000000000000006,
+        -0.11299999999999999,
+        0.86
+      ],
+      "size_xyz_m": [
+        0.10800000000000001,
+        0.013,
+        0.019
+      ]
+    }
+  ],
+  "hand_collision_shapes": [
+    "/World/Robot/G1/left_hand/left_hand_index_0_link/collisions/left_hand_index_0_link/mesh",
+    "/World/Robot/G1/left_hand/left_hand_index_1_link/collisions/left_hand_index_1_link/mesh",
+    "/World/Robot/G1/left_hand/left_hand_middle_0_link/collisions/left_hand_middle_0_link/mesh",
+    "/World/Robot/G1/left_hand/left_hand_middle_1_link/collisions/left_hand_middle_1_link/mesh",
+    "/World/Robot/G1/left_hand/left_hand_thumb_0_link/collisions/left_hand_thumb_0_link/mesh",
+    "/World/Robot/G1/left_hand/left_hand_thumb_1_link/collisions/mesh_0/box",
+    "/World/Robot/G1/left_hand/left_hand_thumb_2_link/collisions/left_hand_thumb_2_link/mesh",
+    "/World/Robot/G1/left_hand/left_hand_palm_link/collisions/left_hand_palm_link/mesh",
+    "/World/Robot/G1/right_hand/right_hand_index_0_link/collisions/right_hand_index_0_link/mesh",
+    "/World/Robot/G1/right_hand/right_hand_index_1_link/collisions/right_hand_index_1_link/mesh",
+    "/World/Robot/G1/right_hand/right_hand_middle_0_link/collisions/right_hand_middle_0_link/mesh",
+    "/World/Robot/G1/right_hand/right_hand_middle_1_link/collisions/right_hand_middle_1_link/mesh",
+    "/World/Robot/G1/right_hand/right_hand_thumb_0_link/collisions/right_hand_thumb_0_link/mesh",
+    "/World/Robot/G1/right_hand/right_hand_thumb_1_link/collisions/mesh_0/box",
+    "/World/Robot/G1/right_hand/right_hand_thumb_2_link/collisions/right_hand_thumb_2_link/mesh",
+    "/World/Robot/G1/right_hand/right_hand_palm_link/collisions/right_hand_palm_link/mesh"
+  ],
+  "grip_contact_material": {
+    "static_friction": 0.6,
+    "dynamic_friction": 0.5,
+    "restitution": 0.0,
+    "friction_combine_mode": "average",
+    "contact_offset_m_per_shape": 0.001,
+    "rest_offset_m_per_shape": 0.0
+  },
+  "self_collision_enabled": false,
+  "physx_solver_type": "TGS",
+  "articulation_position_iterations": 32,
+  "articulation_velocity_iterations": 1,
+  "isaac_sim": "6.2.0.0",
+  "kit_experience": "isaacsim.exp.base.python.kit",
+  "backend": "PhysX CPU, stock force-limited angular drives",
+  "free_floating_base": true,
+  "mode": "carry",
+  "geometry": "new",
+  "grip": "wrap",
+  "requested_mass_kg": 0.5,
+  "gravity_m_s2": 9.81,
+  "active_hands": [
+    "left",
+    "right"
+  ],
+  "floor_static_friction": 0.8,
+  "floor_dynamic_friction": 0.7,
+  "floor_restitution": 0.0,
+  "time_step_s": 0.008333333333333333,
+  "control_time_step_s": 0.008333333333333333,
+  "physics_substeps": 1,
+  "initial_pelvis_xyz_m": [
+    0.0,
+    0.0,
+    0.744
+  ],
+  "coordinate_system": "USD world +X forward, +Y left and along unloaded bars, +Z up; xyzw quaternions",
+  "hand_slip_reference": "wrist_yaw_link origin, projected into the specimen local Y-axis",
+  "contact_support_definition": "positive vertical underside normal force, per index and middle digit",
+  "contact_face_margin_m": 0.002,
+  "contact_face_normal_min_component": 0.5,
+  "contact_active_min_impulse_ns": 1e-09,
+  "all_own_hand_bar_contacts": true,
+  "pd_estimate": "USD degree-based Kp/Kd times angle error and negative observed velocity; velocity targets zero",
+  "step_convention": "0-based physics steps; command is held within a control period; observation after fetch_results",
+  "samples": 2412
+}

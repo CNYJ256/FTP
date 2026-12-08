@@ -1,0 +1,220 @@
+{
+  "geometry": null,
+  "grip": null,
+  "profile": "simultaneous_thumb",
+  "sample_count_each_mode": 684,
+  "sample_hz": 120.0,
+  "contact_segment_sample_hz": null,
+  "contact_segments_s": [],
+  "pose_source": "PhysX feedback at each recorded physics step, including payload and root orientation",
+  "model": "Authored 51 PhysX colliders and fixture boxes, using G1 offline FK and FCL; same-body/fixed clusters, adjacent revolute pairs and authored filtered pairs excluded from the self check. Physical self-collision is off in the stock asset. Initial self-overlaps are recorded through the unchanged settling command and audited for growth thereafter.",
+  "clearance_tolerance_m": 0.0001,
+  "allowed_pad_embed_m": 0.001,
+  "allowed_pad_gap_m": 0.003,
+  "fall_back_count": {},
+  "modes": {
+    "unloaded": {
+      "path_passed": true,
+      "grasp_faces_at_keyframes_passed": null,
+      "first_failure": null,
+      "first_unexpected_fixture_overlap": null,
+      "max_observed_wrist_origin_error_m": 3.6959018419501186e-07,
+      "baseline_self_overlaps": [
+        {
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/right_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": -0.011194075286465963,
+          "most_negative_during_settle_m": -0.011207598282719009
+        },
+        {
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/left_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": -0.011243596597124945,
+          "most_negative_during_settle_m": -0.012043099512136104
+        }
+      ],
+      "phase_clearance": {
+        "stand": {
+          "baseline_self_overlap": {
+            "distance_m": -0.012043099512136104,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 0.041666666666666664,
+            "phase": "stand"
+          },
+          "torso_shoulder_yaw_clearance": {
+            "distance_m": -0.012043099512136104,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 0.041666666666666664,
+            "phase": "stand"
+          },
+          "nonfoot_ground_clearance": {
+            "distance_m": 0.02798439125533897,
+            "pair": [
+              "G1/right_knee_link@PhysX",
+              "ground"
+            ],
+            "time_s": 0.15833333333333333,
+            "phase": "stand"
+          }
+        },
+        "transfer": {
+          "baseline_self_overlap": {
+            "distance_m": -0.012033808692066038,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 2.675,
+            "phase": "transfer"
+          },
+          "torso_shoulder_yaw_clearance": {
+            "distance_m": -0.012033808692066038,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 2.675,
+            "phase": "transfer"
+          },
+          "nonfoot_ground_clearance": {
+            "distance_m": 0.025603693864202914,
+            "pair": [
+              "G1/left_knee_link@PhysX",
+              "ground"
+            ],
+            "time_s": 2.8,
+            "phase": "transfer"
+          }
+        },
+        "unload": {
+          "baseline_self_overlap": {
+            "distance_m": -0.012037110091638853,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 2.841666666666667,
+            "phase": "unload"
+          },
+          "torso_shoulder_yaw_clearance": {
+            "distance_m": -0.012037110091638853,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 2.841666666666667,
+            "phase": "unload"
+          },
+          "nonfoot_ground_clearance": {
+            "distance_m": 0.025361746182463507,
+            "pair": [
+              "G1/left_knee_link@PhysX",
+              "ground"
+            ],
+            "time_s": 3.15,
+            "phase": "unload"
+          }
+        },
+        "swing": {
+          "baseline_self_overlap": {
+            "distance_m": -0.012055641549827481,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 3.283333333333333,
+            "phase": "swing"
+          },
+          "torso_shoulder_yaw_clearance": {
+            "distance_m": -0.012055641549827481,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 3.283333333333333,
+            "phase": "swing"
+          },
+          "nonfoot_ground_clearance": {
+            "distance_m": 0.02530964415342918,
+            "pair": [
+              "G1/left_knee_link@PhysX",
+              "ground"
+            ],
+            "time_s": 3.216666666666667,
+            "phase": "swing"
+          }
+        },
+        "recenter": {
+          "baseline_self_overlap": {
+            "distance_m": -0.012050435098258585,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 3.6999999999999997,
+            "phase": "recenter"
+          },
+          "torso_shoulder_yaw_clearance": {
+            "distance_m": -0.012050435098258585,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 3.6999999999999997,
+            "phase": "recenter"
+          },
+          "nonfoot_ground_clearance": {
+            "distance_m": 0.02561655532753626,
+            "pair": [
+              "G1/left_knee_link@PhysX",
+              "ground"
+            ],
+            "time_s": 3.7083333333333335,
+            "phase": "recenter"
+          }
+        },
+        "standing": {
+          "baseline_self_overlap": {
+            "distance_m": -0.012034063194561628,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 5.066666666666666,
+            "phase": "standing"
+          },
+          "torso_shoulder_yaw_clearance": {
+            "distance_m": -0.012034063194561628,
+            "pair": [
+              "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+              "G1/left_shoulder_yaw_link@PhysX"
+            ],
+            "time_s": 5.066666666666666,
+            "phase": "standing"
+          },
+          "nonfoot_ground_clearance": {
+            "distance_m": 0.02686812611872641,
+            "pair": [
+              "G1/left_knee_link@PhysX",
+              "ground"
+            ],
+            "time_s": 5.5,
+            "phase": "standing"
+          }
+        }
+      },
+      "grasp_faces_at_keyframes": []
+    }
+  },
+  "ik_failures": []
+}

@@ -1,0 +1,64 @@
+{
+  "robot_mass_kg": 34.236297607421875,
+  "dof_count": 43,
+  "contact_allowed_hand_parts": [
+    "palm",
+    "index",
+    "middle",
+    "thumb"
+  ],
+  "thumb_guard_surface": {
+    "axis": "z",
+    "sign": 1
+  },
+  "termination_reason": "fell",
+  "step_balance": {
+    "roll_gain": 1.1,
+    "roll_rate_gain_s": 0.04,
+    "max_trim_rad": 0.044,
+    "active_phases": [
+      "unload",
+      "swing",
+      "recenter",
+      "standing"
+    ]
+  },
+  "physx_report_impulse_actor0_multiplier": 1,
+  "foot_report_vs_tensor_max_delta_n": 7.30752944946289e-05,
+  "contact_event_rows": 8744,
+  "self_collision_enabled": false,
+  "physx_solver_type": "TGS",
+  "articulation_position_iterations": 32,
+  "articulation_velocity_iterations": 1,
+  "isaac_sim": "6.2.0.0",
+  "kit_experience": "isaacsim.exp.base.python.kit",
+  "backend": "PhysX CPU, stock force-limited angular drives",
+  "free_floating_base": true,
+  "mode": "unloaded",
+  "geometry": "new",
+  "grip": "wrap",
+  "requested_mass_kg": null,
+  "gravity_m_s2": 9.81,
+  "active_hands": [],
+  "floor_static_friction": 0.8,
+  "floor_dynamic_friction": 0.7,
+  "floor_restitution": 0.0,
+  "time_step_s": 0.008333333333333333,
+  "control_time_step_s": 0.008333333333333333,
+  "physics_substeps": 1,
+  "initial_pelvis_xyz_m": [
+    0.0,
+    0.0,
+    0.744
+  ],
+  "coordinate_system": "USD world +X forward, +Y left and along unloaded bars, +Z up; xyzw quaternions",
+  "hand_slip_reference": "wrist_yaw_link origin, projected into the specimen local Y-axis",
+  "contact_support_definition": "positive vertical underside normal force, per index and middle digit",
+  "contact_face_margin_m": 0.002,
+  "contact_face_normal_min_component": 0.5,
+  "contact_active_min_impulse_ns": 1e-09,
+  "all_own_hand_bar_contacts": true,
+  "pd_estimate": "USD degree-based Kp/Kd times angle error and negative observed velocity; velocity targets zero",
+  "step_convention": "0-based physics steps; command is held within a control period; observation after fetch_results",
+  "samples": 565
+}

@@ -1,0 +1,732 @@
+{
+  "passed": false,
+  "trace_alignment_verified": true,
+  "mode": "unloaded",
+  "geometry": "new",
+  "grip": "wrap",
+  "samples": 636,
+  "time_step_s": 0.008333333333333333,
+  "control_time_step_s": 0.008333333333333333,
+  "first_observation_time_s": 0.008333333333333333,
+  "last_observation_time_s": 5.3,
+  "limits": {
+    "hold_height_m": [
+      0.045,
+      0.055
+    ],
+    "hold_duration_s": 2.0,
+    "vertical_force_relative_error": 0.15,
+    "hand_slip_m": 0.005,
+    "base_tilt_error_deg": 5.0,
+    "base_height_error_m": 0.05,
+    "joint_tracking_error_deg": 10.0,
+    "planned_support_fraction": 0.95,
+    "foot_force_n": 10.0,
+    "foot_drift_m": 0.005,
+    "release_duration_s": 0.5,
+    "release_displacement_m": 0.005,
+    "release_height_error_m": 0.002,
+    "step_landing_xy_error_m": 0.02
+  },
+  "checks": {
+    "no_fall": true,
+    "no_unexpected_robot_ground_contact": true,
+    "base_tilt": false,
+    "base_height": false,
+    "joint_tracking": true,
+    "planned_support": false,
+    "foot_drift": false,
+    "no_unexpected_box_contact": true,
+    "completed": true,
+    "step_1_stance_support": true,
+    "step_1_swing_unloaded": true,
+    "step_1_landing": true,
+    "step_1_double_support_after_landing": false
+  },
+  "first_failure": {
+    "check": "planned_support",
+    "step": 447,
+    "time_s": 3.7333333333333334,
+    "phase": "swing",
+    "value": 0.56198650598526,
+    "limit": 10.0,
+    "component": "left",
+    "fraction": 0.7358490566037735,
+    "fraction_limit": 0.95
+  },
+  "failures": [
+    {
+      "check": "planned_support",
+      "step": 447,
+      "time_s": 3.7333333333333334,
+      "phase": "swing",
+      "value": 0.56198650598526,
+      "limit": 10.0,
+      "component": "left",
+      "fraction": 0.7358490566037735,
+      "fraction_limit": 0.95
+    },
+    {
+      "check": "foot_drift",
+      "step": 451,
+      "time_s": 3.7666666666666666,
+      "phase": "recenter",
+      "value": 0.012909258715808392,
+      "limit": 0.005,
+      "component": "left"
+    },
+    {
+      "check": "step_1_double_support_after_landing",
+      "step": 451,
+      "time_s": 3.7666666666666666,
+      "phase": "recenter",
+      "value": 0.11290322580645161,
+      "limit": 0.95
+    },
+    {
+      "check": "base_tilt",
+      "step": 464,
+      "time_s": 3.875,
+      "phase": "recenter",
+      "value": 5.48627633205025,
+      "limit": 5.0
+    },
+    {
+      "check": "base_height",
+      "step": 623,
+      "time_s": 5.2,
+      "phase": "standing",
+      "value": 0.05368272686004638,
+      "limit": 0.05
+    }
+  ],
+  "balance": {
+    "max_base_tilt_error_deg": {
+      "step": 635,
+      "time_s": 5.3,
+      "phase": "standing",
+      "value": 44.09759123842588
+    },
+    "max_base_height_error_m": {
+      "step": 635,
+      "time_s": 5.3,
+      "phase": "standing",
+      "value": 0.11904321336746215
+    },
+    "max_joint_tracking_error_deg": {
+      "step": 464,
+      "time_s": 3.875,
+      "phase": "recenter",
+      "value": 9.315910389764614,
+      "component": "left_knee_joint"
+    },
+    "max_command_reference_difference_deg": {
+      "step": 516,
+      "time_s": 4.308333333333334,
+      "phase": "recenter",
+      "value": -8.021410009743477,
+      "component": "right_knee_joint"
+    },
+    "planned_support_fraction": 0.7358490566037735,
+    "foot_support_fraction": {
+      "left": 0.9795597484276729,
+      "right": 0.7018518518518518
+    },
+    "max_foot_drift_m": {
+      "left": {
+        "step": 625,
+        "time_s": 5.216666666666667,
+        "phase": "standing",
+        "value": 0.08943911641836166
+      },
+      "right": {
+        "step": 614,
+        "time_s": 5.125,
+        "phase": "standing",
+        "value": 0.1473332792520523
+      }
+    }
+  },
+  "drive": {
+    "saturation_from_pd_estimate": {
+      "left_hip_pitch_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "right_hip_pitch_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "waist_yaw_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "left_hip_roll_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "right_hip_roll_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "waist_roll_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "left_hip_yaw_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "right_hip_yaw_joint": {
+        "fraction": 0.0015723270440251573,
+        "longest_contiguous": {
+          "first_sample": {
+            "step": 454,
+            "time_s": 3.7916666666666665,
+            "phase": "recenter"
+          },
+          "last_sample": {
+            "step": 454,
+            "time_s": 3.7916666666666665,
+            "phase": "recenter"
+          },
+          "duration_s": 0.008333333333333333
+        }
+      },
+      "waist_pitch_joint": {
+        "fraction": 0.0031446540880503146,
+        "longest_contiguous": {
+          "first_sample": {
+            "step": 459,
+            "time_s": 3.8333333333333335,
+            "phase": "recenter"
+          },
+          "last_sample": {
+            "step": 459,
+            "time_s": 3.8333333333333335,
+            "phase": "recenter"
+          },
+          "duration_s": 0.008333333333333333
+        }
+      },
+      "left_knee_joint": {
+        "fraction": 0.015723270440251572,
+        "longest_contiguous": {
+          "first_sample": {
+            "step": 455,
+            "time_s": 3.8,
+            "phase": "recenter"
+          },
+          "last_sample": {
+            "step": 460,
+            "time_s": 3.841666666666667,
+            "phase": "recenter"
+          },
+          "duration_s": 0.05
+        }
+      },
+      "right_knee_joint": {
+        "fraction": 0.012578616352201259,
+        "longest_contiguous": {
+          "first_sample": {
+            "step": 454,
+            "time_s": 3.7916666666666665,
+            "phase": "recenter"
+          },
+          "last_sample": {
+            "step": 458,
+            "time_s": 3.8249999999999997,
+            "phase": "recenter"
+          },
+          "duration_s": 0.041666666666666664
+        }
+      },
+      "left_shoulder_pitch_joint": {
+        "fraction": 0.029874213836477988,
+        "longest_contiguous": {
+          "first_sample": {
+            "step": 453,
+            "time_s": 3.783333333333333,
+            "phase": "recenter"
+          },
+          "last_sample": {
+            "step": 465,
+            "time_s": 3.8833333333333333,
+            "phase": "recenter"
+          },
+          "duration_s": 0.10833333333333334
+        }
+      },
+      "right_shoulder_pitch_joint": {
+        "fraction": 0.031446540880503145,
+        "longest_contiguous": {
+          "first_sample": {
+            "step": 456,
+            "time_s": 3.808333333333333,
+            "phase": "recenter"
+          },
+          "last_sample": {
+            "step": 467,
+            "time_s": 3.9,
+            "phase": "recenter"
+          },
+          "duration_s": 0.1
+        }
+      },
+      "left_ankle_pitch_joint": {
+        "fraction": 0.03459119496855346,
+        "longest_contiguous": {
+          "first_sample": {
+            "step": 493,
+            "time_s": 4.116666666666666,
+            "phase": "recenter"
+          },
+          "last_sample": {
+            "step": 497,
+            "time_s": 4.15,
+            "phase": "recenter"
+          },
+          "duration_s": 0.041666666666666664
+        }
+      },
+      "right_ankle_pitch_joint": {
+        "fraction": 0.0047169811320754715,
+        "longest_contiguous": {
+          "first_sample": {
+            "step": 462,
+            "time_s": 3.8583333333333334,
+            "phase": "recenter"
+          },
+          "last_sample": {
+            "step": 462,
+            "time_s": 3.8583333333333334,
+            "phase": "recenter"
+          },
+          "duration_s": 0.008333333333333333
+        }
+      },
+      "left_shoulder_roll_joint": {
+        "fraction": 0.009433962264150943,
+        "longest_contiguous": {
+          "first_sample": {
+            "step": 451,
+            "time_s": 3.7666666666666666,
+            "phase": "recenter"
+          },
+          "last_sample": {
+            "step": 452,
+            "time_s": 3.775,
+            "phase": "recenter"
+          },
+          "duration_s": 0.016666666666666666
+        }
+      },
+      "right_shoulder_roll_joint": {
+        "fraction": 0.0047169811320754715,
+        "longest_contiguous": {
+          "first_sample": {
+            "step": 462,
+            "time_s": 3.8583333333333334,
+            "phase": "recenter"
+          },
+          "last_sample": {
+            "step": 463,
+            "time_s": 3.8666666666666667,
+            "phase": "recenter"
+          },
+          "duration_s": 0.016666666666666666
+        }
+      },
+      "left_ankle_roll_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "right_ankle_roll_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "left_shoulder_yaw_joint": {
+        "fraction": 0.0031446540880503146,
+        "longest_contiguous": {
+          "first_sample": {
+            "step": 454,
+            "time_s": 3.7916666666666665,
+            "phase": "recenter"
+          },
+          "last_sample": {
+            "step": 454,
+            "time_s": 3.7916666666666665,
+            "phase": "recenter"
+          },
+          "duration_s": 0.008333333333333333
+        }
+      },
+      "right_shoulder_yaw_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "left_elbow_joint": {
+        "fraction": 0.0031446540880503146,
+        "longest_contiguous": {
+          "first_sample": {
+            "step": 464,
+            "time_s": 3.875,
+            "phase": "recenter"
+          },
+          "last_sample": {
+            "step": 465,
+            "time_s": 3.8833333333333333,
+            "phase": "recenter"
+          },
+          "duration_s": 0.016666666666666666
+        }
+      },
+      "right_elbow_joint": {
+        "fraction": 0.0015723270440251573,
+        "longest_contiguous": {
+          "first_sample": {
+            "step": 463,
+            "time_s": 3.8666666666666667,
+            "phase": "recenter"
+          },
+          "last_sample": {
+            "step": 463,
+            "time_s": 3.8666666666666667,
+            "phase": "recenter"
+          },
+          "duration_s": 0.008333333333333333
+        }
+      },
+      "left_wrist_roll_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "right_wrist_roll_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "left_wrist_pitch_joint": {
+        "fraction": 0.0110062893081761,
+        "longest_contiguous": {
+          "first_sample": {
+            "step": 460,
+            "time_s": 3.841666666666667,
+            "phase": "recenter"
+          },
+          "last_sample": {
+            "step": 464,
+            "time_s": 3.875,
+            "phase": "recenter"
+          },
+          "duration_s": 0.041666666666666664
+        }
+      },
+      "right_wrist_pitch_joint": {
+        "fraction": 0.018867924528301886,
+        "longest_contiguous": {
+          "first_sample": {
+            "step": 454,
+            "time_s": 3.7916666666666665,
+            "phase": "recenter"
+          },
+          "last_sample": {
+            "step": 457,
+            "time_s": 3.8166666666666664,
+            "phase": "recenter"
+          },
+          "duration_s": 0.03333333333333333
+        }
+      },
+      "left_wrist_yaw_joint": {
+        "fraction": 0.007861635220125786,
+        "longest_contiguous": {
+          "first_sample": {
+            "step": 458,
+            "time_s": 3.8249999999999997,
+            "phase": "recenter"
+          },
+          "last_sample": {
+            "step": 460,
+            "time_s": 3.841666666666667,
+            "phase": "recenter"
+          },
+          "duration_s": 0.025
+        }
+      },
+      "right_wrist_yaw_joint": {
+        "fraction": 0.009433962264150943,
+        "longest_contiguous": {
+          "first_sample": {
+            "step": 452,
+            "time_s": 3.775,
+            "phase": "recenter"
+          },
+          "last_sample": {
+            "step": 455,
+            "time_s": 3.8,
+            "phase": "recenter"
+          },
+          "duration_s": 0.03333333333333333
+        }
+      },
+      "left_hand_index_0_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "left_hand_middle_0_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "left_hand_thumb_0_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "right_hand_index_0_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "right_hand_middle_0_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "right_hand_thumb_0_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "left_hand_index_1_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "left_hand_middle_1_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "left_hand_thumb_1_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "right_hand_index_1_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "right_hand_middle_1_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "right_hand_thumb_1_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "left_hand_thumb_2_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      },
+      "right_hand_thumb_2_joint": {
+        "fraction": 0.0,
+        "longest_contiguous": null
+      }
+    },
+    "wrist": {
+      "left_wrist_roll_joint": {
+        "projected_nm": {
+          "step": 464,
+          "time_s": 3.875,
+          "phase": "recenter",
+          "value": -4.498016357421875
+        },
+        "estimated_drive_nm": {
+          "step": 462,
+          "time_s": 3.8583333333333334,
+          "phase": "recenter",
+          "value": 10.955904482932397
+        },
+        "requested_drive_nm": {
+          "step": 462,
+          "time_s": 3.8583333333333334,
+          "phase": "recenter",
+          "value": 10.955904482932397
+        }
+      },
+      "right_wrist_roll_joint": {
+        "projected_nm": {
+          "step": 452,
+          "time_s": 3.775,
+          "phase": "recenter",
+          "value": 5.9080119132995605
+        },
+        "estimated_drive_nm": {
+          "step": 464,
+          "time_s": 3.875,
+          "phase": "recenter",
+          "value": -11.31066035920216
+        },
+        "requested_drive_nm": {
+          "step": 464,
+          "time_s": 3.875,
+          "phase": "recenter",
+          "value": -11.31066035920216
+        }
+      },
+      "left_wrist_pitch_joint": {
+        "projected_nm": {
+          "step": 459,
+          "time_s": 3.8333333333333335,
+          "phase": "recenter",
+          "value": 5.016168594360352
+        },
+        "estimated_drive_nm": {
+          "step": 450,
+          "time_s": 3.7583333333333333,
+          "phase": "recenter",
+          "value": -5.0
+        },
+        "requested_drive_nm": {
+          "step": 450,
+          "time_s": 3.7583333333333333,
+          "phase": "recenter",
+          "value": -19.265224831815832
+        }
+      },
+      "right_wrist_pitch_joint": {
+        "projected_nm": {
+          "step": 457,
+          "time_s": 3.8166666666666664,
+          "phase": "recenter",
+          "value": 5.065000057220459
+        },
+        "estimated_drive_nm": {
+          "step": 451,
+          "time_s": 3.7666666666666666,
+          "phase": "recenter",
+          "value": -5.0
+        },
+        "requested_drive_nm": {
+          "step": 457,
+          "time_s": 3.8166666666666664,
+          "phase": "recenter",
+          "value": 26.72692662745729
+        }
+      },
+      "left_wrist_yaw_joint": {
+        "projected_nm": {
+          "step": 452,
+          "time_s": 3.775,
+          "phase": "recenter",
+          "value": -4.520098686218262
+        },
+        "estimated_drive_nm": {
+          "step": 458,
+          "time_s": 3.8249999999999997,
+          "phase": "recenter",
+          "value": 5.0
+        },
+        "requested_drive_nm": {
+          "step": 459,
+          "time_s": 3.8333333333333335,
+          "phase": "recenter",
+          "value": -8.666675951105933
+        }
+      },
+      "right_wrist_yaw_joint": {
+        "projected_nm": {
+          "step": 450,
+          "time_s": 3.7583333333333333,
+          "phase": "recenter",
+          "value": 5.014814376831055
+        },
+        "estimated_drive_nm": {
+          "step": 450,
+          "time_s": 3.7583333333333333,
+          "phase": "recenter",
+          "value": 5.0
+        },
+        "requested_drive_nm": {
+          "step": 453,
+          "time_s": 3.783333333333333,
+          "phase": "recenter",
+          "value": 10.73863351767957
+        }
+      }
+    },
+    "max_projected_torque_nm": {
+      "step": 450,
+      "time_s": 3.7583333333333333,
+      "phase": "recenter",
+      "value": -136.64764404296875,
+      "component": "right_knee_joint"
+    },
+    "max_estimated_drive_torque_nm": {
+      "step": 450,
+      "time_s": 3.7583333333333333,
+      "phase": "recenter",
+      "value": 139.0,
+      "component": "left_knee_joint"
+    },
+    "max_requested_drive_torque_nm": {
+      "step": 464,
+      "time_s": 3.875,
+      "phase": "recenter",
+      "value": 300.0124862982756,
+      "component": "left_knee_joint"
+    }
+  },
+  "task": {
+    "steps": [
+      {
+        "support_foot": "left",
+        "swing_foot": "right",
+        "switch_first": {
+          "step": 354,
+          "time_s": 2.9583333333333335,
+          "phase": "unload"
+        },
+        "switch_last": {
+          "step": 449,
+          "time_s": 3.75,
+          "phase": "swing"
+        },
+        "combined_com_xy_at_switch_m": [
+          0.03351477951067791,
+          0.11067715467089324
+        ],
+        "planned_stance_foot_contact_fraction": 0.96875,
+        "landing": {
+          "step": 450,
+          "time_s": 3.7583333333333333,
+          "phase": "recenter",
+          "target_xy_m": [
+            0.017000157289046802,
+            -0.052000027587340056
+          ],
+          "actual_xy_m": [
+            0.013630399480462074,
+            -0.04672881215810776
+          ],
+          "horizontal_error_m": 0.006256275232907708,
+          "combined_com_ground_xy_m": [
+            0.026871166861359402,
+            0.07746580485497104
+          ],
+          "travel_since_switch_m": 0.07108822464942932
+        },
+        "double_support_contact_fraction_after_landing": 0.11290322580645161
+      }
+    ]
+  },
+  "termination_reason": "completed",
+  "contact_audit": {
+    "events": 9883,
+    "supported_foot_force_difference_n": {
+      "step": 454,
+      "time_s": 3.7916666666666665,
+      "phase": "recenter",
+      "value": 0.0001049041748046875,
+      "component": "right"
+    },
+    "feet_with_agreeing_force_direction_fraction": 1.0,
+    "first_unexpected_contact_pairs": {}
+  },
+  "release_bottom_height_reference_m": 0.0,
+  "joint_tracking_reference": "joint_requested_target_rad",
+  "saturation_source": "absolute uncapped PD estimate at or above the authored drive limit"
+}
