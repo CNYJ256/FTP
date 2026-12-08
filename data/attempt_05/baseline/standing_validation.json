@@ -1,0 +1,69 @@
+{
+  "isaac_sim": "6.2.0.0",
+  "kit_experience": "isaacsim.exp.base.python.kit",
+  "backend": "PhysX CPU, stock PhysX variant, force position drives",
+  "free_floating_base": true,
+  "self_collision_enabled": false,
+  "gravity_m_s2": 9.81,
+  "floor_static_friction": 0.8,
+  "floor_dynamic_friction": 0.7,
+  "floor_restitution": 0.0,
+  "initial_pelvis_height_m": 0.744,
+  "initial_joint_target_source": "reference_motion.npz, Lead, 0 s",
+  "root_lowering_m": 0.003,
+  "duration_s": 3.0,
+  "time_step_s": 0.008333333333333333,
+  "samples": 360,
+  "first_sample_time_s": 0.008333333333333333,
+  "contact_settle_s": 0.25,
+  "limits": {
+    "tilt_deg": 5.0,
+    "height_deviation_m": 0.05,
+    "joint_error_deg": 10.0,
+    "foot_vertical_force_n": 10.0,
+    "both_feet_contact_fraction": 0.95
+  },
+  "passed": true,
+  "checks": {
+    "tilt": true,
+    "pelvis_height": true,
+    "joint_tracking": true,
+    "both_feet_on_ground": true
+  },
+  "first_pose_or_tracking_failure_s": null,
+  "pelvis_height_m": {
+    "minimum": 0.7437730431556702,
+    "maximum": 0.7439393997192383,
+    "final": 0.743899941444397
+  },
+  "max_tilt_deg": {
+    "value": 0.23051299691180138,
+    "time_s": 0.18333333333333332
+  },
+  "pelvis_horizontal_displacement_m": 0.0006193454104928052,
+  "both_feet_contact_fraction_after_settle": 1.0,
+  "ground_force_z_mean_n": {
+    "left": 166.88430532587978,
+    "right": 168.9759961269413
+  },
+  "ground_force_z_max_n": {
+    "left": 216.88804626464844,
+    "right": 217.38577270507812
+  },
+  "max_joint_tracking_error_deg": {
+    "time_s": 0.05,
+    "joint": "right_hand_thumb_1_joint",
+    "value": 0.22427059541869093
+  },
+  "max_joint_projected_torque_nm": {
+    "time_s": 0.016666666666666666,
+    "joint": "right_knee_joint",
+    "value": -21.996944427490234
+  },
+  "max_drive_torque_pd_estimate_nm": {
+    "time_s": 0.008333333333333333,
+    "joint": "right_knee_joint",
+    "value": -22.375330545616382
+  },
+  "torque_note": "PhysX projects incoming joint force on the revolute DOF. Drive-only torque is a separate clamped PD estimate from measured state and authored force-drive gains."
+}
