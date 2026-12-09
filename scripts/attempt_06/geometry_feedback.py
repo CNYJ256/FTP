@@ -2,6 +2,7 @@
 
 import argparse
 from collections import Counter
+from hashlib import file_digest
 import json
 from pathlib import Path
 import sys
@@ -26,9 +27,20 @@ finally:
 
 
 def audit(trace, run, joint_map=None):
+    if "joint_angle_rad" in trace and "torso_pose_xyzw" in trace:
+        torso_pose = trace["torso_pose_xyzw"]
+        torso_inverse = Rotation.from_quat(torso_pose[:, 3:]).inv()
+        wrist_world_delta = trace["wrist_xyz_m"] - torso_pose[:, None, :3]
+        wrists_local = np.stack([torso_inverse.apply(wrist_world_delta[:, i]) for i in range(len(SIDES))], axis=1)
+        trace = {**trace, "qpos_rad": trace["joint_angle_rad"], "root_pos_m": trace["base_xyz_m"],
+                 "root_quat_xyzw": trace["base_quaternion_xyzw"], "root_lin_vel_mps": trace["base_velocity_xyz_m_s"],
+                 "foot_normal_n": trace["ground_normal_force_xyz_n"][:, :, 2], "foot_pos_m": trace["foot_xyz_m"],
+                 "unexpected_ground_contact": trace["unexpected_robot_ground_contact"], "wrist_pos_torso_m": wrists_local}
+        # The gait-only carry mode requires a fixed reference wrist target.
+        run = {**run, "arm_mode": "dynamic"}
     dt = validate_trace(trace, run)
     time = trace["time_s"]
-    phase = trace.get("phase", phases(time, run))
+    phase = trace["phase"] if "phase" in trace else phases(time, run)
     names = run["joint_names"]
     qpos = trace["qpos_rad"]
     if (len(set(names)) != len(names) or qpos.shape != (len(time), len(names)) or
@@ -155,6 +167,8 @@ def main():
         map_path = args.trial_dir / "joint_map.json"
         joint_map = json.loads(map_path.read_text(encoding="utf-8")) if map_path.is_file() else None
         result = audit(trace, run, joint_map)
+        with (args.trial_dir / "trace.npz").open("rb") as stream:
+            result["feedback_trace_sha256"] = file_digest(stream, "sha256").hexdigest()
     except (KeyError, OSError, ValueError) as error:
         parser.exit(2, f"Invalid trial record: {error}\n")
     output = args.trial_dir / "verification_geometry.json"
