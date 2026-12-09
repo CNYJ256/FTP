@@ -10,10 +10,12 @@ import math
 import os
 from pathlib import Path
 import sys
+from time import perf_counter
 
 import numpy as np
 from scipy.spatial.transform import Rotation
 
+from navigation import Navigator, REVISION as NAVIGATION_REVISION, SETTINGS as NAVIGATION_SETTINGS, yaw_from_xyzw
 from policies import WEIGHTS, load_policy
 
 SCRIPTS = Path(__file__).resolve().parents[1]
@@ -37,6 +39,7 @@ START_S = 2.0
 RAMP_S = 0.4
 STOP_OBSERVATION_S = 3.0
 MIN_IMPULSE_NS = 1e-9
+PHYSX_WORKER_SETTING = "/persistent/physics/numThreads"
 
 
 @dataclass(frozen=True)
@@ -178,7 +181,7 @@ def ground_contacts(simulation, link_index):
     return read
 
 
-def collect(stage, reference, initial, mapping, wrist_target, policy, command, physics_hz):
+def collect(stage, reference, initial, mapping, wrist_target, policy, command, physics_hz, closed_loop=False):
     import omni.physics.tensors as tensors
 
     dt = 1 / physics_hz
@@ -222,14 +225,43 @@ def collect(stage, reference, initial, mapping, wrist_target, policy, command, p
         current_command = np.zeros(3)
         expected_mass = float(robot.get_masses()[0].sum())
         termination = "completed"
-        for step in range(round(command.duration_s * physics_hz)):
+        stop_time = command.stop_s
+        run_end = command.duration_s
+        navigator = None
+        moving_navigation = closed_loop and np.any(command.axis)
+        if moving_navigation:
+            stop_time = None
+            nav_deadline = START_S + 2.5 * (command.stop_s - START_S) + 6.0
+            # Allow the rate-limited timeout brake as well as the stop window.
+            run_end = nav_deadline + 1.0 + STOP_OBSERVATION_S
+        max_steps = math.ceil(run_end * physics_hz) if moving_navigation else round(run_end * physics_hz)
+        for step in range(max_steps):
             if step:
+                if moving_navigation and stop_time is not None and step >= round(
+                    (stop_time + STOP_OBSERVATION_S) * physics_hz
+                ):
+                    break
                 if not step % stride:
                     time_s = step * dt
-                    current_command = command.at(time_s)
                     base = robot.get_root_transforms()[0]
                     root_orientation = Rotation.from_quat(base[3:])
-                    omega = root_orientation.inv().apply(robot.get_root_velocities()[0, 3:])
+                    velocity = robot.get_root_velocities()[0]
+                    omega = root_orientation.inv().apply(velocity[3:])
+                    if not moving_navigation:
+                        current_command = command.at(time_s)
+                    elif time_s >= command.start_s:
+                        if navigator is None:
+                            origin = base[:2].copy()
+                            navigator = Navigator(origin, origin + command.axis[:2] * command.magnitude,
+                                                  command.axis[2] * command.magnitude, command.speed,
+                                                  turn_only=bool(command.axis[2]), dt=stride * dt)
+                        if time_s >= nav_deadline and stop_time is None and not navigator.braking:
+                            navigator.braking = True
+                            termination = "navigation_timeout"
+                        current_command = navigator.update(base[:2], yaw_from_xyzw(base[3:]),
+                                                           velocity[:2], velocity[5])
+                        if navigator.finished and stop_time is None:
+                            stop_time = time_s
                     q = robot.get_dof_positions()[0, observe_indices].copy()
                     dq = robot.get_dof_velocities()[0, observe_indices].copy()
                     frame = policy.step(q, dq, base[3:], omega, current_command, time_s)
@@ -278,25 +310,48 @@ def collect(stage, reference, initial, mapping, wrist_target, policy, command, p
             raise ValueError("Simulation produced a nonfinite sample")
         return values
 
-    return arrays(rows), arrays(policy_rows), {
+    result = {
         "joint_names": names, "link_names": [path[len(ROBOT) + 1:] for path in paths],
         "termination_reason": termination, "robot_mass_kg": expected_mass,
     }
+    if closed_loop:
+        result["navigation"] = {
+            "revision": NAVIGATION_REVISION,
+            "settings": NAVIGATION_SETTINGS,
+            "capture_reached": bool(navigator is not None and termination == "completed" and navigator.finished),
+            "start_xy_m": navigator.start_xy.tolist() if navigator is not None else None,
+            "goal_xy_m": navigator.goal_xy.tolist() if navigator is not None else None,
+            "goal_yaw_rad": navigator.goal_yaw if navigator is not None else 0.0,
+            "deadline_s": nav_deadline if moving_navigation else None,
+        }
+        result["navigation_stop_s"] = stop_time if stop_time is not None else rows[-1]["time_s"]
+    return arrays(rows), arrays(policy_rows), result
 
 
 def run(app, args, policy_name, arm_mode, task, heading_deg, shoulder_offset_deg, output):
     print(f"PhysX {policy_name}, {arm_mode}, {task} ({args.physics_hz} Hz) -> {output}", flush=True)
+    started = perf_counter()
     policy = load_policy(policy_name, args.weights_dir)
     command = Command.for_task(task, args.distance_m, args.physics_hz)
     stage, reference, initial, mapping, wrists, scene = configure_scene(
         app, args.physics_hz, arm_mode, heading_deg, shoulder_offset_deg, policy,
     )
-    trace, policy_trace, result = collect(stage, reference, initial, mapping, wrists, policy, command, args.physics_hz)
+    closed_loop = getattr(args, "closed_loop", False)
+    trace, policy_trace, result = collect(
+        stage, reference, initial, mapping, wrists, policy, command, args.physics_hz, closed_loop,
+    )
+    stop_s = result.pop("navigation_stop_s", command.stop_s)
+    if closed_loop:
+        import carb.settings
+
+        result["navigation"]["physics_worker_threads"] = carb.settings.get_settings().get(PHYSX_WORKER_SETTING)
+        result["navigation"]["trial_through_collect_wall_s"] = perf_counter() - started
     result.update(
         scene, policy=policy_name, arm_mode=arm_mode, task=task,
         physics_hz=args.physics_hz, control_hz=POLICY_HZ, time_step_s=1 / args.physics_hz,
-        command_start_s=command.start_s, stop_start_s=command.stop_s, command_end_s=command.stop_s,
-        nominal_duration_s=command.duration_s, command_ramp_s=RAMP_S, speed=command.speed,
+        command_start_s=command.start_s, stop_start_s=stop_s, command_end_s=stop_s,
+        nominal_duration_s=(stop_s + STOP_OBSERVATION_S if closed_loop and task != "stand" else command.duration_s),
+        command_ramp_s=None if closed_loop else RAMP_S, speed=command.speed,
         distance_m=command.magnitude if task in DISTANCE else None,
         angle_rad=command.magnitude if task.startswith("turn_") else None,
         initial_heading_deg=heading_deg, task_heading_rad=0.0, shoulder_offset_deg=shoulder_offset_deg,
@@ -334,13 +389,19 @@ def main():
     parser.add_argument("--arm", required=True, choices=(*ARM_MODES, "both"))
     parser.add_argument("--task", required=True, choices=TASKS, nargs="+")
     parser.add_argument("--distance-m", type=float, help="Override positive translation target distance in metres")
-    parser.add_argument("--physics-hz", type=int, choices=(200, 600), default=200)
+    parser.add_argument("--physics-hz", type=int, choices=(200, 400, 600), default=200)
     parser.add_argument("--heading-deg", type=float, default=0.0)
     parser.add_argument("--shoulder-offset-deg", type=float, default=0.0)
     parser.add_argument("--disturbance-grid", action="store_true", help="Run the four heading/shoulder ±2° combinations")
+    parser.add_argument("--closed-loop", action="store_true", help="Use world pose feedback with NVIDIA WBC")
+    parser.add_argument("--physx-workers", type=int, help="Set CPU PhysX worker threads for this session")
     parser.add_argument("--weights-dir", type=Path)
     parser.add_argument("--output-dir", type=Path, required=True)
     args = parser.parse_args()
+    if args.closed_loop and args.policy != "wbc":
+        parser.error("--closed-loop requires --policy wbc")
+    if args.physx_workers is not None and args.physx_workers < 0:
+        parser.error("--physx-workers must be nonnegative")
     if args.distance_m is not None and (not math.isfinite(args.distance_m) or args.distance_m <= 0
                                        or any(task not in DISTANCE and task != "stand" for task in args.task)):
         parser.error("--distance-m requires a positive finite translation distance")
@@ -367,8 +428,22 @@ def main():
         parser.error("Output directory already contains a recorded run")
     os.environ["ISAAC_ATTEMPT04_STANDARD_KIT"] = "1"
     with simulation_app() as app:
-        for case, output in zip(cases, outputs):
-            run(app, args, *case, output)
+        settings = None
+        if args.physx_workers is not None:
+            import carb.settings
+
+            settings = carb.settings.get_settings()
+            previous_workers = settings.get(PHYSX_WORKER_SETTING)
+            app.set_setting(PHYSX_WORKER_SETTING, args.physx_workers)
+        try:
+            for case, output in zip(cases, outputs):
+                run(app, args, *case, output)
+        finally:
+            if settings is not None:
+                if previous_workers is None:
+                    settings.destroy_item(PHYSX_WORKER_SETTING)
+                else:
+                    app.set_setting(PHYSX_WORKER_SETTING, previous_workers)
 
 
 if __name__ == "__main__":

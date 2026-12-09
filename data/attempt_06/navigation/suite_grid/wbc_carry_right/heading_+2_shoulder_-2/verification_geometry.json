@@ -1,0 +1,161 @@
+{
+  "passed": true,
+  "samples": 3552,
+  "time_step_s": 0.005,
+  "model": "Authored PhysX colliders, with measured arm and finger joint angles evaluated in the torso frame.",
+  "scope": "Torso and head against arm and hand colliders. Same rigid clusters, adjacent joints and authored filtered pairs are excluded. Signed distances use FCL and the Experiment 05 tolerance.",
+  "checked_pairs": 56,
+  "clearance_tolerance_m": 0.0001,
+  "standing_reference": "data/attempt_05/runs/new_wrap_0p5kg/run_01/feedback_geometry.json",
+  "first_failure": null,
+  "phase_minimum_clearances": {
+    "pre_command": {
+      "standing_shoulder_pairs": {
+        "G1/left_shoulder_yaw_link@PhysX": {
+          "step": 15,
+          "time_s": 0.08,
+          "phase": "pre_command",
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/left_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": 0.008497852351925218,
+          "lower_limit_m": -0.012135273180445601
+        },
+        "G1/right_shoulder_yaw_link@PhysX": {
+          "step": 6,
+          "time_s": 0.035,
+          "phase": "pre_command",
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/right_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": 0.009726823280988978,
+          "lower_limit_m": -0.011308058191176154
+        }
+      },
+      "unexpected_pair_min": {
+        "step": 15,
+        "time_s": 0.08,
+        "phase": "pre_command",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/left_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.009674177623925343
+      }
+    },
+    "move": {
+      "standing_shoulder_pairs": {
+        "G1/left_shoulder_yaw_link@PhysX": {
+          "step": 1452,
+          "time_s": 7.265000000000001,
+          "phase": "move",
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/left_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": 0.008673919951795485,
+          "lower_limit_m": -0.012135273180445601
+        },
+        "G1/right_shoulder_yaw_link@PhysX": {
+          "step": 1026,
+          "time_s": 5.135,
+          "phase": "move",
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/right_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": 0.009828617910320376,
+          "lower_limit_m": -0.011308058191176154
+        }
+      },
+      "unexpected_pair_min": {
+        "step": 1452,
+        "time_s": 7.265000000000001,
+        "phase": "move",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/left_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.009716872690409733
+      }
+    },
+    "stop": {
+      "standing_shoulder_pairs": {
+        "G1/left_shoulder_yaw_link@PhysX": {
+          "step": 2953,
+          "time_s": 14.77,
+          "phase": "stop",
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/left_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": 0.008719947257165794,
+          "lower_limit_m": -0.012135273180445601
+        },
+        "G1/right_shoulder_yaw_link@PhysX": {
+          "step": 2956,
+          "time_s": 14.785,
+          "phase": "stop",
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/right_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": 0.009853460230708136,
+          "lower_limit_m": -0.011308058191176154
+        }
+      },
+      "unexpected_pair_min": {
+        "step": 2953,
+        "time_s": 14.77,
+        "phase": "stop",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/left_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.009727965023015268
+      }
+    }
+  },
+  "solver_fallbacks": {},
+  "feedback_foot_fk_max_difference_m": {
+    "left": 5.315302039953669e-07,
+    "right": 5.576532207375478e-07
+  },
+  "feedback_wrist_fk_max_difference_m": {
+    "left": 3.5545446780541306e-07,
+    "right": 5.284256606634445e-07
+  },
+  "wrist_orientation_torso": {
+    "source": "Wrist-yaw link rotation from the authored USD arm chain and measured named joint angles. The constant torso-relative reference uses each named posture_target_rad in joint_map.json.",
+    "reference_xyzw": {
+      "left": [
+        -0.7070970094258608,
+        -0.0037027669956112407,
+        -0.0037027413374948253,
+        0.7070971633970596
+      ],
+      "right": [
+        0.70709700939151,
+        -0.003702767002010259,
+        0.0037027413356985565,
+        0.7070971634313864
+      ]
+    },
+    "maximum_error": {
+      "left": {
+        "step": 8,
+        "time_s": 0.045,
+        "phase": "pre_command",
+        "angle_deg": 2.3902808369062147
+      },
+      "right": {
+        "step": 9,
+        "time_s": 0.05,
+        "phase": "pre_command",
+        "angle_deg": 2.615350631731337
+      }
+    }
+  }
+}

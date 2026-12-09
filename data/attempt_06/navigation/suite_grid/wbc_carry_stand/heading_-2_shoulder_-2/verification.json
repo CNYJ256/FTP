@@ -1,0 +1,112 @@
+{
+  "passed": true,
+  "task": "stand",
+  "arm_mode": "carry",
+  "samples": 6000,
+  "time_step_s": 0.005,
+  "limits": {
+    "standing_duration_s": 30.0,
+    "stop_recovery_s": 2.0,
+    "stop_observation_s": 1.0,
+    "foot_normal_n": 10.0,
+    "double_support_fraction": 0.95,
+    "base_speed_mps": 0.05,
+    "base_min_height_m": 0.45,
+    "base_tilt_deg": 45.0,
+    "endpoint_error_m": 0.1,
+    "cross_track_m": 0.15,
+    "turn_yaw_error_deg": 10.0,
+    "turn_translation_m": 0.15,
+    "wrist_position_error_m": 0.03
+  },
+  "first_failure": null,
+  "failures": [],
+  "metrics": {
+    "lowest_pelvis_height_m": {
+      "step": 4,
+      "time_s": 0.025,
+      "phase": "stand",
+      "value": 0.7421135306358337,
+      "component": "pelvis"
+    },
+    "max_pelvis_tilt_deg": {
+      "step": 12,
+      "time_s": 0.065,
+      "phase": "stand",
+      "value": 4.248467922210693,
+      "component": "pelvis"
+    },
+    "max_wrist_position_error_m": {
+      "left": {
+        "step": 0,
+        "time_s": 0.005,
+        "phase": "stand",
+        "value": 0.009032670738055205,
+        "component": "left wrist"
+      },
+      "right": {
+        "step": 0,
+        "time_s": 0.005,
+        "phase": "stand",
+        "value": 0.00903355423792349,
+        "component": "right wrist"
+      }
+    },
+    "required_end_time_s": 30.0,
+    "first_double_support_after_stop_s": 0.005,
+    "stop_window": {
+      "start_s": 2.0,
+      "end_s": 30.0,
+      "samples": 5600,
+      "double_support_fraction": 1.0,
+      "individual_support_fraction": {
+        "left": 1.0,
+        "right": 1.0
+      },
+      "peak_base_speed_mps": {
+        "step": 440,
+        "time_s": 2.205,
+        "phase": "stand",
+        "value": 0.04996037110686302,
+        "component": "pelvis"
+      }
+    },
+    "standing_last_second": {
+      "start_s": 29.0,
+      "end_s": 30.0,
+      "samples": 200,
+      "peak_base_speed_mps": {
+        "step": 5903,
+        "time_s": 29.52,
+        "phase": "stand",
+        "value": 0.02117539942264557,
+        "component": "pelvis"
+      },
+      "final_base_speed_mps": 0.0211300291121006,
+      "double_support_fraction": 1.0
+    }
+  },
+  "policy_trace_alignment": {
+    "aligned": true,
+    "policy_samples": 1499,
+    "physics_steps_per_policy_update": 4,
+    "last_policy_time_s": 29.98
+  },
+  "navigation": {
+    "termination_reason": "completed",
+    "capture_reached": false,
+    "mode_switches": [],
+    "maximum_linear_command_mps": 0.0,
+    "maximum_linear_command_acceleration_mps2": 0.0,
+    "maximum_angular_command_rad_s": 0.0,
+    "maximum_angular_command_acceleration_rad_s2": 0.0,
+    "standing_30s": {
+      "double_support_fraction": 1.0,
+      "minimum_double_support_fraction": 0.95,
+      "samples": 6000,
+      "duration_s": 30.0,
+      "passed": true
+    }
+  },
+  "geometry_passed": true
+}

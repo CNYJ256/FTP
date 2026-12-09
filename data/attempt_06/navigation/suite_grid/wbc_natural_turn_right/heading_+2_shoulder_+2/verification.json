@@ -1,0 +1,235 @@
+{
+  "passed": true,
+  "task": "turn_right",
+  "arm_mode": "natural",
+  "samples": 2100,
+  "time_step_s": 0.005,
+  "limits": {
+    "standing_duration_s": 30.0,
+    "stop_recovery_s": 2.0,
+    "stop_observation_s": 1.0,
+    "foot_normal_n": 10.0,
+    "double_support_fraction": 0.95,
+    "base_speed_mps": 0.05,
+    "base_min_height_m": 0.45,
+    "base_tilt_deg": 45.0,
+    "endpoint_error_m": 0.1,
+    "cross_track_m": 0.15,
+    "turn_yaw_error_deg": 10.0,
+    "turn_translation_m": 0.15,
+    "wrist_position_error_m": 0.03
+  },
+  "first_failure": null,
+  "failures": [],
+  "metrics": {
+    "lowest_pelvis_height_m": {
+      "step": 1510,
+      "time_s": 7.555,
+      "phase": "stop",
+      "value": 0.7382938861846924,
+      "component": "pelvis"
+    },
+    "max_pelvis_tilt_deg": {
+      "step": 760,
+      "time_s": 3.805,
+      "phase": "move",
+      "value": 8.010698318481445,
+      "component": "pelvis"
+    },
+    "required_end_time_s": 10.5,
+    "first_double_support_after_stop_s": 0.03000000000000025,
+    "stop_window": {
+      "start_s": 9.5,
+      "end_s": 10.5,
+      "samples": 200,
+      "double_support_fraction": 1.0,
+      "individual_support_fraction": {
+        "left": 1.0,
+        "right": 1.0
+      },
+      "peak_base_speed_mps": {
+        "step": 2098,
+        "time_s": 10.495000000000001,
+        "phase": "stop",
+        "value": 0.021941712126135826,
+        "component": "pelvis"
+      }
+    },
+    "movement_reference": {
+      "step": 399,
+      "time_s": 2.0,
+      "phase": "pre_command",
+      "initial_pose_sample": true
+    },
+    "movement_endpoint": {
+      "step": 2099,
+      "time_s": 10.5,
+      "phase": "stop"
+    },
+    "task_heading_rad": 0.0,
+    "yaw_change_deg": -89.29582214355469,
+    "endpoint_yaw_error_deg": 0.7041778564453125,
+    "peak_turn_translation_m": {
+      "step": 1626,
+      "time_s": 8.135,
+      "phase": "stop",
+      "value": 0.06978407502174377,
+      "component": "pelvis"
+    },
+    "support_foot_intervals": {
+      "left": [
+        {
+          "from_s": 2.005,
+          "through_s": 2.4,
+          "samples": 80,
+          "peak_drift_m": 0.0014537348179146647
+        },
+        {
+          "from_s": 2.59,
+          "through_s": 2.94,
+          "samples": 71,
+          "peak_drift_m": 0.001514460425823927
+        },
+        {
+          "from_s": 3.205,
+          "through_s": 3.52,
+          "samples": 64,
+          "peak_drift_m": 0.0006819715490564704
+        },
+        {
+          "from_s": 3.7800000000000002,
+          "through_s": 4.105,
+          "samples": 66,
+          "peak_drift_m": 0.0008431575843133032
+        },
+        {
+          "from_s": 4.375,
+          "through_s": 4.7,
+          "samples": 66,
+          "peak_drift_m": 0.0007117968634702265
+        },
+        {
+          "from_s": 4.97,
+          "through_s": 5.3,
+          "samples": 67,
+          "peak_drift_m": 0.0005783625529147685
+        },
+        {
+          "from_s": 5.565,
+          "through_s": 5.88,
+          "samples": 64,
+          "peak_drift_m": 0.0007416324806399643
+        },
+        {
+          "from_s": 6.15,
+          "through_s": 6.48,
+          "samples": 67,
+          "peak_drift_m": 0.0007836177246645093
+        },
+        {
+          "from_s": 6.74,
+          "through_s": 7.065,
+          "samples": 66,
+          "peak_drift_m": 0.0009422102593816817
+        },
+        {
+          "from_s": 7.335,
+          "through_s": 7.5,
+          "samples": 34,
+          "peak_drift_m": 0.0006909578805789351
+        }
+      ],
+      "right": [
+        {
+          "from_s": 2.005,
+          "through_s": 2.62,
+          "samples": 124,
+          "peak_drift_m": 0.0006778939859941602
+        },
+        {
+          "from_s": 2.9,
+          "through_s": 3.225,
+          "samples": 66,
+          "peak_drift_m": 0.0007401269394904375
+        },
+        {
+          "from_s": 3.485,
+          "through_s": 3.805,
+          "samples": 65,
+          "peak_drift_m": 0.0008788189734332263
+        },
+        {
+          "from_s": 4.075,
+          "through_s": 4.4,
+          "samples": 66,
+          "peak_drift_m": 0.0005646338686347008
+        },
+        {
+          "from_s": 4.67,
+          "through_s": 5.0,
+          "samples": 67,
+          "peak_drift_m": 0.0006983712664805353
+        },
+        {
+          "from_s": 5.265,
+          "through_s": 5.585,
+          "samples": 65,
+          "peak_drift_m": 0.0008331467979587615
+        },
+        {
+          "from_s": 5.8500000000000005,
+          "through_s": 6.18,
+          "samples": 67,
+          "peak_drift_m": 0.0007334850961342454
+        },
+        {
+          "from_s": 6.445,
+          "through_s": 6.78,
+          "samples": 68,
+          "peak_drift_m": 0.0005931321647949517
+        },
+        {
+          "from_s": 7.035,
+          "through_s": 7.36,
+          "samples": 66,
+          "peak_drift_m": 0.000582692155148834
+        }
+      ]
+    },
+    "cruise": {
+      "samples": 900,
+      "first_time_s": 2.365,
+      "last_time_s": 6.86,
+      "command_axis": "yaw_rate",
+      "velocity_rmse_mps": 0.11176941905999967,
+      "yaw_rate_rmse_rad_s": 0.1232649459351876
+    }
+  },
+  "policy_trace_alignment": {
+    "aligned": true,
+    "policy_samples": 524,
+    "physics_steps_per_policy_update": 4,
+    "last_policy_time_s": 10.48
+  },
+  "navigation": {
+    "termination_reason": "completed",
+    "capture_reached": true,
+    "mode_switches": [
+      {
+        "time_s": 2.06,
+        "mode": "walk"
+      },
+      {
+        "time_s": 7.42,
+        "mode": "balance"
+      }
+    ],
+    "maximum_linear_command_mps": 0.0,
+    "maximum_linear_command_acceleration_mps2": 0.0,
+    "maximum_angular_command_rad_s": 0.30000001192092896,
+    "maximum_angular_command_acceleration_rad_s2": 0.7500000000000007,
+    "planner_endpoint_error_m": 0.06384752020622361,
+    "world_heading_error_deg": 2.441629198452266
+  },
+  "geometry_passed": null
+}
