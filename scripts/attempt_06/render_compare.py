@@ -2,7 +2,7 @@
 
 import argparse
 from collections import deque
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from hashlib import file_digest
 import json
 from math import ceil
@@ -35,6 +35,7 @@ class Comparison:
     metric: str
     camera: tuple
     speed: int = 1
+    secondary_camera: tuple | None = None
 
 
 SCREEN = "screen_200hz"
@@ -71,6 +72,56 @@ COMPARISONS = {
         ("V7 · 120 Hz 物理", "V7 · 600 Hz 物理"),
         "loaded", ((-.42, -2.87, 1.76), (.22, .05, .73), 41)),
 }
+BASELINE_COMPARISONS = tuple(COMPARISONS)
+COMPARISONS.update({
+    "navigation_feedback": Comparison(
+        "前进 5 m · 持件臂姿 · 开环与闭环",
+        (f"{SUITE}/wbc_carry_forward", "../navigation/tuning_suite/wbc_carry_forward"),
+        ("预设速度与时长", "实时位置与航向反馈"), "forward", ((2.45, -4.7, 4.6), (2.45, -.25, .48), 55), speed=3),
+    "physical_clock_stand": Comparison(
+        "30 s 持件臂姿站立 · 物理时钟对照",
+        ("../clock_sweep/A/wbc_carry_stand", "../clock_sweep/B/wbc_carry_stand"),
+        ("A · 600 Hz 物理", "B · 200 Hz 物理"), "stand", ((-.25, -2.90, 1.73), (0, 0, .69), 40), speed=2),
+    "physical_clock_lift": Comparison(
+        "0.5 kg 原地抬放 · 配对时钟对照",
+        ("../clock_sweep/A/lift", "../clock_sweep/B/lift"),
+        ("A · 600 / 120 Hz", "B · 200 / 100 Hz"), "loaded", ((-.44, -2.77, 1.70), (.22, 0, .72), 40)),
+    "upper_feedback": Comparison(
+        "0.5 kg 原地抬放 · 固定持件姿态与双腕反馈",
+        ("../upper_body/withdrawal_r04/fixed", "../upper_body/withdrawal_r04/dynamic"),
+        ("固定持件姿态", "双腕 IK 和承托反馈"), "loaded", ((-.44, -2.77, 1.70), (.22, 0, .72), 40)),
+    "loaded_handover": Comparison(
+        "0.5 kg · 直接与渐变接管 · 相同持件目标",
+        ("../handover/paired_r03/e2_direct", "../handover/paired_r03/e3_balance_3s"),
+        ("直接接管", "0.30 s 渐变接管"), "loaded",
+        ((-.44, -2.77, 1.70), (.22, 0, .72), 40), speed=2),
+    "loaded_step_vs_wbc": Comparison(
+        "0.5 kg 试件 · 带载单步与 WBC 连续换脚",
+        ("baseline_v7_120hz", "../handover/fast_r02/nominal_1m"),
+        ("实验五 V7 · 带载单步", "实验六 WBC · 连续步态"), "loaded",
+        ((.18, -3.25, 1.80), (.60, 0, .68), 43), speed=2),
+    "loaded_transport_full": Comparison(
+        "0.5 kg · 1 m 自主搬运实测全程",
+        ("../handover/fast_r02/nominal_1m", "../handover/fast_r02/nominal_1m"),
+        ("侧面 · 观察行走和停稳", "斜前方 · 观察抓放和碰撞"), "loaded",
+        ((.18, -3.25, 1.80), (.60, 0, .68), 43), speed=2,
+        secondary_camera=((2.62, -2.30, 1.58), (.63, -.01, .68), 46)),
+})
+FOLLOW_UP_PHASES = {"handover": "接管", "balance": "步态平衡", "walk": "带载行走", "stop": "停稳",
+                    "place_settle": "持件消摆", "complete": "完成"}
+FAILURE_LABELS = {
+    "hold_height_and_ground_separation": "保持高度或时长", "hold_height": "保持高度", "hold_pitch": "保持俯仰",
+    "no_fall": "跌倒", "fell": "跌倒", "no_unexpected_box_contact": "箱体意外碰撞",
+    "no_unexpected_robot_ground_contact": "机器人触地", "hand_slip": "手沿杆滑移", "endpoint_error": "终点误差",
+    "lateral_error": "横向偏差", "cross_track": "横向偏差", "yaw_error": "偏航误差",
+    "stop_support": "停止支撑", "stop_speed": "停止速度",
+    "hand_bar_slip_m": "手沿杆滑移", "unexpected_box_contact": "箱体意外接触", "robot_fell": "跌倒",
+    "hold_peak_abs_pitch_deg": "保持俯仰", "increased_standing_shoulder_overlap": "肩部重叠增大",
+}
+
+
+def trial_path(case):
+    return (RUNS / case).resolve()
 
 
 def read_json(path):
@@ -85,14 +136,26 @@ def sha256(path):
 def load_trial(case):
     import numpy as np
 
-    path = RUNS / case
+    path = trial_path(case)
     config = read_json(path / "run.json")
-    verdict = read_json(path / "verification.json")
+    legacy_path = path / "verification.json"
+    acceptance_path = path / "acceptance.json"
+    if (path / "acceptance_loaded.json").is_file():
+        acceptance_path = path / "acceptance_loaded.json"
+    verdict = read_json(legacy_path if legacy_path.exists() else acceptance_path)
+    if acceptance_path.exists():
+        verdict["tiers"] = read_json(acceptance_path)
+    verdict.setdefault("samples", config["samples"])
+    if "passed" not in verdict:
+        verdict["passed"] = verdict["safety_passed"] and verdict["task_passed"]
     with np.load(path / "trace.npz", allow_pickle=False) as trace:
         fields = ["time_s"]
-        if "box_xyz_m" in trace:
+        if "joint_angle_rad" in trace:
             names = trace["joint_name"].tolist()
-            fields += ["phase", "box_xyz_m", "box_quaternion_xyzw", "box_bottom_height_m", "wrist_xyz_m"]
+            if config.get("shape_parts"):
+                fields += ["phase", "box_xyz_m", "box_quaternion_xyzw", "box_bottom_height_m", "wrist_xyz_m"]
+                if "blend" in trace:
+                    fields.append("blend")
             mapping = dict(qpos_rad="joint_angle_rad", root_pos_m="base_xyz_m",
                            root_quat_xyzw="base_quaternion_xyzw", foot_pos_m="foot_xyz_m")
         else:
@@ -263,8 +326,13 @@ def hud_metric(comparison, rows, verdict):
     from scipy.spatial.transform import Rotation
 
     if comparison.metric == "loaded":
-        return [f"{PHASES[phase]}   /   箱底 {height * 1000:.1f} mm"
-                for phase, height in zip(rows["phase"], rows["box_bottom_height_m"])]
+        phases = {**PHASES, **FOLLOW_UP_PHASES}
+        distance = rows["box_xyz_m"][:, 0] - rows["box_xyz_m"][0, 0]
+        text = []
+        for i, (phase, height, x) in enumerate(zip(rows["phase"], rows["box_bottom_height_m"], distance)):
+            motion = f"WBC {100 * rows['blend'][i]:.0f}%" if "blend" in rows and phase == "handover" else f"{x:.2f} m"
+            text.append(f"{phases.get(phase, phase)}  /  箱底 {height * 1000:.1f} mm  /  {motion}")
+        return text
     if comparison.metric == "stand":
         speed = np.linalg.norm(rows["root_lin_vel_mps"], axis=1)
         x = rows["root_pos_m"][:, 0]
@@ -303,13 +371,27 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     event("Title", 0, length, 640, 22, comparison.title)
     for x, label, (rows, config, result, indices) in zip((320, 960), comparison.labels, panels):
         event("Panel", 0, length, x, 103, label)
-        first = result["first_failure"]
-        if result["passed"]:
-            outcome = "{\\c&HABECCC&}本回合通过"
+        first = result.get("first_failure")
+        tiers = result.get("tiers")
+        if tiers:
+            tier_label = "  ·  ".join(f"{label} {'✓' if tiers[key] else '×'}" for key, label in (
+                ("safety_passed", "安全"), ("task_passed", "任务"), ("precision_passed", "精度")))
+            event("Detail", 0, length, x, 603, tier_label)
+        if result["passed"] and not first:
+            precision = (tiers or {}).get("precision_failures") or []
+            if precision:
+                check = precision[0]["metric"]
+                outcome = f"{{\\c&HABECCC&}}基础任务通过   /   精度 {FAILURE_LABELS.get(check, check)}超限"
+            else:
+                outcome = "{\\c&HABECCC&}本回合通过"
         elif config["termination_reason"] == "fell":
             outcome = f"{{\\c&HADD9FF&}}未通过   /   {rows['time_s'][-1]:.2f} s 跌倒"
+        elif first:
+            check = first.get("check", first.get("metric", first.get("reason", "")))
+            label = FAILURE_LABELS.get(check, check or "判定失败")
+            outcome = f"{{\\c&HADD9FF&}}{first.get('time_s', rows['time_s'][-1]):.2f} s  {label}"
         else:
-            outcome = f"{{\\c&HADD9FF&}}未通过   /   {first['time_s']:.2f} s 判定失败"
+            outcome = f"{{\\c&HADD9FF&}}未通过   /   {config['termination_reason']}"
         event("Detail", 0, length, x, 638, outcome)
         metrics = hud_metric(comparison, rows, result)
         for frame, (requested, index) in enumerate(zip(replay_time, indices)):
@@ -346,14 +428,15 @@ def render_comparison(name, comparison, output, blender, excerpt):
             directory = work / f"panel{i}"
             directory.mkdir()
             stage_path = directory / "measured.usdc"
-            bake(stage_path, comparison, rows, names, config, verdict, indices)
+            framing = replace(comparison, camera=comparison.secondary_camera) if i == 1 and comparison.secondary_camera else comparison
+            bake(stage_path, framing, rows, names, config, verdict, indices)
             marker_error = verify_scene(stage_path, rows, indices)
             draw_panel(blender, stage_path, directory, count)
             panels.append((rows, config, verdict, indices))
-            sources.append({"trial": (RUNS / case).relative_to(ROOT).as_posix(), "passed": verdict["passed"],
+            sources.append({"trial": trial_path(case).relative_to(ROOT).as_posix(), "passed": verdict["passed"],
                             "first_source_time_s": float(rows["time_s"][indices[0]]),
                             "last_source_time_s": float(rows["time_s"][indices[-1]]),
-                            "termination": config["termination_reason"], "source_trace_sha256": sha256(RUNS / case / "trace.npz"),
+                            "termination": config["termination_reason"], "source_trace_sha256": sha256(trial_path(case) / "trace.npz"),
                             "max_usd_ankle_or_wrist_error_m": marker_error})
         write_overlay(work / "display.ass", comparison, replay_time, panels)
         pending = work / "encoded.mp4"
@@ -374,7 +457,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--blender", type=Path, required=True)
     parser.add_argument("--openusd-path", type=Path, required=True)
-    parser.add_argument("--cases", nargs="+", choices=COMPARISONS, default=list(COMPARISONS))
+    parser.add_argument("--cases", nargs="+", choices=COMPARISONS, default=BASELINE_COMPARISONS)
     parser.add_argument("--output-dir", type=Path, default=OUTPUT)
     parser.add_argument("--excerpt", type=float, nargs=2, metavar=("START_S", "END_S"))
     args = parser.parse_args()

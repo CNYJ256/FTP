@@ -1,0 +1,67 @@
+{
+  "video": "02_physical_clock.mp4",
+  "video_sha256": "caf6eb2712a0e63951f9163292b2999b5853a9843b180b9a1d55a4daa10848c6",
+  "ffprobe_stream": {
+    "codec_name": "h264",
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "17.625000",
+    "nb_read_frames": "423"
+  },
+  "verified_full_decode": true,
+  "segments": [
+    {
+      "name": "physical_clock_stand",
+      "frames": 76,
+      "playback_speed": 2,
+      "excerpt_s": [
+        19.8,
+        26.0
+      ],
+      "sources": [
+        {
+          "trial": "data/attempt_06/clock_sweep/A/wbc_carry_stand",
+          "source_trace_sha256": "fadb4be34ead2f8b3e868078a9ca966ac85bfe3b308baac1ead77a335b5d4476",
+          "first_source_time_s": 19.8,
+          "last_source_time_s": 24.81833333333333
+        },
+        {
+          "trial": "data/attempt_06/clock_sweep/B/wbc_carry_stand",
+          "source_trace_sha256": "e9744cc40d8f21f9ac5f0fe05f8d5d8840342b675d06e277c21128c2a2bcd52c",
+          "first_source_time_s": 19.8,
+          "last_source_time_s": 26.0
+        }
+      ]
+    },
+    {
+      "name": "physical_clock_lift",
+      "frames": 347,
+      "playback_speed": 1,
+      "excerpt_s": [
+        0,
+        14.4
+      ],
+      "sources": [
+        {
+          "trial": "data/attempt_06/clock_sweep/A/lift",
+          "passed": false,
+          "first_source_time_s": 0.0016666666666666668,
+          "last_source_time_s": 14.4,
+          "termination": "completed",
+          "source_trace_sha256": "70db8cb6493ebe85355b4b0d34323f4382c0df041a557ac948e1c97e568bef4a",
+          "max_usd_ankle_or_wrist_error_m": 4.883514975949507E-07
+        },
+        {
+          "trial": "data/attempt_06/clock_sweep/B/lift",
+          "passed": true,
+          "first_source_time_s": 0.005,
+          "last_source_time_s": 14.4,
+          "termination": "completed",
+          "source_trace_sha256": "e8e6ab78122f13362bb7cf877a35864fa16dd29bf1149291333f2add576f475b",
+          "max_usd_ankle_or_wrist_error_m": 4.997751400472069E-07
+        }
+      ]
+    }
+  ]
+}

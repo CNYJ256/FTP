@@ -1,0 +1,184 @@
+{
+  "fps": 24,
+  "size": [
+    1280,
+    720
+  ],
+  "comparisons": {
+    "navigation_feedback": {
+      "video": "navigation_feedback.mp4",
+      "playback_speed": 3,
+      "sources": [
+        {
+          "trial": "data/attempt_06/runs/wbc_suite_200hz/wbc_carry_forward",
+          "passed": false,
+          "first_source_time_s": 0.005,
+          "last_source_time_s": 30.400000000000002,
+          "termination": "completed",
+          "source_trace_sha256": "1bdc8455fffc5deca557d46aa0a3c007e78c854bf619233972c1b1067bab4764",
+          "max_usd_ankle_or_wrist_error_m": 1.4129542671518915e-06
+        },
+        {
+          "trial": "data/attempt_06/navigation/tuning_suite/wbc_carry_forward",
+          "passed": true,
+          "first_source_time_s": 0.005,
+          "last_source_time_s": 37.02,
+          "termination": "completed",
+          "source_trace_sha256": "3857eb329d926ab6e0f8b418037366d0b52405bf4b1991bfc72f61e13f84ed7f",
+          "max_usd_ankle_or_wrist_error_m": 1.494821072139274e-06
+        }
+      ],
+      "video_stream": {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "24/1",
+        "duration": "12.416667",
+        "nb_frames": "298",
+        "nb_read_frames": "298"
+      },
+      "video_sha256": "0681597605c6082d6d04cd6232cab0abe33b586534c5dcfd9f3d39cd08b09961"
+    },
+    "upper_feedback": {
+      "video": "upper_feedback.mp4",
+      "playback_speed": 1,
+      "sources": [
+        {
+          "trial": "data/attempt_06/upper_body/withdrawal_r04/fixed",
+          "passed": true,
+          "first_source_time_s": 0.005,
+          "last_source_time_s": 16.105,
+          "termination": "completed",
+          "source_trace_sha256": "d9fdf19983d19d49757c248eba0d730e2570a61432343291df6410aeb1118a07",
+          "max_usd_ankle_or_wrist_error_m": 5.337026142150318e-07
+        },
+        {
+          "trial": "data/attempt_06/upper_body/withdrawal_r04/dynamic",
+          "passed": true,
+          "first_source_time_s": 0.005,
+          "last_source_time_s": 16.77,
+          "termination": "completed",
+          "source_trace_sha256": "cbec8fff5d720c82fdca8bb6e6dccce2f81c9e744ab2317f2411cebf41cd7ac0",
+          "max_usd_ankle_or_wrist_error_m": 5.337026142150318e-07
+        }
+      ],
+      "video_stream": {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "24/1",
+        "duration": "16.833333",
+        "nb_frames": "404",
+        "nb_read_frames": "404"
+      },
+      "video_sha256": "e42a4393f8a5f4b5b2df063929395ce071dd56f7d2afaf609c1cfefc6f2d6feb"
+    },
+    "loaded_step_vs_wbc": {
+      "video": "loaded_step_vs_wbc.mp4",
+      "playback_speed": 2,
+      "sources": [
+        {
+          "trial": "data/attempt_06/runs/baseline_v7_120hz",
+          "passed": true,
+          "first_source_time_s": 0.008333333333333333,
+          "last_source_time_s": 20.1,
+          "termination": "completed",
+          "source_trace_sha256": "aee9fae7ac6ce097a4948ba1f2108a6626dd72ca0b7b4dda467718f066155d5d",
+          "max_usd_ankle_or_wrist_error_m": 4.490614202264896e-07
+        },
+        {
+          "trial": "data/attempt_06/handover/fast_r02/nominal_1m",
+          "passed": false,
+          "first_source_time_s": 0.005,
+          "last_source_time_s": 24.525000000000002,
+          "termination": "completed",
+          "source_trace_sha256": "d1dc828a5016cba891292b7bef8bca0af173b0e0557815a7b9a30853c7f94cd5",
+          "max_usd_ankle_or_wrist_error_m": 6.086468186995171e-07
+        }
+      ],
+      "video_stream": {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "24/1",
+        "duration": "12.333333",
+        "nb_frames": "296",
+        "nb_read_frames": "296"
+      },
+      "video_sha256": "86b93a4473775b61016f3a2639e1649e107b404612d12644539f961099a5d57a"
+    },
+    "loaded_handover": {
+      "video": "loaded_handover.mp4",
+      "playback_speed": 2,
+      "sources": [
+        {
+          "trial": "data/attempt_06/handover/paired_r03/e2_direct",
+          "passed": true,
+          "first_source_time_s": 0.005,
+          "last_source_time_s": 20.065,
+          "termination": "completed",
+          "source_trace_sha256": "719fb825ba5f56e5f0f6a2b36eb414071d6fbf561cc1a5254daa853bcc65a5d6",
+          "max_usd_ankle_or_wrist_error_m": 5.337026142150318e-07
+        },
+        {
+          "trial": "data/attempt_06/handover/paired_r03/e3_balance_3s",
+          "passed": true,
+          "first_source_time_s": 0.005,
+          "last_source_time_s": 19.905,
+          "termination": "completed",
+          "source_trace_sha256": "5979f4c2267ae1d2cf6184c4f5b781e1deb95ba8bbeb5b3449eafc223c07cc72",
+          "max_usd_ankle_or_wrist_error_m": 5.337026142150318e-07
+        }
+      ],
+      "video_stream": {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "24/1",
+        "duration": "10.083333",
+        "nb_frames": "242",
+        "nb_read_frames": "242"
+      },
+      "video_sha256": "b05b7816ae66adcaa1121aaf98b470dd5603206d8089d7759b19f9da4356a002"
+    },
+    "loaded_transport_full": {
+      "video": "loaded_transport_full.mp4",
+      "playback_speed": 2,
+      "sources": [
+        {
+          "trial": "data/attempt_06/handover/fast_r02/nominal_1m",
+          "passed": false,
+          "first_source_time_s": 0.005,
+          "last_source_time_s": 24.525000000000002,
+          "termination": "completed",
+          "source_trace_sha256": "d1dc828a5016cba891292b7bef8bca0af173b0e0557815a7b9a30853c7f94cd5",
+          "max_usd_ankle_or_wrist_error_m": 6.086468186995171e-07
+        },
+        {
+          "trial": "data/attempt_06/handover/fast_r02/nominal_1m",
+          "passed": false,
+          "first_source_time_s": 0.005,
+          "last_source_time_s": 24.525000000000002,
+          "termination": "completed",
+          "source_trace_sha256": "d1dc828a5016cba891292b7bef8bca0af173b0e0557815a7b9a30853c7f94cd5",
+          "max_usd_ankle_or_wrist_error_m": 6.086468186995171e-07
+        }
+      ],
+      "video_stream": {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "24/1",
+        "duration": "12.333333",
+        "nb_frames": "296",
+        "nb_read_frames": "296"
+      },
+      "video_sha256": "7388804637753be8a52239b3bea20bbecaf5621675afb852d28a7626b2fabe40"
+    }
+  }
+}
