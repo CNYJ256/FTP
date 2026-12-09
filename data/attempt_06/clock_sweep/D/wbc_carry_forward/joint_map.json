@@ -1,0 +1,1538 @@
+{
+  "left_hand_index_0_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": null,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": null,
+    "usd_limit_rad": [
+      -1.5707963267948966,
+      0.0
+    ],
+    "shared_stock_effort_limit_nm": 1.399999976158142,
+    "upstream_limit_rad": null,
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 65.37515564077705,
+    "kd_nm_per_rad_s": 0.026150061255794825,
+    "stock_kp_nm_per_rad": 65.37515564077705,
+    "stock_kd_nm_per_rad_s": 0.026150061255794825,
+    "upstream_default_rad": null,
+    "initial_position_rad": -0.41826144,
+    "posture_target_rad": -0.41826144,
+    "physx_index": 29
+  },
+  "left_hand_index_1_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": null,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": null,
+    "usd_limit_rad": [
+      -1.745329118836275,
+      0.0
+    ],
+    "shared_stock_effort_limit_nm": 1.399999976158142,
+    "upstream_limit_rad": null,
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 5.5610606212752804,
+    "kd_nm_per_rad_s": 0.0022244242758575495,
+    "stock_kp_nm_per_rad": 5.5610606212752804,
+    "stock_kd_nm_per_rad_s": 0.0022244242758575495,
+    "upstream_default_rad": null,
+    "initial_position_rad": -0.13251874,
+    "posture_target_rad": -0.13251874,
+    "physx_index": 35
+  },
+  "left_hand_middle_0_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": null,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": null,
+    "usd_limit_rad": [
+      -1.5707963267948966,
+      0.0
+    ],
+    "shared_stock_effort_limit_nm": 1.399999976158142,
+    "upstream_limit_rad": null,
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 65.26071582123348,
+    "kd_nm_per_rad_s": 0.026104284314121196,
+    "stock_kp_nm_per_rad": 65.26071582123348,
+    "stock_kd_nm_per_rad_s": 0.026104284314121196,
+    "upstream_default_rad": null,
+    "initial_position_rad": -0.41826144,
+    "posture_target_rad": -0.41826144,
+    "physx_index": 30
+  },
+  "left_hand_middle_1_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": null,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": null,
+    "usd_limit_rad": [
+      -1.745329118836275,
+      0.0
+    ],
+    "shared_stock_effort_limit_nm": 1.399999976158142,
+    "upstream_limit_rad": null,
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 5.561069159011743,
+    "kd_nm_per_rad_s": 0.002224427610910855,
+    "stock_kp_nm_per_rad": 5.561069159011743,
+    "stock_kd_nm_per_rad_s": 0.002224427610910855,
+    "upstream_default_rad": null,
+    "initial_position_rad": -0.13251874,
+    "posture_target_rad": -0.13251874,
+    "physx_index": 36
+  },
+  "left_hand_thumb_0_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": null,
+    "axis_in_usd_parent_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": null,
+    "usd_limit_rad": [
+      -1.0471975511965976,
+      1.0471975511965976
+    ],
+    "shared_stock_effort_limit_nm": 2.450000047683716,
+    "upstream_limit_rad": null,
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 23.232106405138406,
+    "kd_nm_per_rad_s": 0.009292842556719277,
+    "stock_kp_nm_per_rad": 23.232106405138406,
+    "stock_kd_nm_per_rad_s": 0.009292842556719277,
+    "upstream_default_rad": null,
+    "initial_position_rad": -0.0580045536,
+    "posture_target_rad": -0.0580045536,
+    "physx_index": 31
+  },
+  "left_hand_thumb_1_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": null,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": null,
+    "usd_limit_rad": [
+      -0.7243116395776468,
+      1.0471975511965976
+    ],
+    "shared_stock_effort_limit_nm": 1.399999976158142,
+    "upstream_limit_rad": null,
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 18.43055684315302,
+    "kd_nm_per_rad_s": 0.007372222877333447,
+    "stock_kp_nm_per_rad": 18.43055684315302,
+    "stock_kd_nm_per_rad_s": 0.007372222877333447,
+    "upstream_default_rad": null,
+    "initial_position_rad": 0.9413097023999999,
+    "posture_target_rad": 0.9413097023999999,
+    "physx_index": 37
+  },
+  "left_hand_thumb_2_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": null,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": null,
+    "usd_limit_rad": [
+      0.0,
+      1.745329118836275
+    ],
+    "shared_stock_effort_limit_nm": 1.399999976158142,
+    "upstream_limit_rad": null,
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 5.560944934946213,
+    "kd_nm_per_rad_s": 0.002224378001992933,
+    "stock_kp_nm_per_rad": 5.560944934946213,
+    "stock_kd_nm_per_rad_s": 0.002224378001992933,
+    "upstream_default_rad": null,
+    "initial_position_rad": 0.60586392,
+    "posture_target_rad": 0.60586392,
+    "physx_index": 41
+  },
+  "left_hip_pitch_joint": {
+    "source": "policy",
+    "policy_action_index": 0,
+    "policy_observation_index": 0,
+    "axis_in_usd_parent_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      1,
+      0
+    ],
+    "usd_limit_rad": [
+      -2.530699718516441,
+      2.879799923693369
+    ],
+    "shared_stock_effort_limit_nm": 88.0,
+    "upstream_limit_rad": [
+      -2.5307,
+      2.8798
+    ],
+    "upstream_effort_limit_nm": 88.0,
+    "kp_nm_per_rad": 150.0,
+    "kd_nm_per_rad_s": 2.0,
+    "stock_kp_nm_per_rad": 1423.509559188652,
+    "stock_kd_nm_per_rad_s": 0.5694038427999905,
+    "upstream_default_rad": -0.10000000149011612,
+    "initial_position_rad": -0.3484283423806967,
+    "posture_target_rad": -0.3484283423806967,
+    "physx_index": 0
+  },
+  "left_hip_roll_joint": {
+    "source": "policy",
+    "policy_action_index": 1,
+    "policy_observation_index": 1,
+    "axis_in_usd_parent_link": [
+      0.9847439469027072,
+      0.0,
+      0.17400965233653753
+    ],
+    "axis_in_usd_child_link": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      1,
+      0,
+      0
+    ],
+    "usd_limit_rad": [
+      -0.5235999407312758,
+      2.9670996758067116
+    ],
+    "shared_stock_effort_limit_nm": 139.0,
+    "upstream_limit_rad": [
+      -0.5236,
+      2.9671
+    ],
+    "upstream_effort_limit_nm": 139.0,
+    "kp_nm_per_rad": 150.0,
+    "kd_nm_per_rad_s": 2.0,
+    "stock_kp_nm_per_rad": 3560.4359835250175,
+    "stock_kd_nm_per_rad_s": 1.4241743765052888,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": -0.0022139232356907495,
+    "posture_target_rad": -0.0022139232356907495,
+    "physx_index": 3
+  },
+  "left_hip_yaw_joint": {
+    "source": "policy",
+    "policy_action_index": 2,
+    "policy_observation_index": 2,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      0,
+      1
+    ],
+    "usd_limit_rad": [
+      -2.757599978126756,
+      2.757599978126756
+    ],
+    "shared_stock_effort_limit_nm": 88.0,
+    "upstream_limit_rad": [
+      -2.7576,
+      2.7576
+    ],
+    "upstream_effort_limit_nm": 88.0,
+    "kp_nm_per_rad": 150.0,
+    "kd_nm_per_rad_s": 2.0,
+    "stock_kp_nm_per_rad": 8621.692929227682,
+    "stock_kd_nm_per_rad_s": 3.448677131051447,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": 0.0012789562340623343,
+    "posture_target_rad": 0.0012789562340623343,
+    "physx_index": 6
+  },
+  "left_knee_joint": {
+    "source": "policy",
+    "policy_action_index": 3,
+    "policy_observation_index": 3,
+    "axis_in_usd_parent_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      1,
+      0
+    ],
+    "usd_limit_rad": [
+      -0.0872669952319345,
+      2.879799923693369
+    ],
+    "shared_stock_effort_limit_nm": 139.0,
+    "upstream_limit_rad": [
+      -0.087267,
+      2.8798
+    ],
+    "upstream_effort_limit_nm": 139.0,
+    "kp_nm_per_rad": 200.0,
+    "kd_nm_per_rad_s": 4.0,
+    "stock_kp_nm_per_rad": 13183.18307554906,
+    "stock_kd_nm_per_rad_s": 5.273273161917732,
+    "upstream_default_rad": 0.30000001192092896,
+    "initial_position_rad": 0.7889123766504217,
+    "posture_target_rad": 0.7889123766504217,
+    "physx_index": 9
+  },
+  "left_ankle_pitch_joint": {
+    "source": "policy",
+    "policy_action_index": 4,
+    "policy_observation_index": 4,
+    "axis_in_usd_parent_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      1,
+      0
+    ],
+    "usd_limit_rad": [
+      -0.872669952319345,
+      0.5235999407312758
+    ],
+    "shared_stock_effort_limit_nm": 50.0,
+    "upstream_limit_rad": [
+      -0.87267,
+      0.5236
+    ],
+    "upstream_effort_limit_nm": 50.0,
+    "kp_nm_per_rad": 40.0,
+    "kd_nm_per_rad_s": 2.0,
+    "stock_kp_nm_per_rad": 3720.6035917127365,
+    "stock_kd_nm_per_rad_s": 1.4882414441983027,
+    "upstream_default_rad": -0.20000000298023224,
+    "initial_position_rad": -0.4404718117105687,
+    "posture_target_rad": -0.4404718117105687,
+    "physx_index": 13
+  },
+  "left_ankle_roll_joint": {
+    "source": "policy",
+    "policy_action_index": 5,
+    "policy_observation_index": 5,
+    "axis_in_usd_parent_link": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      1,
+      0,
+      0
+    ],
+    "usd_limit_rad": [
+      -0.2617999703656379,
+      0.2617999703656379
+    ],
+    "shared_stock_effort_limit_nm": 50.0,
+    "upstream_limit_rad": [
+      -0.2618,
+      0.2618
+    ],
+    "upstream_effort_limit_nm": 50.0,
+    "kp_nm_per_rad": 40.0,
+    "kd_nm_per_rad_s": 2.0,
+    "stock_kp_nm_per_rad": 131.89223694851017,
+    "stock_kd_nm_per_rad_s": 0.05275689141233426,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": 0.0025566133649265817,
+    "posture_target_rad": 0.0025566133649265817,
+    "physx_index": 17
+  },
+  "right_hip_pitch_joint": {
+    "source": "policy",
+    "policy_action_index": 6,
+    "policy_observation_index": 6,
+    "axis_in_usd_parent_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      1,
+      0
+    ],
+    "usd_limit_rad": [
+      -2.530699718516441,
+      2.879799923693369
+    ],
+    "shared_stock_effort_limit_nm": 88.0,
+    "upstream_limit_rad": [
+      -2.5307,
+      2.8798
+    ],
+    "upstream_effort_limit_nm": 88.0,
+    "kp_nm_per_rad": 150.0,
+    "kd_nm_per_rad_s": 2.0,
+    "stock_kp_nm_per_rad": 1423.5097777547055,
+    "stock_kd_nm_per_rad_s": 0.5694038961608434,
+    "upstream_default_rad": -0.10000000149011612,
+    "initial_position_rad": -0.3484283423807732,
+    "posture_target_rad": -0.3484283423807732,
+    "physx_index": 1
+  },
+  "right_hip_roll_joint": {
+    "source": "policy",
+    "policy_action_index": 7,
+    "policy_observation_index": 7,
+    "axis_in_usd_parent_link": [
+      0.9847439469027072,
+      0.0,
+      0.17400965233653753
+    ],
+    "axis_in_usd_child_link": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      1,
+      0,
+      0
+    ],
+    "usd_limit_rad": [
+      -2.9670996758067116,
+      0.5235999407312758
+    ],
+    "shared_stock_effort_limit_nm": 139.0,
+    "upstream_limit_rad": [
+      -2.9671,
+      0.5236
+    ],
+    "upstream_effort_limit_nm": 139.0,
+    "kp_nm_per_rad": 150.0,
+    "kd_nm_per_rad_s": 2.0,
+    "stock_kp_nm_per_rad": 3560.4368577892315,
+    "stock_kd_nm_per_rad_s": 1.424174803392112,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": 0.002213923235590808,
+    "posture_target_rad": 0.002213923235590808,
+    "physx_index": 4
+  },
+  "right_hip_yaw_joint": {
+    "source": "policy",
+    "policy_action_index": 8,
+    "policy_observation_index": 8,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      0,
+      1
+    ],
+    "usd_limit_rad": [
+      -2.757599978126756,
+      2.757599978126756
+    ],
+    "shared_stock_effort_limit_nm": 88.0,
+    "upstream_limit_rad": [
+      -2.7576,
+      2.7576
+    ],
+    "upstream_effort_limit_nm": 88.0,
+    "kp_nm_per_rad": 150.0,
+    "kd_nm_per_rad_s": 2.0,
+    "stock_kp_nm_per_rad": 8621.661455715986,
+    "stock_kd_nm_per_rad_s": 3.4486645378901652,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": -0.001278956234203112,
+    "posture_target_rad": -0.001278956234203112,
+    "physx_index": 7
+  },
+  "right_knee_joint": {
+    "source": "policy",
+    "policy_action_index": 9,
+    "policy_observation_index": 9,
+    "axis_in_usd_parent_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      1,
+      0
+    ],
+    "usd_limit_rad": [
+      -0.0872669952319345,
+      2.879799923693369
+    ],
+    "shared_stock_effort_limit_nm": 139.0,
+    "upstream_limit_rad": [
+      -0.087267,
+      2.8798
+    ],
+    "upstream_effort_limit_nm": 139.0,
+    "kp_nm_per_rad": 200.0,
+    "kd_nm_per_rad_s": 4.0,
+    "stock_kp_nm_per_rad": 13182.672505248222,
+    "stock_kd_nm_per_rad_s": 5.273069110016277,
+    "upstream_default_rad": 0.30000001192092896,
+    "initial_position_rad": 0.7889123766504618,
+    "posture_target_rad": 0.7889123766504618,
+    "physx_index": 10
+  },
+  "right_ankle_pitch_joint": {
+    "source": "policy",
+    "policy_action_index": 10,
+    "policy_observation_index": 10,
+    "axis_in_usd_parent_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      1,
+      0
+    ],
+    "usd_limit_rad": [
+      -0.872669952319345,
+      0.5235999407312758
+    ],
+    "shared_stock_effort_limit_nm": 50.0,
+    "upstream_limit_rad": [
+      -0.87267,
+      0.5236
+    ],
+    "upstream_effort_limit_nm": 50.0,
+    "kp_nm_per_rad": 40.0,
+    "kd_nm_per_rad_s": 2.0,
+    "stock_kp_nm_per_rad": 3720.6035917127365,
+    "stock_kd_nm_per_rad_s": 1.4882413374765968,
+    "upstream_default_rad": -0.20000000298023224,
+    "initial_position_rad": -0.44047181171059935,
+    "posture_target_rad": -0.44047181171059935,
+    "physx_index": 14
+  },
+  "right_ankle_roll_joint": {
+    "source": "policy",
+    "policy_action_index": 11,
+    "policy_observation_index": 11,
+    "axis_in_usd_parent_link": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      1,
+      0,
+      0
+    ],
+    "usd_limit_rad": [
+      -0.2617999703656379,
+      0.2617999703656379
+    ],
+    "shared_stock_effort_limit_nm": 50.0,
+    "upstream_limit_rad": [
+      -0.2618,
+      0.2618
+    ],
+    "upstream_effort_limit_nm": 50.0,
+    "kp_nm_per_rad": 40.0,
+    "kd_nm_per_rad_s": 2.0,
+    "stock_kp_nm_per_rad": 131.89223694851017,
+    "stock_kd_nm_per_rad_s": 0.05275689141233426,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": -0.002556613364909121,
+    "posture_target_rad": -0.002556613364909121,
+    "physx_index": 18
+  },
+  "waist_yaw_joint": {
+    "source": "policy",
+    "policy_action_index": 12,
+    "policy_observation_index": 12,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      0,
+      1
+    ],
+    "usd_limit_rad": [
+      -2.6180000032620017,
+      2.6180000032620017
+    ],
+    "shared_stock_effort_limit_nm": 88.0,
+    "upstream_limit_rad": [
+      -2.618,
+      2.618
+    ],
+    "upstream_effort_limit_nm": 88.0,
+    "kp_nm_per_rad": 249.99999999999997,
+    "kd_nm_per_rad_s": 5.0,
+    "stock_kp_nm_per_rad": 1592.4085533622351,
+    "stock_kd_nm_per_rad_s": 0.6369634316755551,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": 0.0,
+    "posture_target_rad": 0.0,
+    "physx_index": 2
+  },
+  "waist_roll_joint": {
+    "source": "policy",
+    "policy_action_index": 13,
+    "policy_observation_index": 13,
+    "axis_in_usd_parent_link": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      1,
+      0,
+      0
+    ],
+    "usd_limit_rad": [
+      -0.5199999461487339,
+      0.5199999461487339
+    ],
+    "shared_stock_effort_limit_nm": 50.0,
+    "upstream_limit_rad": [
+      -0.52,
+      0.52
+    ],
+    "upstream_effort_limit_nm": 50.0,
+    "kp_nm_per_rad": 249.99999999999997,
+    "kd_nm_per_rad_s": 5.0,
+    "stock_kp_nm_per_rad": 3109.248549445609,
+    "stock_kd_nm_per_rad_s": 1.2436994342923957,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": 0.0,
+    "posture_target_rad": 0.0,
+    "physx_index": 5
+  },
+  "waist_pitch_joint": {
+    "source": "policy",
+    "policy_action_index": 14,
+    "policy_observation_index": 14,
+    "axis_in_usd_parent_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      1,
+      0
+    ],
+    "usd_limit_rad": [
+      -0.5199999461487339,
+      0.5199999461487339
+    ],
+    "shared_stock_effort_limit_nm": 50.0,
+    "upstream_limit_rad": [
+      -0.52,
+      0.52
+    ],
+    "upstream_effort_limit_nm": 50.0,
+    "kp_nm_per_rad": 249.99999999999997,
+    "kd_nm_per_rad_s": 5.0,
+    "stock_kp_nm_per_rad": 3055.320217117883,
+    "stock_kd_nm_per_rad_s": 1.2221280960679086,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": 0.0,
+    "posture_target_rad": 0.0,
+    "physx_index": 8
+  },
+  "left_shoulder_pitch_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": 15,
+    "axis_in_usd_parent_link": [
+      0.0001993141238400237,
+      0.9612458780292005,
+      0.2756924366173772
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      1,
+      0
+    ],
+    "usd_limit_rad": [
+      -3.0891997528324464,
+      2.6703998282381827
+    ],
+    "shared_stock_effort_limit_nm": 25.0,
+    "upstream_limit_rad": [
+      -3.0892,
+      2.6704
+    ],
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 9666.670344689479,
+    "kd_nm_per_rad_s": 3.8666682731135373,
+    "stock_kp_nm_per_rad": 9666.670344689479,
+    "stock_kd_nm_per_rad_s": 3.8666682731135373,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": -0.008933208803686454,
+    "posture_target_rad": -0.008933208803686454,
+    "physx_index": 11
+  },
+  "left_shoulder_roll_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": 16,
+    "axis_in_usd_parent_link": [
+      1.0,
+      0.0,
+      -0.0
+    ],
+    "axis_in_usd_child_link": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      1,
+      0,
+      0
+    ],
+    "usd_limit_rad": [
+      -1.5881999513605098,
+      2.251499768786932
+    ],
+    "shared_stock_effort_limit_nm": 25.0,
+    "upstream_limit_rad": [
+      -1.5882,
+      2.2515
+    ],
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 8690.66887863662,
+    "kd_nm_per_rad_s": 3.4762674667603024,
+    "stock_kp_nm_per_rad": 8690.66887863662,
+    "stock_kd_nm_per_rad_s": 3.4762674667603024,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": 2.0410671799155556e-08,
+    "posture_target_rad": 2.0410671799155556e-08,
+    "physx_index": 15
+  },
+  "left_shoulder_yaw_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": 17,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      0,
+      1
+    ],
+    "usd_limit_rad": [
+      -2.6180000032620017,
+      2.6180000032620017
+    ],
+    "shared_stock_effort_limit_nm": 25.0,
+    "upstream_limit_rad": [
+      -2.618,
+      2.618
+    ],
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 8118.625563873391,
+    "kd_nm_per_rad_s": 3.247450366592763,
+    "stock_kp_nm_per_rad": 8118.625563873391,
+    "stock_kd_nm_per_rad_s": 3.247450366592763,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": 0.15611789317452607,
+    "posture_target_rad": 0.15611789317452607,
+    "physx_index": 19
+  },
+  "left_elbow_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": 18,
+    "axis_in_usd_parent_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      1,
+      0
+    ],
+    "usd_limit_rad": [
+      -1.0471998814625516,
+      2.094399762925103
+    ],
+    "shared_stock_effort_limit_nm": 25.0,
+    "upstream_limit_rad": [
+      -1.0472,
+      2.0944
+    ],
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 5098.187833186436,
+    "kd_nm_per_rad_s": 2.0392750663387207,
+    "stock_kp_nm_per_rad": 5098.187833186436,
+    "stock_kd_nm_per_rad_s": 2.0392750663387207,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": -0.22206382365386956,
+    "posture_target_rad": -0.22206382365386956,
+    "physx_index": 21
+  },
+  "left_wrist_roll_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": 19,
+    "axis_in_usd_parent_link": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      1,
+      0,
+      0
+    ],
+    "usd_limit_rad": [
+      -1.9722219215955379,
+      1.9722219215955379
+    ],
+    "shared_stock_effort_limit_nm": 25.0,
+    "upstream_limit_rad": [
+      -1.97222,
+      1.97222
+    ],
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 3820.8524091800346,
+    "kd_nm_per_rad_s": 1.5283410579286245,
+    "stock_kp_nm_per_rad": 3820.8524091800346,
+    "stock_kd_nm_per_rad_s": 1.5283410579286245,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": -1.604897212478193,
+    "posture_target_rad": -1.604897212478193,
+    "physx_index": 23
+  },
+  "left_wrist_pitch_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": 20,
+    "axis_in_usd_parent_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      1,
+      0
+    ],
+    "usd_limit_rad": [
+      -1.6144295580947547,
+      1.6144295580947547
+    ],
+    "shared_stock_effort_limit_nm": 5.0,
+    "upstream_limit_rad": [
+      -1.61443,
+      1.61443
+    ],
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 1522.5432586818483,
+    "kd_nm_per_rad_s": 0.6090172857996249,
+    "stock_kp_nm_per_rad": 1522.5432586818483,
+    "stock_kd_nm_per_rad_s": 0.6090172857996249,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": 0.14965583454722622,
+    "posture_target_rad": 0.14965583454722622,
+    "physx_index": 25
+  },
+  "left_wrist_yaw_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": 21,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      0,
+      1
+    ],
+    "usd_limit_rad": [
+      -1.6144295580947547,
+      1.6144295580947547
+    ],
+    "shared_stock_effort_limit_nm": 5.0,
+    "upstream_limit_rad": [
+      -1.61443,
+      1.61443
+    ],
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 934.3019044151243,
+    "kd_nm_per_rad_s": 0.3737207640285499,
+    "stock_kp_nm_per_rad": 934.3019044151243,
+    "stock_kd_nm_per_rad_s": 0.3737207640285499,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": 0.2226833904475282,
+    "posture_target_rad": 0.2226833904475282,
+    "physx_index": 27
+  },
+  "right_shoulder_pitch_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": 22,
+    "axis_in_usd_parent_link": [
+      -0.0001993141238400237,
+      0.9612458780292005,
+      -0.2756924366173772
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      1,
+      0
+    ],
+    "usd_limit_rad": [
+      -3.0891997528324464,
+      2.6703998282381827
+    ],
+    "shared_stock_effort_limit_nm": 25.0,
+    "upstream_limit_rad": [
+      -3.0892,
+      2.6704
+    ],
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 9667.50002142834,
+    "kd_nm_per_rad_s": 3.866999964175106,
+    "stock_kp_nm_per_rad": 9667.50002142834,
+    "stock_kd_nm_per_rad_s": 3.866999964175106,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": -0.008941837756325156,
+    "posture_target_rad": -0.008941837756325156,
+    "physx_index": 12
+  },
+  "right_shoulder_roll_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": 23,
+    "axis_in_usd_parent_link": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      1,
+      0,
+      0
+    ],
+    "usd_limit_rad": [
+      -2.251499768786932,
+      1.5881999513605098
+    ],
+    "shared_stock_effort_limit_nm": 25.0,
+    "upstream_limit_rad": [
+      -2.2515,
+      1.5882
+    ],
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 8691.94967570978,
+    "kd_nm_per_rad_s": 3.4767799443914646,
+    "stock_kp_nm_per_rad": 8691.94967570978,
+    "stock_kd_nm_per_rad_s": 3.4767799443914646,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": -2.040769224309927e-08,
+    "posture_target_rad": -2.040769224309927e-08,
+    "physx_index": 16
+  },
+  "right_shoulder_yaw_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": 24,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      0,
+      1
+    ],
+    "usd_limit_rad": [
+      -2.6180000032620017,
+      2.6180000032620017
+    ],
+    "shared_stock_effort_limit_nm": 25.0,
+    "upstream_limit_rad": [
+      -2.618,
+      2.618
+    ],
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 8120.108315979931,
+    "kd_nm_per_rad_s": 3.2480435258334963,
+    "stock_kp_nm_per_rad": 8120.108315979931,
+    "stock_kd_nm_per_rad_s": 3.2480435258334963,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": -0.15618653002604765,
+    "posture_target_rad": -0.15618653002604765,
+    "physx_index": 20
+  },
+  "right_elbow_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": 25,
+    "axis_in_usd_parent_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      1,
+      0
+    ],
+    "usd_limit_rad": [
+      -1.0471998814625516,
+      2.094399762925103
+    ],
+    "shared_stock_effort_limit_nm": 25.0,
+    "upstream_limit_rad": [
+      -1.0472,
+      2.0944
+    ],
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 5098.714140243121,
+    "kd_nm_per_rad_s": 2.0394857349859334,
+    "stock_kp_nm_per_rad": 5098.714140243121,
+    "stock_kd_nm_per_rad_s": 2.0394857349859334,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": -0.22205437941472847,
+    "posture_target_rad": -0.22205437941472847,
+    "physx_index": 22
+  },
+  "right_wrist_roll_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": 26,
+    "axis_in_usd_parent_link": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      1,
+      0,
+      0
+    ],
+    "usd_limit_rad": [
+      -1.9722219215955379,
+      1.9722219215955379
+    ],
+    "shared_stock_effort_limit_nm": 25.0,
+    "upstream_limit_rad": [
+      -1.97222,
+      1.97222
+    ],
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 3821.0950174993536,
+    "kd_nm_per_rad_s": 1.5284379612374739,
+    "stock_kp_nm_per_rad": 3821.0950174993536,
+    "stock_kd_nm_per_rad_s": 1.5284379612374739,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": 1.6049106921147722,
+    "posture_target_rad": 1.6049106921147722,
+    "physx_index": 24
+  },
+  "right_wrist_pitch_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": 27,
+    "axis_in_usd_parent_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      1,
+      0
+    ],
+    "usd_limit_rad": [
+      -1.6144295580947547,
+      1.6144295580947547
+    ],
+    "shared_stock_effort_limit_nm": 5.0,
+    "upstream_limit_rad": [
+      -1.61443,
+      1.61443
+    ],
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 1522.5760435898644,
+    "kd_nm_per_rad_s": 0.6090304125694359,
+    "stock_kp_nm_per_rad": 1522.5760435898644,
+    "stock_kd_nm_per_rad_s": 0.6090304125694359,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": 0.1497207550528456,
+    "posture_target_rad": 0.1497207550528456,
+    "physx_index": 26
+  },
+  "right_wrist_yaw_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": 28,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": [
+      0,
+      0,
+      1
+    ],
+    "usd_limit_rad": [
+      -1.6144295580947547,
+      1.6144295580947547
+    ],
+    "shared_stock_effort_limit_nm": 5.0,
+    "upstream_limit_rad": [
+      -1.61443,
+      1.61443
+    ],
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 934.3115213214758,
+    "kd_nm_per_rad_s": 0.37372460600995805,
+    "stock_kp_nm_per_rad": 934.3115213214758,
+    "stock_kd_nm_per_rad_s": 0.37372460600995805,
+    "upstream_default_rad": 0.0,
+    "initial_position_rad": -0.22268436526966218,
+    "posture_target_rad": -0.22268436526966218,
+    "physx_index": 28
+  },
+  "right_hand_index_0_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": null,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": null,
+    "usd_limit_rad": [
+      0.0,
+      1.5707963267948966
+    ],
+    "shared_stock_effort_limit_nm": 1.399999976158142,
+    "upstream_limit_rad": null,
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 65.37517613134456,
+    "kd_nm_per_rad_s": 0.026150071260954744,
+    "stock_kp_nm_per_rad": 65.37517613134456,
+    "stock_kd_nm_per_rad_s": 0.026150071260954744,
+    "upstream_default_rad": null,
+    "initial_position_rad": 0.41826144,
+    "posture_target_rad": 0.41826144,
+    "physx_index": 32
+  },
+  "right_hand_index_1_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": null,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": null,
+    "usd_limit_rad": [
+      0.0,
+      1.745329118836275
+    ],
+    "shared_stock_effort_limit_nm": 1.399999976158142,
+    "upstream_limit_rad": null,
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 5.5610606212752804,
+    "kd_nm_per_rad_s": 0.0022244242758575495,
+    "stock_kp_nm_per_rad": 5.5610606212752804,
+    "stock_kd_nm_per_rad_s": 0.0022244242758575495,
+    "upstream_default_rad": null,
+    "initial_position_rad": 0.13251874,
+    "posture_target_rad": 0.13251874,
+    "physx_index": 38
+  },
+  "right_hand_middle_0_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": null,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": null,
+    "usd_limit_rad": [
+      0.0,
+      1.5707963267948966
+    ],
+    "shared_stock_effort_limit_nm": 1.399999976158142,
+    "upstream_limit_rad": null,
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 65.260736311801,
+    "kd_nm_per_rad_s": 0.02610429265175446,
+    "stock_kp_nm_per_rad": 65.260736311801,
+    "stock_kd_nm_per_rad_s": 0.02610429265175446,
+    "upstream_default_rad": null,
+    "initial_position_rad": 0.41826144,
+    "posture_target_rad": 0.41826144,
+    "physx_index": 33
+  },
+  "right_hand_middle_1_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": null,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": null,
+    "usd_limit_rad": [
+      0.0,
+      1.745329118836275
+    ],
+    "shared_stock_effort_limit_nm": 1.399999976158142,
+    "upstream_limit_rad": null,
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 5.561069585898566,
+    "kd_nm_per_rad_s": 0.0022244278193516865,
+    "stock_kp_nm_per_rad": 5.561069585898566,
+    "stock_kd_nm_per_rad_s": 0.0022244278193516865,
+    "upstream_default_rad": null,
+    "initial_position_rad": 0.13251874,
+    "posture_target_rad": 0.13251874,
+    "physx_index": 39
+  },
+  "right_hand_thumb_0_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": null,
+    "axis_in_usd_parent_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "axis_in_upstream_child_link": null,
+    "usd_limit_rad": [
+      -1.0471975511965976,
+      1.0471975511965976
+    ],
+    "shared_stock_effort_limit_nm": 2.450000047683716,
+    "upstream_limit_rad": null,
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 23.232109820232992,
+    "kd_nm_per_rad_s": 0.00929284422424593,
+    "stock_kp_nm_per_rad": 23.232109820232992,
+    "stock_kd_nm_per_rad_s": 0.00929284422424593,
+    "upstream_default_rad": null,
+    "initial_position_rad": -0.0580045536,
+    "posture_target_rad": -0.0580045536,
+    "physx_index": 34
+  },
+  "right_hand_thumb_1_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": null,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": null,
+    "usd_limit_rad": [
+      -1.0471975511965976,
+      0.7243116395776468
+    ],
+    "shared_stock_effort_limit_nm": 1.399999976158142,
+    "upstream_limit_rad": null,
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 18.430560258247606,
+    "kd_nm_per_rad_s": 0.007372223711096773,
+    "stock_kp_nm_per_rad": 18.430560258247606,
+    "stock_kd_nm_per_rad_s": 0.007372223711096773,
+    "upstream_default_rad": null,
+    "initial_position_rad": -0.9413097023999999,
+    "posture_target_rad": -0.9413097023999999,
+    "physx_index": 40
+  },
+  "right_hand_thumb_2_joint": {
+    "source": "posture_hold",
+    "policy_action_index": null,
+    "policy_observation_index": null,
+    "axis_in_usd_parent_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_usd_child_link": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_in_upstream_child_link": null,
+    "usd_limit_rad": [
+      -1.745329118836275,
+      0.0
+    ],
+    "shared_stock_effort_limit_nm": 1.399999976158142,
+    "upstream_limit_rad": null,
+    "upstream_effort_limit_nm": null,
+    "kp_nm_per_rad": 5.5609457887198595,
+    "kd_nm_per_rad_s": 0.0022243782104337645,
+    "stock_kp_nm_per_rad": 5.5609457887198595,
+    "stock_kd_nm_per_rad_s": 0.0022243782104337645,
+    "upstream_default_rad": null,
+    "initial_position_rad": -0.60586392,
+    "posture_target_rad": -0.60586392,
+    "physx_index": 42
+  }
+}

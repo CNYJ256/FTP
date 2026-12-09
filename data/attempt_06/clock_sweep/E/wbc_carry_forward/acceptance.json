@@ -1,0 +1,208 @@
+{
+  "schema": "attempt06-tiered-acceptance-v1",
+  "arm_mode": "unloaded",
+  "safety_passed": true,
+  "task_passed": false,
+  "precision_passed": false,
+  "evidence_missing": [],
+  "frozen_thresholds": {
+    "loaded_safety": {
+      "no_fall": true,
+      "no_unexpected_robot_ground_contact": true,
+      "no_unexpected_box_contact": true,
+      "completed": true,
+      "continuous_hand_contact": true,
+      "hand_slip_m": 0.005,
+      "box_airborne_during_lift_hold": true
+    },
+    "loaded_task": {
+      "hold_height_min_m": 0.03,
+      "hold_duration_s": 2.0,
+      "complete_lift_lower_release": true
+    },
+    "loaded_precision": {
+      "hold_height_m": [
+        0.045,
+        0.055
+      ],
+      "hold_duration_s": 2.0,
+      "hold_pitch_deg": 2.0,
+      "hand_slip_m": 0.001
+    },
+    "unloaded": "existing Attempt 06 gait verifier limits; precision means all verifier checks pass"
+  },
+  "evidence": {
+    "recomputed_verification": {
+      "passed": false,
+      "task": "forward",
+      "arm_mode": "carry",
+      "samples": 2760,
+      "time_step_s": 0.0025,
+      "limits": {
+        "standing_duration_s": 30.0,
+        "stop_recovery_s": 2.0,
+        "stop_observation_s": 1.0,
+        "foot_normal_n": 10.0,
+        "double_support_fraction": 0.95,
+        "base_speed_mps": 0.05,
+        "base_min_height_m": 0.45,
+        "base_tilt_deg": 45.0,
+        "endpoint_error_m": 0.1,
+        "cross_track_m": 0.15,
+        "turn_yaw_error_deg": 10.0,
+        "turn_translation_m": 0.15,
+        "wrist_position_error_m": 0.03
+      },
+      "first_failure": {
+        "check": "endpoint_position",
+        "step": 2759,
+        "time_s": 6.9,
+        "phase": "stop",
+        "value": 0.10419538915157317,
+        "limit": 0.1,
+        "component": "pelvis"
+      },
+      "failures": [
+        {
+          "check": "endpoint_position",
+          "step": 2759,
+          "time_s": 6.9,
+          "phase": "stop",
+          "value": 0.10419538915157317,
+          "limit": 0.1,
+          "component": "pelvis"
+        }
+      ],
+      "metrics": {
+        "lowest_pelvis_height_m": {
+          "step": 1577,
+          "time_s": 3.9450000000000003,
+          "phase": "stop",
+          "value": 0.7387822866439819,
+          "component": "pelvis"
+        },
+        "max_pelvis_tilt_deg": {
+          "step": 1079,
+          "time_s": 2.7,
+          "phase": "move",
+          "value": 8.750415802001953,
+          "component": "pelvis"
+        },
+        "max_wrist_position_error_m": {
+          "left": {
+            "step": 15,
+            "time_s": 0.04,
+            "phase": "pre_command",
+            "value": 0.0010572304354044414,
+            "component": "left wrist"
+          },
+          "right": {
+            "step": 15,
+            "time_s": 0.04,
+            "phase": "pre_command",
+            "value": 0.0011897552881884371,
+            "component": "right wrist"
+          }
+        },
+        "required_end_time_s": 6.9,
+        "first_double_support_after_stop_s": 0.015000000000000124,
+        "stop_window": {
+          "start_s": 5.9,
+          "end_s": 6.9,
+          "samples": 400,
+          "double_support_fraction": 1.0,
+          "individual_support_fraction": {
+            "left": 1.0,
+            "right": 1.0
+          },
+          "peak_base_speed_mps": {
+            "step": 2360,
+            "time_s": 5.9025,
+            "phase": "stop",
+            "value": 0.021248411387205124,
+            "component": "pelvis"
+          }
+        },
+        "movement_reference": {
+          "step": 799,
+          "time_s": 2.0,
+          "phase": "pre_command",
+          "initial_pose_sample": true
+        },
+        "movement_endpoint": {
+          "step": 2759,
+          "time_s": 6.9,
+          "phase": "stop"
+        },
+        "task_heading_rad": 0.0,
+        "along_track_displacement_m": 0.19580461084842682,
+        "endpoint_error_m": 0.10419538915157317,
+        "peak_cross_track_m": {
+          "step": 1392,
+          "time_s": 3.4825,
+          "phase": "move",
+          "value": 0.03451286628842354,
+          "component": "pelvis"
+        },
+        "support_foot_intervals": {
+          "left": [
+            {
+              "from_s": 2.0025,
+              "through_s": 2.4825,
+              "samples": 193,
+              "peak_drift_m": 0.00014768597611691803
+            },
+            {
+              "from_s": 2.6775,
+              "through_s": 3.06,
+              "samples": 154,
+              "peak_drift_m": 0.0042821988463401794
+            },
+            {
+              "from_s": 3.34,
+              "through_s": 3.68,
+              "samples": 137,
+              "peak_drift_m": 0.0019958680495619774
+            }
+          ],
+          "right": [
+            {
+              "from_s": 2.0025,
+              "through_s": 2.7,
+              "samples": 280,
+              "peak_drift_m": 1.729723521748383e-06
+            },
+            {
+              "from_s": 3.0125,
+              "through_s": 3.36,
+              "samples": 140,
+              "peak_drift_m": 0.0003447031194809824
+            },
+            {
+              "from_s": 3.6525,
+              "through_s": 3.9,
+              "samples": 100,
+              "peak_drift_m": 0.00025353048113174736
+            }
+          ]
+        },
+        "cruise": {
+          "samples": 448,
+          "first_time_s": 2.4025,
+          "last_time_s": 3.52,
+          "command_axis": "vx",
+          "velocity_rmse_mps": 0.13377559175247564,
+          "yaw_rate_rmse_rad_s": 0.182130967222665
+        }
+      },
+      "policy_trace_alignment": {
+        "aligned": true,
+        "policy_samples": 344,
+        "physics_steps_per_policy_update": 8,
+        "last_policy_time_s": 6.88
+      }
+    },
+    "source_samples": 2760,
+    "source_sha256": "1f8e6f821b8eab9021bdf7ddc075ac601e06e45b8f7612cb1bc756f63926dea8"
+  }
+}

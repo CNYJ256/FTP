@@ -8,4 +8,4 @@ from carry import main
 
 
 if __name__ == "__main__":
-    main(physics_substep_choices=(1, 2, 5))
+    main(physics_substep_choices=(1, 2, 5), control_hz_choices=(100, 120, 200))

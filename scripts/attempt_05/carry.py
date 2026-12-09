@@ -51,15 +51,15 @@ def selected_frames(target, mode, contact_hold_s):
     ]
 
 
-def control_schedule(target, mode, active_hands, contact_hold_s):
+def control_schedule(target, mode, active_hands, contact_hold_s, *, control_hz=PHYSICS_HZ):
     frames = selected_frames(target, mode, contact_hold_s)
     times = np.array([frame["time_s"] for frame in frames], dtype=float)
     if len(times) < 2 or times[0] != 0 or not np.isfinite(times).all() or np.any(np.diff(times) <= 0):
         raise ValueError("Keyframe times must start at zero and be strictly increasing")
-    steps = round(times[-1] * PHYSICS_HZ)
-    if steps < 1 or abs(steps / PHYSICS_HZ - times[-1]) > 1e-7:
-        raise ValueError("The final time must coincide with a 120 Hz control boundary")
-    control_times = np.arange(steps) / PHYSICS_HZ
+    steps = round(times[-1] * control_hz)
+    if steps < 1 or abs(steps / control_hz - times[-1]) > 1e-7:
+        raise ValueError(f"The final time must coincide with a {control_hz} Hz control boundary")
+    control_times = np.arange(steps) / control_hz
     current_frame = np.searchsorted(times, control_times + 1e-10, side="right") - 1
     standing_deg, height = standing_target()
     names = list(standing_deg)
@@ -225,7 +225,7 @@ def configure_fixture(stage, target, mass):
     }
 
 
-def prepare_stage(app, target, mode, mass, names, root, schedule, physics_substeps):
+def prepare_stage(app, target, mode, mass, names, root, schedule, physics_substeps, *, control_hz=PHYSICS_HZ):
     from pxr import Gf, PhysxSchema, UsdGeom, UsdPhysics
 
     stage = create_stage(app)
@@ -234,7 +234,7 @@ def prepare_stage(app, target, mode, mass, names, root, schedule, physics_subste
     mount = UsdGeom.Xformable(stage.GetPrimAtPath("/World/Robot"))
     mount.GetOrderedXformOps()[0].Set(Gf.Vec3d(*root))
     scene = PhysxSchema.PhysxSceneAPI(stage.GetPrimAtPath("/World/Physics"))
-    scene.GetTimeStepsPerSecondAttr().Set(PHYSICS_HZ * physics_substeps)
+    scene.GetTimeStepsPerSecondAttr().Set(control_hz * physics_substeps)
     parts, metadata = [], {}
     if mode != "unloaded":
         parts, metadata = configure_fixture(stage, target, mass)
@@ -298,10 +298,13 @@ def balance_ankles(robot, reference, limits, ankle_roll, pitch_chains, foot_link
     return np.clip(driven, limits[:, 0], limits[:, 1])
 
 
-def collect(stage, target, parts, drives, planned_names, schedule, physics_substeps):
+def collect(stage, target, parts, drives, planned_names, schedule, physics_substeps, *, control_hz=PHYSICS_HZ):
     import omni.physics.tensors as tensors
 
-    dt = 1 / (PHYSICS_HZ * physics_substeps)
+    dt = 1 / (control_hz * physics_substeps)
+    # This filter consumes every physics sample. The control tick reads its
+    # current value, so updates over a control period compose to exp(-Tc/tau).
+    foot_force_alpha = 1 - math.exp(-dt / 0.045)
     metadata = {}
     corners = body_corners(parts) if parts else np.zeros((1, 3))
     bar_centers = np.array([next(part["center_xyz_m"] for part in parts if part["name"] == f"{side}_bar")
@@ -332,7 +335,7 @@ def collect(stage, target, parts, drives, planned_names, schedule, physics_subst
         if not ((requested >= dof_limits[:, 0] - 1e-6) & (requested <= dof_limits[:, 1] + 1e-6)).all():
             bad = np.argwhere((requested < dof_limits[:, 0] - 1e-6) | (requested > dof_limits[:, 1] + 1e-6))[0]
             i, j = bad
-            raise ValueError(f"Joint target outside stock limit at {i / PHYSICS_HZ:.3f}s: {names[j]} "
+            raise ValueError(f"Joint target outside stock limit at {i / control_hz:.3f}s: {names[j]} "
                              f"{requested[i, j]:.5f} vs {dof_limits[j]}")
         foot_paths = [f"{ROBOT}/{side}_ankle_roll_link" for side in SIDES]
         feet = [view.create_rigid_contact_view(path, [GROUND]) for path in foot_paths]
@@ -390,7 +393,7 @@ def collect(stage, target, parts, drives, planned_names, schedule, physics_subst
             joint_velocity = robot.get_dof_velocities()[0].copy()
             torque = robot.get_dof_projected_joint_forces()[0].copy()
             foot_normal = np.stack([foot.get_normal_contact_force_matrix(dt)[0, 0] for foot in feet])
-            filtered_force += (1 - math.exp(-dt / 0.045)) * (
+            filtered_force += foot_force_alpha * (
                 np.maximum(foot_normal[:, 2], 0.0) - filtered_force
             )
             if payload:
@@ -458,7 +461,7 @@ def collect(stage, target, parts, drives, planned_names, schedule, physics_subst
     return rows, contact_rows, metadata
 
 
-def main(physics_substep_choices=(1, 2)):
+def main(physics_substep_choices=(1, 2), *, control_hz_choices=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--geometry", choices=["new", "old"], default="new")
     parser.add_argument("--grip", choices=["wrap", "pinch"], default="wrap")
@@ -468,9 +471,22 @@ def main(physics_substep_choices=(1, 2)):
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--contact-side", choices=["left", "right", "both", "singles", "all"], default="both")
     parser.add_argument("--contact-hold-s", type=float, default=1.0)
-    parser.add_argument("--physics-substeps", type=int, choices=physics_substep_choices, default=1)
+    parser.add_argument("--physics-substeps", type=int, choices=physics_substep_choices)
+    if control_hz_choices is not None:
+        parser.add_argument("--control-hz", type=int, choices=control_hz_choices, default=PHYSICS_HZ)
+        parser.add_argument("--physics-hz", type=int, choices=(120, 200, 240, 400, 600))
     parser.add_argument("--repeats", type=int, choices=[1, 2, 3], default=1)
     args = parser.parse_args()
+    control_hz = getattr(args, "control_hz", PHYSICS_HZ)
+    physics_hz = getattr(args, "physics_hz", None)
+    if physics_hz is not None:
+        if args.physics_substeps is not None:
+            parser.error("Use either --physics-hz or --physics-substeps")
+        args.physics_substeps, remainder = divmod(physics_hz, control_hz)
+        if remainder or args.physics_substeps < 1:
+            parser.error("Physics frequency must be an integer multiple of the control frequency")
+    else:
+        args.physics_substeps = args.physics_substeps or 1
     if args.mode != "contact" and args.contact_side != "both":
         parser.error("--contact-side is only used in contact mode")
     if args.contact_hold_s <= 0:
@@ -491,7 +507,9 @@ def main(physics_substep_choices=(1, 2)):
     for side in side_options:
         directory = args.output_dir / side if len(side_options) > 1 else args.output_dir
         active = SIDES if side == "both" else (side,)
-        names, root, schedule = control_schedule(target, args.mode, active, args.contact_hold_s)
+        names, root, schedule = control_schedule(
+            target, args.mode, active, args.contact_hold_s, control_hz=control_hz,
+        )
         for repeat in range(args.repeats):
             output = directory if args.repeats == 1 else directory / f"run_{repeat + 1:02}"
             trials.append((output, active, names, root, schedule))
@@ -500,10 +518,13 @@ def main(physics_substep_choices=(1, 2)):
             parser.error(f"Output directory already contains recorded data: {directory}")
     with simulation_app() as app:
         for directory, active, names, root, schedule in trials:
-            stage, drives, parts, configuration = prepare_stage(app, target, args.mode, args.mass, names, root,
-                                                                schedule, args.physics_substeps)
+            stage, drives, parts, configuration = prepare_stage(
+                app, target, args.mode, args.mass, names, root, schedule, args.physics_substeps, control_hz=control_hz,
+            )
             print(f"Experiment 05 {args.mode}, {args.target or target_path}, output {directory}", flush=True)
-            rows, contacts, result = collect(stage, target, parts, drives, names, schedule, args.physics_substeps)
+            rows, contacts, result = collect(
+                stage, target, parts, drives, names, schedule, args.physics_substeps, control_hz=control_hz,
+            )
             result.update(
                 configuration, isaac_sim=version("isaacsim-app"), kit_experience=experience_name(),
                 backend="PhysX CPU, stock force-limited angular drives", free_floating_base=True,
@@ -511,7 +532,7 @@ def main(physics_substep_choices=(1, 2)):
                 requested_mass_kg=args.mass if parts else None,
                 gravity_m_s2=GRAVITY, active_hands=list(active) if parts else [],
                 floor_static_friction=0.8, floor_dynamic_friction=0.7, floor_restitution=0.0,
-                time_step_s=1 / (PHYSICS_HZ * args.physics_substeps), control_time_step_s=1 / PHYSICS_HZ,
+                time_step_s=1 / (control_hz * args.physics_substeps), control_time_step_s=1 / control_hz,
                 physics_substeps=args.physics_substeps, initial_pelvis_xyz_m=root.tolist(),
                 coordinate_system="USD world +X forward, +Y left and along unloaded bars, +Z up; xyzw quaternions",
                 hand_slip_reference="wrist_yaw_link origin, projected into the specimen local Y-axis",
