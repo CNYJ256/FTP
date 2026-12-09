@@ -1,0 +1,25 @@
+{
+  "schema": "attempt06-tiered-acceptance-v1",
+  "arm_mode": "upstream_unloaded",
+  "safety_passed": true,
+  "task_passed": true,
+  "precision_passed": true,
+  "evidence_missing": [
+    "per-contact raw events; upstream recorded the non-foot-floor check during physics"
+  ],
+  "evidence": {
+    "legacy_passed": true,
+    "legacy_first_failure": null,
+    "last_second_double_support_fraction": 1.0,
+    "last_second_peak_speed_m_s": 3.143664854891201e-06,
+    "endpoint_error_m": null,
+    "peak_cross_track_m": 0.002453839476309922,
+    "max_adapter_observation_action_target_error": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source_samples": 1500,
+    "source_sha256": "707e2acd20d81a655f2d49ca5bd046ff1b67774edd9c869634a9114a685b6856"
+  }
+}

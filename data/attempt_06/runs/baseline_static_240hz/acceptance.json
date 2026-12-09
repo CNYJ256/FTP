@@ -1,0 +1,76 @@
+{
+  "schema": "attempt06-tiered-acceptance-v1",
+  "arm_mode": "loaded",
+  "safety_passed": false,
+  "task_passed": false,
+  "precision_passed": false,
+  "evidence_missing": [],
+  "frozen_thresholds": {
+    "loaded_safety": {
+      "no_fall": true,
+      "no_unexpected_robot_ground_contact": true,
+      "no_unexpected_box_contact": true,
+      "completed": true,
+      "continuous_hand_contact": true,
+      "hand_slip_m": 0.005,
+      "box_airborne_during_lift_hold": true
+    },
+    "loaded_task": {
+      "hold_height_min_m": 0.03,
+      "hold_duration_s": 2.0,
+      "complete_lift_lower_release": true
+    },
+    "loaded_precision": {
+      "hold_height_m": [
+        0.045,
+        0.055
+      ],
+      "hold_duration_s": 2.0,
+      "hold_pitch_deg": 2.0,
+      "hand_slip_m": 0.001
+    },
+    "unloaded": "existing Attempt 06 gait verifier limits; precision means all verifier checks pass"
+  },
+  "evidence": {
+    "legacy_passed": false,
+    "legacy_first_failure": {
+      "check": "hold_height_and_ground_separation",
+      "step": 2160,
+      "time_s": 9.004166666666666,
+      "phase": "lower",
+      "value": 1.8291666666666666,
+      "limit": 2.0,
+      "observed_height_m": 0.05004549781027072,
+      "grounded": false
+    },
+    "legacy_checks": {
+      "no_fall": true,
+      "no_unexpected_robot_ground_contact": true,
+      "base_tilt": true,
+      "base_height": true,
+      "joint_tracking": true,
+      "planned_support": true,
+      "foot_drift": true,
+      "no_unexpected_box_contact": false,
+      "completed": true,
+      "hold_height_and_ground_separation": false,
+      "vertical_force": true,
+      "continuous_hand_contact": true,
+      "hand_slip": true,
+      "under_bar_finger_support": true,
+      "grounded_before_opening": true,
+      "release_observation": true,
+      "release_ground_contact": true,
+      "release_hand_separation": true,
+      "release_horizontal_displacement": true,
+      "release_bottom_height": true
+    },
+    "max_hand_slip_m": 7.846053225207816e-06,
+    "longest_airborne_hold_ge_30mm_s": 3.1,
+    "longest_airborne_hold_45_55mm_s": 1.8333333333333333,
+    "hold_peak_abs_pitch_deg": 6.94346865077076,
+    "hold_samples": 744,
+    "source_samples": 3456,
+    "source_sha256": "66c95145492757b29465edc1326b6d4d9f9e9ea32448141ed9eef2e84064e41d"
+  }
+}

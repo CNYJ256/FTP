@@ -1,0 +1,86 @@
+{
+  "schema": "attempt06-tiered-acceptance-v1",
+  "arm_mode": "loaded",
+  "safety_passed": false,
+  "task_passed": false,
+  "precision_passed": false,
+  "evidence_missing": [],
+  "frozen_thresholds": {
+    "loaded_safety": {
+      "no_fall": true,
+      "no_unexpected_robot_ground_contact": true,
+      "no_unexpected_box_contact": true,
+      "completed": true,
+      "continuous_hand_contact": true,
+      "hand_slip_m": 0.005,
+      "box_airborne_during_lift_hold": true
+    },
+    "loaded_task": {
+      "hold_height_min_m": 0.03,
+      "hold_duration_s": 2.0,
+      "complete_lift_lower_release": true
+    },
+    "loaded_precision": {
+      "hold_height_m": [
+        0.045,
+        0.055
+      ],
+      "hold_duration_s": 2.0,
+      "hold_pitch_deg": 2.0,
+      "hand_slip_m": 0.001
+    },
+    "unloaded": "existing Attempt 06 gait verifier limits; precision means all verifier checks pass"
+  },
+  "evidence": {
+    "legacy_passed": false,
+    "legacy_first_failure": {
+      "check": "hold_height_and_ground_separation",
+      "step": 5400,
+      "time_s": 9.001666666666667,
+      "phase": "carry_step_stand",
+      "value": 1.716666666666666,
+      "limit": 2.0,
+      "observed_height_m": 0.05223290912736598,
+      "grounded": false
+    },
+    "legacy_checks": {
+      "no_fall": true,
+      "no_unexpected_robot_ground_contact": true,
+      "base_tilt": true,
+      "base_height": true,
+      "joint_tracking": true,
+      "planned_support": true,
+      "foot_drift": true,
+      "no_unexpected_box_contact": false,
+      "completed": true,
+      "hold_height_and_ground_separation": false,
+      "vertical_force": true,
+      "continuous_hand_contact": true,
+      "hand_slip": true,
+      "under_bar_finger_support": true,
+      "grounded_before_opening": true,
+      "release_observation": true,
+      "release_ground_contact": true,
+      "release_hand_separation": true,
+      "release_horizontal_displacement": true,
+      "release_bottom_height": true,
+      "carry_step_airborne": true,
+      "carry_step_hands_support_payload": false,
+      "carry_step_slip": true,
+      "step_1_stance_support": true,
+      "step_1_swing_unloaded": true,
+      "step_1_landing": true,
+      "step_1_double_support_after_landing": true,
+      "step_1_payload_airborne": true,
+      "step_1_hands_support_payload": true,
+      "step_1_hand_slip": true
+    },
+    "max_hand_slip_m": 9.694830287759748e-05,
+    "longest_airborne_hold_ge_30mm_s": 3.1,
+    "longest_airborne_hold_45_55mm_s": 1.7183333333333335,
+    "hold_peak_abs_pitch_deg": 4.732951266571384,
+    "hold_samples": 1860,
+    "source_samples": 12060,
+    "source_sha256": "241df36c66fb6630e4998cb46586ed7fdad4183283ac365d32a10f8cb403bb36"
+  }
+}

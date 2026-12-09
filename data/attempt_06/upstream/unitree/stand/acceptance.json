@@ -1,0 +1,31 @@
+{
+  "schema": "attempt06-tiered-acceptance-v1",
+  "arm_mode": "upstream_unloaded",
+  "safety_passed": true,
+  "task_passed": false,
+  "precision_passed": false,
+  "evidence_missing": [
+    "per-contact raw events; upstream recorded the non-foot-floor check during physics"
+  ],
+  "evidence": {
+    "legacy_passed": false,
+    "legacy_first_failure": {
+      "time_s": 29.019999999994795,
+      "quantity": "pelvis_velocity_m_s",
+      "part": "pelvis",
+      "measured": 0.056162241363040155,
+      "threshold": 0.05
+    },
+    "last_second_double_support_fraction": 0.0784313725490196,
+    "last_second_peak_speed_m_s": 0.1844018734946173,
+    "endpoint_error_m": null,
+    "peak_cross_track_m": 0.631128599473457,
+    "max_adapter_observation_action_target_error": [
+      1.0728836059570312e-06,
+      1.0728836059570312e-06,
+      2.682209014892578e-07
+    ],
+    "source_samples": 1500,
+    "source_sha256": "3d09df032424bebe6ec18c2a6c19ef3b466070cf4ea25f0d6187dfcc70a28cde"
+  }
+}
