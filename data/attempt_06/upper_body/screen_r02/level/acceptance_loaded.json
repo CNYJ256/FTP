@@ -1,0 +1,146 @@
+{
+  "schema": "attempt06-loaded-acceptance-v1",
+  "profile": "D",
+  "loaded": true,
+  "safety_passed": false,
+  "task_passed": false,
+  "precision_passed": false,
+  "termination_reason": "hold_timeout",
+  "phase_transitions": [
+    {
+      "phase": "approach",
+      "time_s": 0.0
+    },
+    {
+      "phase": "lift",
+      "time_s": 5.1000000000000005
+    },
+    {
+      "phase": "hold",
+      "time_s": 5.905
+    }
+  ],
+  "first_failure": {
+    "step": 1237,
+    "time_s": 6.19,
+    "phase": "hold",
+    "metric": "hand_bar_slip_m",
+    "threshold": 0.005,
+    "value": 0.005137280633694397
+  },
+  "safety_failures": [
+    {
+      "step": 1237,
+      "time_s": 6.19,
+      "phase": "hold",
+      "metric": "hand_bar_slip_m",
+      "threshold": 0.005,
+      "value": 0.005137280633694397
+    },
+    {
+      "step": 1251,
+      "time_s": 6.26,
+      "phase": "hold",
+      "metric": "unexpected_box_contact",
+      "threshold": 0
+    },
+    {
+      "step": 1251,
+      "time_s": 6.26,
+      "phase": "hold",
+      "metric": "unexpected_raw_payload_contact",
+      "pair": {
+        "step": 1251,
+        "time_s": 6.26,
+        "actor0": "/World/Robot/G1/left_hand/left_hand_middle_1_link",
+        "actor1": "/World/Payload",
+        "collider0": "/World/Robot/G1/left_hand/left_hand_middle_1_link/collisions/left_hand_middle_1_link/mesh",
+        "collider1": "/World/Payload/left_anchor_a",
+        "impulse_ns": 0.009387271265114756
+      }
+    },
+    {
+      "step": 1837,
+      "time_s": 9.19,
+      "phase": "hold",
+      "metric": "payload_not_airborne",
+      "threshold": ">0m and no ground contact"
+    }
+  ],
+  "task_failures": [
+    {
+      "step": 2580,
+      "time_s": 12.905000000000001,
+      "phase": "hold",
+      "metric": "run_termination",
+      "value": "hold_timeout",
+      "limit": "completed"
+    }
+  ],
+  "integrity": {
+    "samples": 2581,
+    "step_increment": 0.005,
+    "contacts_rows": 96431,
+    "missing_files": [],
+    "missing_fields": [],
+    "trace_sha256": "790147553310b0e497b9666a34318a73d9f9aaa3ffd67373d3a7070eca07cf00",
+    "contacts_sha256": "1b6a2684cb4b237a32ac6c1859a28caaf91155be2c146bc16e5ccca04135d578"
+  },
+  "metrics": {
+    "max_hand_bar_slip_m": 0.8978042244601999,
+    "longest_supported_airborne_hold_s": 2.2150000000000007,
+    "hold_bottom_height_range_m": [
+      -0.007949330155547718,
+      0.0929872732991181
+    ],
+    "grounded_hold_samples": 715,
+    "hand_contact_hold_fraction": 0.1525,
+    "box_displacement_during_walk_m": null,
+    "hold_pitch_definition": "absolute Y angle from SciPy xyz Euler decomposition of box_quaternion_xyzw, hold phase only",
+    "hold_peak_abs_pitch_deg": 84.76538855362385
+  },
+  "handover_and_policy_evidence": {
+    "archive_present": true,
+    "finite": true,
+    "sha256": {
+      "balance": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18",
+      "walk": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407"
+    },
+    "handover_phase_samples": 0,
+    "max_blend_during_handover": null,
+    "events": [
+      {
+        "phase": "approach",
+        "time_s": 0.0
+      },
+      {
+        "phase": "lift",
+        "time_s": 5.1000000000000005
+      },
+      {
+        "phase": "hold",
+        "time_s": 5.905
+      }
+    ]
+  },
+  "frozen_thresholds": {
+    "F": {
+      "distance_m": 1.0,
+      "endpoint_error_m": 0.1,
+      "cross_track_m": 0.15,
+      "slip_m": 0.005,
+      "hold_height_m": 0.03,
+      "release_drift_m": 0.005,
+      "double_support_n": 10.0
+    },
+    "E": {
+      "handover_blend": 1.0,
+      "slip_m": 0.005,
+      "hold_height_m": 0.03
+    },
+    "D": {
+      "slip_m": 0.005,
+      "hold_height_m": 0.03
+    }
+  }
+}

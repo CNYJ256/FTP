@@ -1,0 +1,332 @@
+{
+  "phase_transitions": [
+    {
+      "phase": "approach",
+      "time_s": 0.0
+    },
+    {
+      "phase": "lift",
+      "time_s": 5.1000000000000005
+    },
+    {
+      "phase": "hold",
+      "time_s": 5.905
+    },
+    {
+      "phase": "handover",
+      "time_s": 8.91
+    }
+  ],
+  "termination_reason": "duration_limit",
+  "mass_kg": 0.5,
+  "hand_slip_reference": "wrist-yaw-link origin along specimen local Y",
+  "contact_allowed_hand_parts": [
+    "palm",
+    "index",
+    "middle",
+    "thumb"
+  ],
+  "goal_base_xy_m": null,
+  "goal_box_xy_m": null,
+  "placement_unload_time_s": null,
+  "walk_start_xy_m": null,
+  "contact_force_actor0_sign": 1,
+  "foot_report_vs_tensor_max_delta_n": 2.849102020263672e-05,
+  "payload_initial_origin_xyz_m": [
+    0.36,
+    0.0,
+    0.0
+  ],
+  "payload_authored_diagonal_inertia_kg_m2": [
+    0.038933333333333334,
+    0.03393333333333333,
+    0.008333333333333335
+  ],
+  "payload_authored_com_local_m": [
+    0.0,
+    0.0,
+    0.65
+  ],
+  "payload_inertia_proxy_dimensions_m": [
+    0.2,
+    0.4,
+    0.88
+  ],
+  "payload_sleep_threshold": 0.0,
+  "shape_parts": [
+    {
+      "name": "base",
+      "center_xyz_m": [
+        0.05,
+        0,
+        0.015
+      ],
+      "size_xyz_m": [
+        0.27,
+        0.5,
+        0.03
+      ]
+    },
+    {
+      "name": "box_face",
+      "center_xyz_m": [
+        0.14550000000000002,
+        0,
+        0.445
+      ],
+      "size_xyz_m": [
+        0.07,
+        0.5,
+        0.89
+      ]
+    },
+    {
+      "name": "left_bar",
+      "center_xyz_m": [
+        0.0,
+        0.172,
+        0.86
+      ],
+      "size_xyz_m": [
+        0.011,
+        0.124,
+        0.019
+      ]
+    },
+    {
+      "name": "left_strap",
+      "center_xyz_m": [
+        0.10800000000000001,
+        0.172,
+        0.445
+      ],
+      "size_xyz_m": [
+        0.005,
+        0.043,
+        0.89
+      ]
+    },
+    {
+      "name": "left_anchor_a",
+      "center_xyz_m": [
+        0.054000000000000006,
+        0.11299999999999999,
+        0.86
+      ],
+      "size_xyz_m": [
+        0.10800000000000001,
+        0.013,
+        0.019
+      ]
+    },
+    {
+      "name": "left_anchor_b",
+      "center_xyz_m": [
+        0.054000000000000006,
+        0.23099999999999998,
+        0.86
+      ],
+      "size_xyz_m": [
+        0.10800000000000001,
+        0.013,
+        0.019
+      ]
+    },
+    {
+      "name": "right_bar",
+      "center_xyz_m": [
+        0.0,
+        -0.172,
+        0.86
+      ],
+      "size_xyz_m": [
+        0.011,
+        0.124,
+        0.019
+      ]
+    },
+    {
+      "name": "right_strap",
+      "center_xyz_m": [
+        0.10800000000000001,
+        -0.172,
+        0.445
+      ],
+      "size_xyz_m": [
+        0.005,
+        0.043,
+        0.89
+      ]
+    },
+    {
+      "name": "right_anchor_a",
+      "center_xyz_m": [
+        0.054000000000000006,
+        -0.23099999999999998,
+        0.86
+      ],
+      "size_xyz_m": [
+        0.10800000000000001,
+        0.013,
+        0.019
+      ]
+    },
+    {
+      "name": "right_anchor_b",
+      "center_xyz_m": [
+        0.054000000000000006,
+        -0.11299999999999999,
+        0.86
+      ],
+      "size_xyz_m": [
+        0.10800000000000001,
+        0.013,
+        0.019
+      ]
+    }
+  ],
+  "hand_collision_shapes": [
+    "/World/Robot/G1/left_hand/left_hand_index_0_link/collisions/left_hand_index_0_link/mesh",
+    "/World/Robot/G1/left_hand/left_hand_index_1_link/collisions/left_hand_index_1_link/mesh",
+    "/World/Robot/G1/left_hand/left_hand_middle_0_link/collisions/left_hand_middle_0_link/mesh",
+    "/World/Robot/G1/left_hand/left_hand_middle_1_link/collisions/left_hand_middle_1_link/mesh",
+    "/World/Robot/G1/left_hand/left_hand_thumb_0_link/collisions/left_hand_thumb_0_link/mesh",
+    "/World/Robot/G1/left_hand/left_hand_thumb_1_link/collisions/mesh_0/box",
+    "/World/Robot/G1/left_hand/left_hand_thumb_2_link/collisions/left_hand_thumb_2_link/mesh",
+    "/World/Robot/G1/left_hand/left_hand_palm_link/collisions/left_hand_palm_link/mesh",
+    "/World/Robot/G1/right_hand/right_hand_index_0_link/collisions/right_hand_index_0_link/mesh",
+    "/World/Robot/G1/right_hand/right_hand_index_1_link/collisions/right_hand_index_1_link/mesh",
+    "/World/Robot/G1/right_hand/right_hand_middle_0_link/collisions/right_hand_middle_0_link/mesh",
+    "/World/Robot/G1/right_hand/right_hand_middle_1_link/collisions/right_hand_middle_1_link/mesh",
+    "/World/Robot/G1/right_hand/right_hand_thumb_0_link/collisions/right_hand_thumb_0_link/mesh",
+    "/World/Robot/G1/right_hand/right_hand_thumb_1_link/collisions/mesh_0/box",
+    "/World/Robot/G1/right_hand/right_hand_thumb_2_link/collisions/right_hand_thumb_2_link/mesh",
+    "/World/Robot/G1/right_hand/right_hand_palm_link/collisions/right_hand_palm_link/mesh"
+  ],
+  "grip_contact_material": {
+    "static_friction": 0.6,
+    "dynamic_friction": 0.5,
+    "restitution": 0.0,
+    "friction_combine_mode": "average",
+    "contact_offset_m_per_shape": 0.001,
+    "rest_offset_m_per_shape": 0.0
+  },
+  "self_collision_enabled": false,
+  "physx_solver_type": "TGS",
+  "articulation_position_iterations": 32,
+  "articulation_velocity_iterations": 1,
+  "samples": 1800,
+  "time_step_s": 0.005,
+  "joint_names": [
+    "left_hip_pitch_joint",
+    "right_hip_pitch_joint",
+    "waist_yaw_joint",
+    "left_hip_roll_joint",
+    "right_hip_roll_joint",
+    "waist_roll_joint",
+    "left_hip_yaw_joint",
+    "right_hip_yaw_joint",
+    "waist_pitch_joint",
+    "left_knee_joint",
+    "right_knee_joint",
+    "left_shoulder_pitch_joint",
+    "right_shoulder_pitch_joint",
+    "left_ankle_pitch_joint",
+    "right_ankle_pitch_joint",
+    "left_shoulder_roll_joint",
+    "right_shoulder_roll_joint",
+    "left_ankle_roll_joint",
+    "right_ankle_roll_joint",
+    "left_shoulder_yaw_joint",
+    "right_shoulder_yaw_joint",
+    "left_elbow_joint",
+    "right_elbow_joint",
+    "left_wrist_roll_joint",
+    "right_wrist_roll_joint",
+    "left_wrist_pitch_joint",
+    "right_wrist_pitch_joint",
+    "left_wrist_yaw_joint",
+    "right_wrist_yaw_joint",
+    "left_hand_index_0_joint",
+    "left_hand_middle_0_joint",
+    "left_hand_thumb_0_joint",
+    "right_hand_index_0_joint",
+    "right_hand_middle_0_joint",
+    "right_hand_thumb_0_joint",
+    "left_hand_index_1_joint",
+    "left_hand_middle_1_joint",
+    "left_hand_thumb_1_joint",
+    "right_hand_index_1_joint",
+    "right_hand_middle_1_joint",
+    "right_hand_thumb_1_joint",
+    "left_hand_thumb_2_joint",
+    "right_hand_thumb_2_joint"
+  ],
+  "action_names": [
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_joint",
+    "left_ankle_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_joint",
+    "right_ankle_pitch_joint",
+    "right_ankle_roll_joint",
+    "waist_yaw_joint",
+    "waist_roll_joint",
+    "waist_pitch_joint"
+  ],
+  "control_time_step_s": 0.01,
+  "policy_hz": 50,
+  "policy_weight_sha256": {
+    "balance": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18",
+    "walk": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407"
+  },
+  "geometry": "new",
+  "grip": "wrap",
+  "mode": "wbc",
+  "nominal_distance_m": 1,
+  "isaac_sim": "6.2.0.0",
+  "kit_experience": "isaacsim.exp.base.python.kit",
+  "coordinate_system": "USD world +X forward, +Y left, +Z up; quaternion xyzw",
+  "free_floating_base": true,
+  "reference": "data/attempt_05/new_wrap_target.json",
+  "controller_source_sha256": {
+    "loaded_run.py": "61df95ce061d9162e07dc57d100ad826f10474f91e33eed8e4812f63879f17ee",
+    "task_fsm.py": "7ca89c196aa6a7ff4f454f673699444e9175b2ac9b3731d1ebd503608941434f",
+    "upper_body.py": "8eb66bc42d0da7e32468ae1d07b3118e66bc4eeae7494e6623fd17fc44fa2433",
+    "navigation.py": "ed90c3a0c8c791468abb643eccddcd9a5d0ab0f6d919558008e2769a3a6603e6",
+    "policies.py": "806c0f579b90a8ced0f1b0663bf5cb11dbabc8446e13cce0744a59d516d8e47e"
+  },
+  "contact_active_min_impulse_ns": 1e-09,
+  "inputs": {
+    "mode": "wbc",
+    "physics_hz": 200,
+    "control_hz": 100,
+    "hold_s": 3.0,
+    "transfer_s": 0.3,
+    "distance": 1,
+    "walk_speed": 0.2,
+    "lift_height": 0.05,
+    "carry_height": 0.06,
+    "release_clearance": 0.016,
+    "duration": 9.0,
+    "heading_deg": 2,
+    "shoulder_offset_deg": -2,
+    "waist_test_deg": 0,
+    "direct_handover": false,
+    "placement_hold": true,
+    "unload_on_floor": true,
+    "vertical_placement": true,
+    "settle_placement": true,
+    "torque_blend": false,
+    "fixed_upper": false,
+    "level": true,
+    "hand_feedback": true,
+    "matrix": "perturbation",
+    "cases": null
+  }
+}

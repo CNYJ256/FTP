@@ -1,0 +1,165 @@
+{
+  "schema": "attempt06-loaded-acceptance-v1",
+  "profile": "D",
+  "loaded": true,
+  "safety_passed": true,
+  "task_passed": true,
+  "precision_passed": false,
+  "termination_reason": "completed",
+  "phase_transitions": [
+    {
+      "phase": "approach",
+      "time_s": 0.0
+    },
+    {
+      "phase": "lift",
+      "time_s": 5.1000000000000005
+    },
+    {
+      "phase": "hold",
+      "time_s": 5.905
+    },
+    {
+      "phase": "lower",
+      "time_s": 9.91
+    },
+    {
+      "phase": "open",
+      "time_s": 11.105
+    },
+    {
+      "phase": "withdraw",
+      "time_s": 12.355
+    },
+    {
+      "phase": "complete",
+      "time_s": 16.105
+    }
+  ],
+  "first_failure": null,
+  "safety_failures": [],
+  "task_failures": [],
+  "integrity": {
+    "samples": 3221,
+    "step_increment": 0.005,
+    "contacts_rows": 155387,
+    "missing_files": [],
+    "missing_fields": [],
+    "trace_sha256": "d9fdf19983d19d49757c248eba0d730e2570a61432343291df6410aeb1118a07",
+    "contacts_sha256": "9e87299a9d662a493f8abf1cf3284f4d2e12eeba325a80431a3fb3a555c277bc",
+    "feedback_geometry_checked": true
+  },
+  "metrics": {
+    "max_hand_bar_slip_m": 0.0034662886171273333,
+    "longest_supported_airborne_hold_s": 4.005,
+    "hold_bottom_height_range_m": [
+      0.049281167147896064,
+      0.05509300905990898
+    ],
+    "grounded_hold_samples": 0,
+    "hand_contact_hold_fraction": 1.0,
+    "box_displacement_during_walk_m": null,
+    "hold_pitch_definition": "absolute Y angle from SciPy xyz Euler decomposition of box_quaternion_xyzw, hold phase only",
+    "hold_peak_abs_pitch_deg": 1.3148578619269362,
+    "release_time_s": 12.620000000000001,
+    "release_window_s": 3.4849999999999994,
+    "max_post_release_box_drift_m": 2.2005544451531023e-05,
+    "longest_precise_height_hold_s": 4.0,
+    "longest_bilateral_support_loss_s": 0.0
+  },
+  "handover_and_policy_evidence": {
+    "archive_present": true,
+    "finite": true,
+    "sha256": {
+      "balance": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18",
+      "walk": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407"
+    },
+    "handover_phase_samples": 0,
+    "max_blend_during_handover": null,
+    "joint_map_and_alpha_application": {
+      "checked": true,
+      "passed": true,
+      "matched_cycles": 805,
+      "policy_cycles": 805,
+      "blend_max_abs_error": 0.0,
+      "applied_target_max_abs_error_rad": 0.0,
+      "action_joint_names": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_hip_yaw_joint",
+        "left_knee_joint",
+        "left_ankle_pitch_joint",
+        "left_ankle_roll_joint",
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint",
+        "right_hip_yaw_joint",
+        "right_knee_joint",
+        "right_ankle_pitch_joint",
+        "right_ankle_roll_joint",
+        "waist_yaw_joint",
+        "waist_roll_joint",
+        "waist_pitch_joint"
+      ]
+    },
+    "physics_step_unilateral_support_episodes_40ms_min": [],
+    "measured_support_side_switches": 0,
+    "events": [
+      {
+        "phase": "approach",
+        "time_s": 0.0
+      },
+      {
+        "phase": "lift",
+        "time_s": 5.1000000000000005
+      },
+      {
+        "phase": "hold",
+        "time_s": 5.905
+      },
+      {
+        "phase": "lower",
+        "time_s": 9.91
+      },
+      {
+        "phase": "open",
+        "time_s": 11.105
+      },
+      {
+        "phase": "withdraw",
+        "time_s": 12.355
+      },
+      {
+        "phase": "complete",
+        "time_s": 16.105
+      }
+    ]
+  },
+  "frozen_thresholds": {
+    "F": {
+      "distance_m": 1.0,
+      "endpoint_error_m": 0.1,
+      "cross_track_m": 0.15,
+      "slip_m": 0.005,
+      "hold_height_m": 0.03,
+      "release_drift_m": 0.005,
+      "double_support_n": 10.0,
+      "final_double_support_fraction": 0.95
+    },
+    "E": {
+      "handover_blend": 1.0,
+      "slip_m": 0.005,
+      "hold_height_m": 0.03
+    },
+    "D": {
+      "slip_m": 0.005,
+      "hold_height_m": 0.03
+    }
+  },
+  "precision_failures": [
+    {
+      "metric": "hand_slip",
+      "value": 0.0034662886171273333,
+      "limit": 0.001
+    }
+  ]
+}
