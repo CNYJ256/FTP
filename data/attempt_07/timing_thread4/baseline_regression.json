@@ -1,0 +1,909 @@
+{
+  "schema": "attempt07-baseline-regression-v1",
+  "reference": "data/attempt_07/regression/r29",
+  "candidate": "data/attempt_07/timing_thread4/regression/zero/nominal",
+  "equal": true,
+  "archives": {
+    "trace.npz": {
+      "reference_sha256": "89d34d47ca65f17ad2c72611d55d68372fd9306fa285a22a213a20ae3f5b9d52",
+      "candidate_sha256": "89d34d47ca65f17ad2c72611d55d68372fd9306fa285a22a213a20ae3f5b9d52",
+      "byte_identical": true,
+      "equal": true,
+      "missing_arrays": [],
+      "added_arrays": [],
+      "arrays": {
+        "base_angular_velocity_xyz_rad_s": {
+          "reference_shape": [
+            4905,
+            3
+          ],
+          "candidate_shape": [
+            4905,
+            3
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "base_quaternion_xyzw": {
+          "reference_shape": [
+            4905,
+            4
+          ],
+          "candidate_shape": [
+            4905,
+            4
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "base_velocity_xyz_m_s": {
+          "reference_shape": [
+            4905,
+            3
+          ],
+          "candidate_shape": [
+            4905,
+            3
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "base_xyz_m": {
+          "reference_shape": [
+            4905,
+            3
+          ],
+          "candidate_shape": [
+            4905,
+            3
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "blend": {
+          "reference_shape": [
+            4905
+          ],
+          "candidate_shape": [
+            4905
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "box_angular_velocity_xyz_rad_s": {
+          "reference_shape": [
+            4905,
+            3
+          ],
+          "candidate_shape": [
+            4905,
+            3
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "box_bottom_height_m": {
+          "reference_shape": [
+            4905
+          ],
+          "candidate_shape": [
+            4905
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "box_ground_contact": {
+          "reference_shape": [
+            4905
+          ],
+          "candidate_shape": [
+            4905
+          ],
+          "reference_dtype": "bool",
+          "candidate_dtype": "bool",
+          "equal": true
+        },
+        "box_ground_normal_force_xyz_n": {
+          "reference_shape": [
+            4905,
+            3
+          ],
+          "candidate_shape": [
+            4905,
+            3
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "box_pose_xyzw": {
+          "reference_shape": [
+            4905,
+            7
+          ],
+          "candidate_shape": [
+            4905,
+            7
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "box_quaternion_xyzw": {
+          "reference_shape": [
+            4905,
+            4
+          ],
+          "candidate_shape": [
+            4905,
+            4
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "box_velocity_xyz_m_s": {
+          "reference_shape": [
+            4905,
+            3
+          ],
+          "candidate_shape": [
+            4905,
+            3
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "box_xyz_m": {
+          "reference_shape": [
+            4905,
+            3
+          ],
+          "candidate_shape": [
+            4905,
+            3
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "command": {
+          "reference_shape": [
+            4905,
+            3
+          ],
+          "candidate_shape": [
+            4905,
+            3
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "drive_kd_nm_per_rad_s": {
+          "reference_shape": [
+            4905,
+            43
+          ],
+          "candidate_shape": [
+            4905,
+            43
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "drive_kp_nm_per_rad": {
+          "reference_shape": [
+            4905,
+            43
+          ],
+          "candidate_shape": [
+            4905,
+            43
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "drive_max_torque_nm": {
+          "reference_shape": [
+            43
+          ],
+          "candidate_shape": [
+            43
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "drive_torque_pd_request_nm": {
+          "reference_shape": [
+            4905,
+            43
+          ],
+          "candidate_shape": [
+            4905,
+            43
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "feet_report_normal_force_xyz_n": {
+          "reference_shape": [
+            4905,
+            2,
+            3
+          ],
+          "candidate_shape": [
+            4905,
+            2,
+            3
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "fell": {
+          "reference_shape": [
+            4905
+          ],
+          "candidate_shape": [
+            4905
+          ],
+          "reference_dtype": "bool",
+          "candidate_dtype": "bool",
+          "equal": true
+        },
+        "filtered_support_n": {
+          "reference_shape": [
+            4905,
+            2
+          ],
+          "candidate_shape": [
+            4905,
+            2
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "finger_support_force_z_n": {
+          "reference_shape": [
+            4905,
+            2,
+            2
+          ],
+          "candidate_shape": [
+            4905,
+            2,
+            2
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "foot_xyz_m": {
+          "reference_shape": [
+            4905,
+            2,
+            3
+          ],
+          "candidate_shape": [
+            4905,
+            2,
+            3
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "ground_normal_force_xyz_n": {
+          "reference_shape": [
+            4905,
+            2,
+            3
+          ],
+          "candidate_shape": [
+            4905,
+            2,
+            3
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "hand_bar_contact": {
+          "reference_shape": [
+            4905,
+            2
+          ],
+          "candidate_shape": [
+            4905,
+            2
+          ],
+          "reference_dtype": "bool",
+          "candidate_dtype": "bool",
+          "equal": true
+        },
+        "hand_bar_force_xyz_n": {
+          "reference_shape": [
+            4905,
+            2,
+            3
+          ],
+          "candidate_shape": [
+            4905,
+            2,
+            3
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "hand_bar_friction_force_xyz_n": {
+          "reference_shape": [
+            4905,
+            2,
+            3
+          ],
+          "candidate_shape": [
+            4905,
+            2,
+            3
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "hand_bar_local_y_m": {
+          "reference_shape": [
+            4905,
+            2
+          ],
+          "candidate_shape": [
+            4905,
+            2
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "hand_bar_normal_force_xyz_n": {
+          "reference_shape": [
+            4905,
+            2,
+            3
+          ],
+          "candidate_shape": [
+            4905,
+            2,
+            3
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "joint_angle_rad": {
+          "reference_shape": [
+            4905,
+            43
+          ],
+          "candidate_shape": [
+            4905,
+            43
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "joint_drive_target_rad": {
+          "reference_shape": [
+            4905,
+            43
+          ],
+          "candidate_shape": [
+            4905,
+            43
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "joint_name": {
+          "reference_shape": [
+            43
+          ],
+          "candidate_shape": [
+            43
+          ],
+          "reference_dtype": "<U26",
+          "candidate_dtype": "<U26",
+          "equal": true
+        },
+        "joint_projected_torque_nm": {
+          "reference_shape": [
+            4905,
+            43
+          ],
+          "candidate_shape": [
+            4905,
+            43
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "joint_requested_target_rad": {
+          "reference_shape": [
+            4905,
+            43
+          ],
+          "candidate_shape": [
+            4905,
+            43
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "joint_velocity_rad_s": {
+          "reference_shape": [
+            4905,
+            43
+          ],
+          "candidate_shape": [
+            4905,
+            43
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "phase": {
+          "reference_shape": [
+            4905
+          ],
+          "candidate_shape": [
+            4905
+          ],
+          "reference_dtype": "<U8",
+          "candidate_dtype": "<U8",
+          "equal": true
+        },
+        "placement_hold_blend": {
+          "reference_shape": [
+            4905
+          ],
+          "candidate_shape": [
+            4905
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "release_ankle_trim_rad": {
+          "reference_shape": [
+            4905
+          ],
+          "candidate_shape": [
+            4905
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "release_geometry_backoff_m": {
+          "reference_shape": [
+            4905,
+            2
+          ],
+          "candidate_shape": [
+            4905,
+            2
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "side": {
+          "reference_shape": [
+            2
+          ],
+          "candidate_shape": [
+            2
+          ],
+          "reference_dtype": "<U5",
+          "candidate_dtype": "<U5",
+          "equal": true
+        },
+        "step": {
+          "reference_shape": [
+            4905
+          ],
+          "candidate_shape": [
+            4905
+          ],
+          "reference_dtype": "int64",
+          "candidate_dtype": "int64",
+          "equal": true
+        },
+        "thumb_guard_contact": {
+          "reference_shape": [
+            4905,
+            2
+          ],
+          "candidate_shape": [
+            4905,
+            2
+          ],
+          "reference_dtype": "bool",
+          "candidate_dtype": "bool",
+          "equal": true
+        },
+        "time_s": {
+          "reference_shape": [
+            4905
+          ],
+          "candidate_shape": [
+            4905
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "torso_pose_xyzw": {
+          "reference_shape": [
+            4905,
+            7
+          ],
+          "candidate_shape": [
+            4905,
+            7
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "unexpected_box_contact": {
+          "reference_shape": [
+            4905
+          ],
+          "candidate_shape": [
+            4905
+          ],
+          "reference_dtype": "bool",
+          "candidate_dtype": "bool",
+          "equal": true
+        },
+        "unexpected_robot_ground_contact": {
+          "reference_shape": [
+            4905
+          ],
+          "candidate_shape": [
+            4905
+          ],
+          "reference_dtype": "bool",
+          "candidate_dtype": "bool",
+          "equal": true
+        },
+        "wrist_ik_error": {
+          "reference_shape": [
+            4905,
+            2,
+            2
+          ],
+          "candidate_shape": [
+            4905,
+            2,
+            2
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "wrist_quaternion_xyzw": {
+          "reference_shape": [
+            4905,
+            2,
+            4
+          ],
+          "candidate_shape": [
+            4905,
+            2,
+            4
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "wrist_target_xyz_m": {
+          "reference_shape": [
+            4905,
+            2,
+            3
+          ],
+          "candidate_shape": [
+            4905,
+            2,
+            3
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "wrist_xyz_m": {
+          "reference_shape": [
+            4905,
+            2,
+            3
+          ],
+          "candidate_shape": [
+            4905,
+            2,
+            3
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        }
+      }
+    },
+    "policy_trace.npz": {
+      "reference_sha256": "16b271463c4c98a2ec94332b3c05cc7d50b96b433219572e7d2ef89dbc1e12ba",
+      "candidate_sha256": "16b271463c4c98a2ec94332b3c05cc7d50b96b433219572e7d2ef89dbc1e12ba",
+      "byte_identical": true,
+      "equal": true,
+      "missing_arrays": [],
+      "added_arrays": [],
+      "arrays": {
+        "applied_rad": {
+          "reference_shape": [
+            1226,
+            15
+          ],
+          "candidate_shape": [
+            1226,
+            15
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "blend": {
+          "reference_shape": [
+            1226
+          ],
+          "candidate_shape": [
+            1226
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "command": {
+          "reference_shape": [
+            1226,
+            3
+          ],
+          "candidate_shape": [
+            1226,
+            3
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "mode": {
+          "reference_shape": [
+            1226
+          ],
+          "candidate_shape": [
+            1226
+          ],
+          "reference_dtype": "<U7",
+          "candidate_dtype": "<U7",
+          "equal": true
+        },
+        "observation": {
+          "reference_shape": [
+            1226,
+            516
+          ],
+          "candidate_shape": [
+            1226,
+            516
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "raw_action": {
+          "reference_shape": [
+            1226,
+            15
+          ],
+          "candidate_shape": [
+            1226,
+            15
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "target_rad": {
+          "reference_shape": [
+            1226,
+            15
+          ],
+          "candidate_shape": [
+            1226,
+            15
+          ],
+          "reference_dtype": "float32",
+          "candidate_dtype": "float32",
+          "equal": true
+        },
+        "time_s": {
+          "reference_shape": [
+            1226
+          ],
+          "candidate_shape": [
+            1226
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        }
+      }
+    },
+    "contacts.npz": {
+      "reference_sha256": "58413b5b872a22c87ce3c1ce55cd7262fedae390ff2694ae3c34a6fadceb046f",
+      "candidate_sha256": "58413b5b872a22c87ce3c1ce55cd7262fedae390ff2694ae3c34a6fadceb046f",
+      "byte_identical": true,
+      "equal": true,
+      "missing_arrays": [],
+      "added_arrays": [],
+      "arrays": {
+        "actor0_path": {
+          "reference_shape": [
+            265149
+          ],
+          "candidate_shape": [
+            265149
+          ],
+          "reference_dtype": "<U51",
+          "candidate_dtype": "<U51",
+          "equal": true
+        },
+        "actor1_path": {
+          "reference_shape": [
+            265149
+          ],
+          "candidate_shape": [
+            265149
+          ],
+          "reference_dtype": "<U14",
+          "candidate_dtype": "<U14",
+          "equal": true
+        },
+        "collider0_path": {
+          "reference_shape": [
+            265149
+          ],
+          "candidate_shape": [
+            265149
+          ],
+          "reference_dtype": "<U92",
+          "candidate_dtype": "<U92",
+          "equal": true
+        },
+        "collider1_path": {
+          "reference_shape": [
+            265149
+          ],
+          "candidate_shape": [
+            265149
+          ],
+          "reference_dtype": "<U28",
+          "candidate_dtype": "<U28",
+          "equal": true
+        },
+        "force_on_actor0_xyz_n": {
+          "reference_shape": [
+            265149,
+            3
+          ],
+          "candidate_shape": [
+            265149,
+            3
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "impulse_on_actor0_xyz_ns": {
+          "reference_shape": [
+            265149,
+            3
+          ],
+          "candidate_shape": [
+            265149,
+            3
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "kind": {
+          "reference_shape": [
+            265149
+          ],
+          "candidate_shape": [
+            265149
+          ],
+          "reference_dtype": "<U8",
+          "candidate_dtype": "<U8",
+          "equal": true
+        },
+        "normal_on_actor0_xyz": {
+          "reference_shape": [
+            265149,
+            3
+          ],
+          "candidate_shape": [
+            265149,
+            3
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "point_xyz_m": {
+          "reference_shape": [
+            265149,
+            3
+          ],
+          "candidate_shape": [
+            265149,
+            3
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "separation_m": {
+          "reference_shape": [
+            265149
+          ],
+          "candidate_shape": [
+            265149
+          ],
+          "reference_dtype": "float64",
+          "candidate_dtype": "float64",
+          "equal": true
+        },
+        "step": {
+          "reference_shape": [
+            265149
+          ],
+          "candidate_shape": [
+            265149
+          ],
+          "reference_dtype": "int64",
+          "candidate_dtype": "int64",
+          "equal": true
+        }
+      }
+    }
+  }
+}

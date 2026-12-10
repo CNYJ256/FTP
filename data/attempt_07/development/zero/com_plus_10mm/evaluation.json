@@ -1,0 +1,379 @@
+{
+  "schema": "attempt06-loaded-acceptance-v1",
+  "profile": "F",
+  "loaded": true,
+  "safety_passed": false,
+  "task_passed": false,
+  "precision_passed": false,
+  "termination_reason": "balance_timeout",
+  "phase_transitions": [
+    {
+      "phase": "approach",
+      "time_s": 0.0
+    },
+    {
+      "phase": "lift",
+      "time_s": 5.1000000000000005
+    },
+    {
+      "phase": "hold",
+      "time_s": 5.905
+    },
+    {
+      "phase": "handover",
+      "time_s": 8.91
+    },
+    {
+      "phase": "balance",
+      "time_s": 9.74
+    }
+  ],
+  "first_failure": {
+    "step": 2132,
+    "time_s": 10.665000000000001,
+    "phase": "balance",
+    "metric": "unexpected_box_contact",
+    "threshold": 0
+  },
+  "safety_failures": [
+    {
+      "step": 2132,
+      "time_s": 10.665000000000001,
+      "phase": "balance",
+      "metric": "unexpected_box_contact",
+      "threshold": 0
+    },
+    {
+      "step": 2132,
+      "time_s": 10.665000000000001,
+      "phase": "balance",
+      "metric": "unexpected_raw_contact",
+      "pair": {
+        "step": 2132,
+        "time_s": 10.665000000000001,
+        "actor0": "/World/Robot/G1/right_ankle_roll_link",
+        "actor1": "/World/Payload",
+        "collider0": "/World/Robot/G1/right_ankle_roll_link/collisions/spheres/Sphere_04",
+        "collider1": "/World/Payload/base",
+        "impulse_ns": 0.05992636547403223
+      }
+    },
+    {
+      "step": 2179,
+      "time_s": 10.9,
+      "phase": "balance",
+      "metric": "hand_bar_slip_m",
+      "threshold": 0.005,
+      "value": 0.005001855013002904
+    }
+  ],
+  "task_failures": [
+    {
+      "metric": "walk_phase_or_goal_missing",
+      "time_s": 16.740000000000002
+    },
+    {
+      "metric": "final_double_support_fraction",
+      "time_s": 16.740000000000002,
+      "value": 0.56,
+      "limit": 0.95
+    },
+    {
+      "metric": "released_and_grounded",
+      "time_s": 16.740000000000002
+    },
+    {
+      "step": 3347,
+      "time_s": 16.740000000000002,
+      "phase": "balance",
+      "metric": "run_termination",
+      "value": "balance_timeout",
+      "limit": "completed"
+    }
+  ],
+  "integrity": {
+    "samples": 3348,
+    "step_increment": 0.005,
+    "contacts_rows": 189240,
+    "missing_files": [],
+    "missing_fields": [],
+    "trace_sha256": "716a92c55577fb2f9578816ae3d49802d5d42a92ef6f1bc6feb67360de46c8a0",
+    "contacts_sha256": "38eafdb318fb55fa092a46aea59ed9ad4ed531f81ca25560299468e8b45c8519",
+    "feedback_geometry_checked": true
+  },
+  "metrics": {
+    "max_hand_bar_slip_m": 0.00616092486561956,
+    "longest_supported_airborne_hold_s": 7.000000000000001,
+    "hold_bottom_height_range_m": [
+      0.04634243995377216,
+      0.05524545226517436
+    ],
+    "grounded_hold_samples": 0,
+    "hand_contact_hold_fraction": 0.9991680532445923,
+    "box_displacement_during_walk_m": null,
+    "hold_pitch_definition": "absolute Y angle from SciPy xyz Euler decomposition of box_quaternion_xyzw, hold phase only",
+    "hold_peak_abs_pitch_deg": 1.9487608065051087,
+    "final_double_support_fraction": 0.56,
+    "longest_precise_height_hold_s": 2.995,
+    "longest_bilateral_support_loss_s": 0.0
+  },
+  "handover_and_policy_evidence": {
+    "archive_present": true,
+    "finite": true,
+    "sha256": {
+      "balance": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18",
+      "walk": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407"
+    },
+    "handover_phase_samples": 166,
+    "max_blend_during_handover": 1.0,
+    "joint_map_and_alpha_application": {
+      "checked": true,
+      "passed": true,
+      "matched_cycles": 836,
+      "policy_cycles": 836,
+      "blend_max_abs_error": 0.0,
+      "applied_target_max_abs_error_rad": 0.0,
+      "action_joint_names": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_hip_yaw_joint",
+        "left_knee_joint",
+        "left_ankle_pitch_joint",
+        "left_ankle_roll_joint",
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint",
+        "right_hip_yaw_joint",
+        "right_knee_joint",
+        "right_ankle_pitch_joint",
+        "right_ankle_roll_joint",
+        "waist_yaw_joint",
+        "waist_roll_joint",
+        "waist_pitch_joint"
+      ]
+    },
+    "physics_step_unilateral_support_episodes_40ms_min": [
+      {
+        "side": "right",
+        "start_step": 2108,
+        "end_step": 2119,
+        "duration_s": 0.06
+      },
+      {
+        "side": "left",
+        "start_step": 2136,
+        "end_step": 2167,
+        "duration_s": 0.16
+      },
+      {
+        "side": "right",
+        "start_step": 2175,
+        "end_step": 2208,
+        "duration_s": 0.17
+      },
+      {
+        "side": "left",
+        "start_step": 2217,
+        "end_step": 2251,
+        "duration_s": 0.17500000000000002
+      },
+      {
+        "side": "right",
+        "start_step": 2260,
+        "end_step": 2294,
+        "duration_s": 0.17500000000000002
+      },
+      {
+        "side": "left",
+        "start_step": 2305,
+        "end_step": 2338,
+        "duration_s": 0.17
+      },
+      {
+        "side": "right",
+        "start_step": 2350,
+        "end_step": 2381,
+        "duration_s": 0.16
+      },
+      {
+        "side": "left",
+        "start_step": 2396,
+        "end_step": 2425,
+        "duration_s": 0.15
+      },
+      {
+        "side": "right",
+        "start_step": 2437,
+        "end_step": 2465,
+        "duration_s": 0.145
+      },
+      {
+        "side": "left",
+        "start_step": 2481,
+        "end_step": 2504,
+        "duration_s": 0.12
+      },
+      {
+        "side": "right",
+        "start_step": 2524,
+        "end_step": 2540,
+        "duration_s": 0.085
+      },
+      {
+        "side": "left",
+        "start_step": 2572,
+        "end_step": 2585,
+        "duration_s": 0.07
+      },
+      {
+        "side": "right",
+        "start_step": 2609,
+        "end_step": 2633,
+        "duration_s": 0.125
+      },
+      {
+        "side": "left",
+        "start_step": 2650,
+        "end_step": 2681,
+        "duration_s": 0.16
+      },
+      {
+        "side": "right",
+        "start_step": 2694,
+        "end_step": 2724,
+        "duration_s": 0.155
+      },
+      {
+        "side": "left",
+        "start_step": 2741,
+        "end_step": 2760,
+        "duration_s": 0.1
+      },
+      {
+        "side": "left",
+        "start_step": 2836,
+        "end_step": 2850,
+        "duration_s": 0.075
+      },
+      {
+        "side": "right",
+        "start_step": 2873,
+        "end_step": 2900,
+        "duration_s": 0.14
+      },
+      {
+        "side": "left",
+        "start_step": 2914,
+        "end_step": 2941,
+        "duration_s": 0.14
+      },
+      {
+        "side": "right",
+        "start_step": 2960,
+        "end_step": 2975,
+        "duration_s": 0.08
+      },
+      {
+        "side": "right",
+        "start_step": 3050,
+        "end_step": 3070,
+        "duration_s": 0.105
+      },
+      {
+        "side": "left",
+        "start_step": 3092,
+        "end_step": 3122,
+        "duration_s": 0.155
+      },
+      {
+        "side": "right",
+        "start_step": 3133,
+        "end_step": 3161,
+        "duration_s": 0.145
+      },
+      {
+        "side": "left",
+        "start_step": 3184,
+        "end_step": 3195,
+        "duration_s": 0.06
+      },
+      {
+        "side": "left",
+        "start_step": 3271,
+        "end_step": 3298,
+        "duration_s": 0.14
+      },
+      {
+        "side": "right",
+        "start_step": 3310,
+        "end_step": 3340,
+        "duration_s": 0.155
+      }
+    ],
+    "measured_support_side_switches": 22,
+    "events": [
+      {
+        "phase": "approach",
+        "time_s": 0.0
+      },
+      {
+        "phase": "lift",
+        "time_s": 5.1000000000000005
+      },
+      {
+        "phase": "hold",
+        "time_s": 5.905
+      },
+      {
+        "phase": "handover",
+        "time_s": 8.91
+      },
+      {
+        "phase": "balance",
+        "time_s": 9.74
+      }
+    ]
+  },
+  "frozen_thresholds": {
+    "F": {
+      "distance_m": 1.0,
+      "endpoint_error_m": 0.1,
+      "cross_track_m": 0.15,
+      "slip_m": 0.005,
+      "hold_height_m": 0.03,
+      "release_drift_m": 0.005,
+      "double_support_n": 10.0,
+      "final_double_support_fraction": 0.95
+    },
+    "E": {
+      "handover_blend": 1.0,
+      "slip_m": 0.005,
+      "hold_height_m": 0.03
+    },
+    "D": {
+      "slip_m": 0.005,
+      "hold_height_m": 0.03
+    }
+  },
+  "precision_failures": [
+    {
+      "metric": "hand_slip",
+      "value": 0.00616092486561956,
+      "limit": 0.001
+    }
+  ],
+  "case_id": "com_plus_10mm",
+  "condition": {
+    "mass_kg": 0.5,
+    "com_y_m": 0.01,
+    "hand_friction_scale": 1.0,
+    "heading_deg": 0.0,
+    "shoulder_offset_deg": 0.0
+  },
+  "actual_mass_kg": 0.5,
+  "geometry_checked": true,
+  "success": false,
+  "release_reached": false,
+  "release_contact_metrics": null,
+  "first_failure_phase": "balance",
+  "rollout_reward": -30.0
+}

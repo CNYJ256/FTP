@@ -1,0 +1,30 @@
+{
+  "schema": "attempt07-geometry-v1",
+  "trials": 1,
+  "passed": 1,
+  "failed": 0,
+  "errors": 0,
+  "results": [
+    {
+      "trial": "data/attempt_07/regression/r29",
+      "verification": "data/attempt_07/regression/r29/verification_geometry.json",
+      "passed": true,
+      "samples": 4905,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "89d34d47ca65f17ad2c72611d55d68372fd9306fa285a22a213a20ae3f5b9d52"
+    }
+  ]
+}

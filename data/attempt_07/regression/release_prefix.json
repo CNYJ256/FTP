@@ -1,0 +1,276 @@
+{
+  "schema": "attempt07-release-prefix-v1",
+  "comparison": "Exact element equality and exact numeric dtypes for original arrays on physics steps preceding the first measured open row. Unicode array widths are recorded separately because later contact paths can change the dtype of an entire archive column.",
+  "policy_cutoff": "50 Hz command step strictly below first open physics step",
+  "contact_cutoff": "Reported contact step strictly below first open physics step",
+  "baseline": {
+    "trial": "data/attempt_07/development/zero/nominal",
+    "trace_sha256": "89d34d47ca65f17ad2c72611d55d68372fd9306fa285a22a213a20ae3f5b9d52",
+    "open_step": 3905,
+    "first_open_feedback_time_s": 19.53,
+    "physics_prefix_rows": 3905,
+    "policy_prefix_rows": 976,
+    "contact_prefix_rows": 219368
+  },
+  "results": [
+    {
+      "trial": "data/attempt_07/development/cutoff_44mm/nominal",
+      "trace_sha256": "c421ffc83e7a9a996583ef387cc55e6859e5113806ed3d9b703821f757d383aa",
+      "open_step": 3905,
+      "first_open_feedback_time_s": 19.53,
+      "physics_prefix_rows": 3905,
+      "policy_prefix_rows": 976,
+      "contact_prefix_rows": 219368,
+      "action": "cutoff_44mm",
+      "same_first_open_step": true,
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_arrays": 50,
+          "differences": {},
+          "matching_strings_with_different_width": {},
+          "missing_arrays": [],
+          "added_arrays": [
+            "release_residual_backoff_m"
+          ]
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_arrays": 8,
+          "differences": {},
+          "matching_strings_with_different_width": {},
+          "missing_arrays": [],
+          "added_arrays": []
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_arrays": 11,
+          "differences": {},
+          "matching_strings_with_different_width": {
+            "collider1_path": [
+              "<U28",
+              "<U26"
+            ]
+          },
+          "missing_arrays": [],
+          "added_arrays": []
+        }
+      },
+      "equal": true
+    },
+    {
+      "trial": "data/attempt_07/development/cutoff_48mm/nominal",
+      "trace_sha256": "40b5885094245c6b8e5ca426191749bdb54af6427639356a2568f3c501683d45",
+      "open_step": 3905,
+      "first_open_feedback_time_s": 19.53,
+      "physics_prefix_rows": 3905,
+      "policy_prefix_rows": 976,
+      "contact_prefix_rows": 219368,
+      "action": "cutoff_48mm",
+      "same_first_open_step": true,
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_arrays": 50,
+          "differences": {},
+          "matching_strings_with_different_width": {},
+          "missing_arrays": [],
+          "added_arrays": [
+            "release_residual_backoff_m"
+          ]
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_arrays": 8,
+          "differences": {},
+          "matching_strings_with_different_width": {},
+          "missing_arrays": [],
+          "added_arrays": []
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_arrays": 11,
+          "differences": {},
+          "matching_strings_with_different_width": {
+            "collider1_path": [
+              "<U28",
+              "<U26"
+            ]
+          },
+          "missing_arrays": [],
+          "added_arrays": []
+        }
+      },
+      "equal": true
+    },
+    {
+      "trial": "data/attempt_07/development/left_combined/nominal",
+      "trace_sha256": "18abcc2437edf17bffb84782aaedc609f4182927eb079d9b8238d82b3d837b75",
+      "open_step": 3905,
+      "first_open_feedback_time_s": 19.53,
+      "physics_prefix_rows": 3905,
+      "policy_prefix_rows": 976,
+      "contact_prefix_rows": 219368,
+      "action": "left_combined",
+      "same_first_open_step": true,
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_arrays": 50,
+          "differences": {},
+          "matching_strings_with_different_width": {},
+          "missing_arrays": [],
+          "added_arrays": []
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_arrays": 8,
+          "differences": {},
+          "matching_strings_with_different_width": {},
+          "missing_arrays": [],
+          "added_arrays": []
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_arrays": 11,
+          "differences": {},
+          "matching_strings_with_different_width": {
+            "collider1_path": [
+              "<U28",
+              "<U26"
+            ]
+          },
+          "missing_arrays": [],
+          "added_arrays": []
+        }
+      },
+      "equal": true
+    },
+    {
+      "trial": "data/attempt_07/development/both_backoff/nominal",
+      "trace_sha256": "3ba87189086e94fe0761f5541d112b205fa418503336df30ba25a2e16918d45b",
+      "open_step": 3905,
+      "first_open_feedback_time_s": 19.53,
+      "physics_prefix_rows": 3905,
+      "policy_prefix_rows": 976,
+      "contact_prefix_rows": 219368,
+      "action": "both_backoff",
+      "same_first_open_step": true,
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_arrays": 50,
+          "differences": {},
+          "matching_strings_with_different_width": {},
+          "missing_arrays": [],
+          "added_arrays": []
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_arrays": 8,
+          "differences": {},
+          "matching_strings_with_different_width": {},
+          "missing_arrays": [],
+          "added_arrays": []
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_arrays": 11,
+          "differences": {},
+          "matching_strings_with_different_width": {
+            "collider1_path": [
+              "<U28",
+              "<U26"
+            ]
+          },
+          "missing_arrays": [],
+          "added_arrays": []
+        }
+      },
+      "equal": true
+    },
+    {
+      "trial": "data/attempt_07/development/both_combined/nominal",
+      "trace_sha256": "0cb00080c1114ec928dffecbfcc1380fa42669c026a601cbb48e3cbac6944694",
+      "open_step": 3905,
+      "first_open_feedback_time_s": 19.53,
+      "physics_prefix_rows": 3905,
+      "policy_prefix_rows": 976,
+      "contact_prefix_rows": 219368,
+      "action": "both_combined",
+      "same_first_open_step": true,
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_arrays": 50,
+          "differences": {},
+          "matching_strings_with_different_width": {},
+          "missing_arrays": [],
+          "added_arrays": []
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_arrays": 8,
+          "differences": {},
+          "matching_strings_with_different_width": {},
+          "missing_arrays": [],
+          "added_arrays": []
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_arrays": 11,
+          "differences": {},
+          "matching_strings_with_different_width": {},
+          "missing_arrays": [],
+          "added_arrays": []
+        }
+      },
+      "equal": true
+    },
+    {
+      "trial": "data/attempt_07/development/both_index/nominal",
+      "trace_sha256": "91c073f4574bdfd464e2264f0cf972091f60ae629ad0a17210c9b5ea169bbc11",
+      "open_step": 3905,
+      "first_open_feedback_time_s": 19.53,
+      "physics_prefix_rows": 3905,
+      "policy_prefix_rows": 976,
+      "contact_prefix_rows": 219368,
+      "action": "both_index",
+      "same_first_open_step": true,
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_arrays": 50,
+          "differences": {},
+          "matching_strings_with_different_width": {},
+          "missing_arrays": [],
+          "added_arrays": []
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_arrays": 8,
+          "differences": {},
+          "matching_strings_with_different_width": {},
+          "missing_arrays": [],
+          "added_arrays": []
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_arrays": 11,
+          "differences": {},
+          "matching_strings_with_different_width": {
+            "collider1_path": [
+              "<U28",
+              "<U26"
+            ]
+          },
+          "missing_arrays": [],
+          "added_arrays": []
+        }
+      },
+      "equal": true
+    }
+  ],
+  "candidates": 6,
+  "equal": 6
+}

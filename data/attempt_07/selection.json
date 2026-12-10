@@ -1,0 +1,360 @@
+{
+  "nominal_winner": "cutoff_44mm",
+  "development_winner": "cutoff_44mm",
+  "selected_action": "cutoff_44mm",
+  "action_archive": {
+    "index_fractions": [
+      0.45,
+      0.45
+    ],
+    "wrist_retreat_m": [
+      0.005,
+      0.005
+    ],
+    "advance_limit_m": 0.044
+  },
+  "development": {
+    "method": "episodic successive halving on common development cases",
+    "development_cases": [
+      "nominal",
+      "mass_0p4",
+      "mass_0p6",
+      "com_minus_10mm",
+      "com_plus_10mm",
+      "friction_0p9",
+      "friction_1p1"
+    ],
+    "tie_break_seed": null,
+    "actions": {
+      "zero": {
+        "index_offset": [
+          0.0,
+          0.0
+        ],
+        "wrist_offset_m": [
+          0.0,
+          0.0
+        ],
+        "advance_limit_m": null,
+        "index_fractions": [
+          0.45,
+          0.45
+        ],
+        "wrist_retreat_m": [
+          0.005,
+          0.005
+        ]
+      },
+      "cutoff_44mm": {
+        "index_offset": [
+          0.0,
+          0.0
+        ],
+        "wrist_offset_m": [
+          0.0,
+          0.0
+        ],
+        "advance_limit_m": 0.044,
+        "index_fractions": [
+          0.45,
+          0.45
+        ],
+        "wrist_retreat_m": [
+          0.005,
+          0.005
+        ]
+      }
+    },
+    "rollouts": [
+      {
+        "action": "zero",
+        "case": "nominal",
+        "score": -9.44132320382589
+      },
+      {
+        "action": "cutoff_44mm",
+        "case": "nominal",
+        "score": -8.771937888066402
+      },
+      {
+        "action": "zero",
+        "case": "mass_0p4",
+        "score": -30.0
+      },
+      {
+        "action": "cutoff_44mm",
+        "case": "mass_0p4",
+        "score": -30.0
+      },
+      {
+        "action": "zero",
+        "case": "mass_0p6",
+        "score": -30.0
+      },
+      {
+        "action": "cutoff_44mm",
+        "case": "mass_0p6",
+        "score": -30.0
+      },
+      {
+        "action": "zero",
+        "case": "com_minus_10mm",
+        "score": -30.0
+      },
+      {
+        "action": "cutoff_44mm",
+        "case": "com_minus_10mm",
+        "score": -30.0
+      },
+      {
+        "action": "zero",
+        "case": "com_plus_10mm",
+        "score": -30.0
+      },
+      {
+        "action": "cutoff_44mm",
+        "case": "com_plus_10mm",
+        "score": -30.0
+      },
+      {
+        "action": "zero",
+        "case": "friction_0p9",
+        "score": -8.58915427271513
+      },
+      {
+        "action": "cutoff_44mm",
+        "case": "friction_0p9",
+        "score": -8.95075907616382
+      },
+      {
+        "action": "zero",
+        "case": "friction_1p1",
+        "score": -30.0
+      },
+      {
+        "action": "cutoff_44mm",
+        "case": "friction_1p1",
+        "score": -30.0
+      }
+    ],
+    "rounds": [
+      {
+        "case": "nominal",
+        "mean_return": {
+          "zero": -9.44132320382589,
+          "cutoff_44mm": -8.771937888066402
+        }
+      },
+      {
+        "case": "mass_0p4",
+        "mean_return": {
+          "zero": -19.720661601912944,
+          "cutoff_44mm": -19.385968944033202
+        }
+      },
+      {
+        "case": "mass_0p6",
+        "mean_return": {
+          "zero": -23.147107734608632,
+          "cutoff_44mm": -22.923979296022132
+        }
+      },
+      {
+        "case": "com_minus_10mm",
+        "mean_return": {
+          "zero": -24.860330800956472,
+          "cutoff_44mm": -24.6929844720166
+        }
+      },
+      {
+        "case": "com_plus_10mm",
+        "mean_return": {
+          "zero": -25.88826464076518,
+          "cutoff_44mm": -25.75438757761328
+        }
+      },
+      {
+        "case": "friction_0p9",
+        "mean_return": {
+          "zero": -23.0050795794235,
+          "cutoff_44mm": -22.953782827371704
+        }
+      },
+      {
+        "case": "friction_1p1",
+        "mean_return": {
+          "zero": -24.004353925220144,
+          "cutoff_44mm": -23.960385280604317
+        }
+      }
+    ],
+    "selected_action": "cutoff_44mm"
+  },
+  "source_sha256": {
+    "run.py": "9ba5cd617d1a0ea1edd7879f2c28b82c2288e17d75619a8aeef693528caeffd7",
+    "residual.py": "a406fe3020943ba6fc1287467cc1c6c67e07442861768cca56623e62082caa1a",
+    "evaluate.py": "dd6bb63ca20446a00213882bb7ff64c78f8dd780298c25534533bc75c80b8fbd"
+  },
+  "heldout_conditions": [
+    {
+      "case_id": "heldout_01",
+      "mass_kg": 0.4,
+      "com_y_m": -0.01,
+      "hand_friction_scale": 0.9,
+      "heading_deg": -1.0,
+      "shoulder_offset_deg": -2.0
+    },
+    {
+      "case_id": "heldout_02",
+      "mass_kg": 0.4,
+      "com_y_m": 0.0,
+      "hand_friction_scale": 1.0,
+      "heading_deg": -1.0,
+      "shoulder_offset_deg": 2.0
+    },
+    {
+      "case_id": "heldout_03",
+      "mass_kg": 0.4,
+      "com_y_m": 0.01,
+      "hand_friction_scale": 1.1,
+      "heading_deg": 1.0,
+      "shoulder_offset_deg": -2.0
+    },
+    {
+      "case_id": "heldout_04",
+      "mass_kg": 0.5,
+      "com_y_m": -0.01,
+      "hand_friction_scale": 1.0,
+      "heading_deg": 1.0,
+      "shoulder_offset_deg": 2.0
+    },
+    {
+      "case_id": "heldout_05",
+      "mass_kg": 0.5,
+      "com_y_m": 0.0,
+      "hand_friction_scale": 1.1,
+      "heading_deg": -1.5,
+      "shoulder_offset_deg": -1.0
+    },
+    {
+      "case_id": "heldout_06",
+      "mass_kg": 0.5,
+      "com_y_m": 0.01,
+      "hand_friction_scale": 0.9,
+      "heading_deg": -1.5,
+      "shoulder_offset_deg": 1.0
+    },
+    {
+      "case_id": "heldout_07",
+      "mass_kg": 0.6,
+      "com_y_m": -0.01,
+      "hand_friction_scale": 1.1,
+      "heading_deg": 1.5,
+      "shoulder_offset_deg": -1.0
+    },
+    {
+      "case_id": "heldout_08",
+      "mass_kg": 0.6,
+      "com_y_m": 0.0,
+      "hand_friction_scale": 0.9,
+      "heading_deg": 1.5,
+      "shoulder_offset_deg": 1.0
+    },
+    {
+      "case_id": "heldout_09",
+      "mass_kg": 0.6,
+      "com_y_m": 0.01,
+      "hand_friction_scale": 1.0,
+      "heading_deg": -2.0,
+      "shoulder_offset_deg": -1.5
+    },
+    {
+      "case_id": "heldout_10",
+      "mass_kg": 0.4,
+      "com_y_m": -0.01,
+      "hand_friction_scale": 1.0,
+      "heading_deg": -2.0,
+      "shoulder_offset_deg": 1.5
+    },
+    {
+      "case_id": "heldout_11",
+      "mass_kg": 0.4,
+      "com_y_m": 0.0,
+      "hand_friction_scale": 1.1,
+      "heading_deg": 2.0,
+      "shoulder_offset_deg": -1.5
+    },
+    {
+      "case_id": "heldout_12",
+      "mass_kg": 0.4,
+      "com_y_m": 0.01,
+      "hand_friction_scale": 0.9,
+      "heading_deg": 2.0,
+      "shoulder_offset_deg": 1.5
+    },
+    {
+      "case_id": "heldout_13",
+      "mass_kg": 0.5,
+      "com_y_m": -0.01,
+      "hand_friction_scale": 1.1,
+      "heading_deg": -1.0,
+      "shoulder_offset_deg": -2.0
+    },
+    {
+      "case_id": "heldout_14",
+      "mass_kg": 0.5,
+      "com_y_m": 0.0,
+      "hand_friction_scale": 0.9,
+      "heading_deg": -1.0,
+      "shoulder_offset_deg": 2.0
+    },
+    {
+      "case_id": "heldout_15",
+      "mass_kg": 0.5,
+      "com_y_m": 0.01,
+      "hand_friction_scale": 1.0,
+      "heading_deg": 1.0,
+      "shoulder_offset_deg": -2.0
+    },
+    {
+      "case_id": "heldout_16",
+      "mass_kg": 0.6,
+      "com_y_m": -0.01,
+      "hand_friction_scale": 0.9,
+      "heading_deg": 1.0,
+      "shoulder_offset_deg": 2.0
+    },
+    {
+      "case_id": "heldout_17",
+      "mass_kg": 0.6,
+      "com_y_m": 0.0,
+      "hand_friction_scale": 1.0,
+      "heading_deg": -1.5,
+      "shoulder_offset_deg": -1.0
+    },
+    {
+      "case_id": "heldout_18",
+      "mass_kg": 0.6,
+      "com_y_m": 0.01,
+      "hand_friction_scale": 1.1,
+      "heading_deg": -1.5,
+      "shoulder_offset_deg": 1.0
+    },
+    {
+      "case_id": "heldout_19",
+      "mass_kg": 0.4,
+      "com_y_m": -0.01,
+      "hand_friction_scale": 1.1,
+      "heading_deg": 1.5,
+      "shoulder_offset_deg": -1.0
+    },
+    {
+      "case_id": "heldout_20",
+      "mass_kg": 0.6,
+      "com_y_m": 0.01,
+      "hand_friction_scale": 0.9,
+      "heading_deg": 1.5,
+      "shoulder_offset_deg": 1.0
+    }
+  ]
+}

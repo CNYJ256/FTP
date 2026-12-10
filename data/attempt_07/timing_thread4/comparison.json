@@ -1,0 +1,11 @@
+{
+  "purpose": "Check whether lowering Kit worker-thread limits shortens an otherwise identical nominal zero-residual rollout.",
+  "simulation_seconds": 24.525,
+  "kit_thread_limit_default": 16,
+  "kit_thread_limit_test": 4,
+  "trial_wall_seconds_default": 177.4,
+  "trial_wall_seconds_test": 175.2,
+  "timing_scope": "Runner wall time for scene construction, physics, and raw archive write, excluding Kit startup and independent evaluation. Each measurement was taken once under normal workstation load.",
+  "exact_trace_comparison": "baseline_regression.json",
+  "used_for_development_or_heldout": false
+}

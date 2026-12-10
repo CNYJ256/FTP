@@ -1,0 +1,291 @@
+{
+  "schema": "attempt07-development-evaluation-readback-v1",
+  "selection_sha256": "7023ebe582103b46aae248cb9dfc19b7baffb8ea2ea7fc470c40a0e9429dcce2",
+  "updated_trials": 19,
+  "reward_changed": 0,
+  "geometry_checked": 19,
+  "task_passed": 0,
+  "results": [
+    {
+      "trial": "data/attempt_07/development/both_backoff/nominal",
+      "reward_used_in_selection": -9.615330794077176,
+      "recomputed_reward": -9.615330794077176,
+      "geometry_checked": true,
+      "safety_passed": false,
+      "task_passed": false,
+      "first_failure": {
+        "step": 3962,
+        "time_s": 19.815,
+        "phase": "open",
+        "metric": "unexpected_box_contact",
+        "threshold": 0
+      }
+    },
+    {
+      "trial": "data/attempt_07/development/both_combined/nominal",
+      "reward_used_in_selection": -9.439898602780005,
+      "recomputed_reward": -9.439898602780005,
+      "geometry_checked": true,
+      "safety_passed": false,
+      "task_passed": false,
+      "first_failure": {
+        "step": 3961,
+        "time_s": 19.81,
+        "phase": "open",
+        "metric": "unexpected_box_contact",
+        "threshold": 0
+      }
+    },
+    {
+      "trial": "data/attempt_07/development/both_index/nominal",
+      "reward_used_in_selection": -9.211191627864412,
+      "recomputed_reward": -9.211191627864412,
+      "geometry_checked": true,
+      "safety_passed": false,
+      "task_passed": false,
+      "first_failure": {
+        "step": 3962,
+        "time_s": 19.815,
+        "phase": "open",
+        "metric": "unexpected_box_contact",
+        "threshold": 0
+      }
+    },
+    {
+      "trial": "data/attempt_07/development/cutoff_44mm/com_minus_10mm",
+      "reward_used_in_selection": -30.0,
+      "recomputed_reward": -30.0,
+      "geometry_checked": true,
+      "safety_passed": false,
+      "task_passed": false,
+      "first_failure": {
+        "step": 2349,
+        "time_s": 11.75,
+        "phase": "walk",
+        "metric": "unexpected_box_contact",
+        "threshold": 0
+      }
+    },
+    {
+      "trial": "data/attempt_07/development/cutoff_44mm/com_plus_10mm",
+      "reward_used_in_selection": -30.0,
+      "recomputed_reward": -30.0,
+      "geometry_checked": true,
+      "safety_passed": false,
+      "task_passed": false,
+      "first_failure": {
+        "step": 2132,
+        "time_s": 10.665000000000001,
+        "phase": "balance",
+        "metric": "unexpected_box_contact",
+        "threshold": 0
+      }
+    },
+    {
+      "trial": "data/attempt_07/development/cutoff_44mm/friction_0p9",
+      "reward_used_in_selection": -8.95075907616382,
+      "recomputed_reward": -8.95075907616382,
+      "geometry_checked": true,
+      "safety_passed": false,
+      "task_passed": false,
+      "first_failure": {
+        "step": 3963,
+        "time_s": 19.82,
+        "phase": "open",
+        "metric": "unexpected_box_contact",
+        "threshold": 0
+      }
+    },
+    {
+      "trial": "data/attempt_07/development/cutoff_44mm/friction_1p1",
+      "reward_used_in_selection": -30.0,
+      "recomputed_reward": -30.0,
+      "geometry_checked": true,
+      "safety_passed": false,
+      "task_passed": false,
+      "first_failure": {
+        "step": 3835,
+        "time_s": 19.18,
+        "phase": "stop",
+        "metric": "hand_bar_slip_m",
+        "threshold": 0.005,
+        "value": 0.005022714302023112
+      }
+    },
+    {
+      "trial": "data/attempt_07/development/cutoff_44mm/mass_0p4",
+      "reward_used_in_selection": -30.0,
+      "recomputed_reward": -30.0,
+      "geometry_checked": true,
+      "safety_passed": false,
+      "task_passed": false,
+      "first_failure": {
+        "step": 2167,
+        "time_s": 10.84,
+        "phase": "balance",
+        "metric": "unexpected_box_contact",
+        "threshold": 0
+      }
+    },
+    {
+      "trial": "data/attempt_07/development/cutoff_44mm/mass_0p6",
+      "reward_used_in_selection": -30.0,
+      "recomputed_reward": -30.0,
+      "geometry_checked": true,
+      "safety_passed": true,
+      "task_passed": false,
+      "first_failure": {
+        "metric": "released_and_grounded",
+        "time_s": 21.69
+      }
+    },
+    {
+      "trial": "data/attempt_07/development/cutoff_44mm/nominal",
+      "reward_used_in_selection": -8.771937888066402,
+      "recomputed_reward": -8.771937888066402,
+      "geometry_checked": true,
+      "safety_passed": false,
+      "task_passed": false,
+      "first_failure": {
+        "step": 3964,
+        "time_s": 19.825,
+        "phase": "open",
+        "metric": "unexpected_box_contact",
+        "threshold": 0
+      }
+    },
+    {
+      "trial": "data/attempt_07/development/cutoff_48mm/nominal",
+      "reward_used_in_selection": -9.125044875741521,
+      "recomputed_reward": -9.125044875741521,
+      "geometry_checked": true,
+      "safety_passed": false,
+      "task_passed": false,
+      "first_failure": {
+        "step": 3962,
+        "time_s": 19.815,
+        "phase": "open",
+        "metric": "unexpected_box_contact",
+        "threshold": 0
+      }
+    },
+    {
+      "trial": "data/attempt_07/development/left_combined/nominal",
+      "reward_used_in_selection": -9.381769584908174,
+      "recomputed_reward": -9.381769584908174,
+      "geometry_checked": true,
+      "safety_passed": false,
+      "task_passed": false,
+      "first_failure": {
+        "step": 3961,
+        "time_s": 19.81,
+        "phase": "open",
+        "metric": "unexpected_box_contact",
+        "threshold": 0
+      }
+    },
+    {
+      "trial": "data/attempt_07/development/zero/com_minus_10mm",
+      "reward_used_in_selection": -30.0,
+      "recomputed_reward": -30.0,
+      "geometry_checked": true,
+      "safety_passed": false,
+      "task_passed": false,
+      "first_failure": {
+        "step": 2349,
+        "time_s": 11.75,
+        "phase": "walk",
+        "metric": "unexpected_box_contact",
+        "threshold": 0
+      }
+    },
+    {
+      "trial": "data/attempt_07/development/zero/com_plus_10mm",
+      "reward_used_in_selection": -30.0,
+      "recomputed_reward": -30.0,
+      "geometry_checked": true,
+      "safety_passed": false,
+      "task_passed": false,
+      "first_failure": {
+        "step": 2132,
+        "time_s": 10.665000000000001,
+        "phase": "balance",
+        "metric": "unexpected_box_contact",
+        "threshold": 0
+      }
+    },
+    {
+      "trial": "data/attempt_07/development/zero/friction_0p9",
+      "reward_used_in_selection": -8.58915427271513,
+      "recomputed_reward": -8.58915427271513,
+      "geometry_checked": true,
+      "safety_passed": false,
+      "task_passed": false,
+      "first_failure": {
+        "step": 3961,
+        "time_s": 19.81,
+        "phase": "open",
+        "metric": "unexpected_box_contact",
+        "threshold": 0
+      }
+    },
+    {
+      "trial": "data/attempt_07/development/zero/friction_1p1",
+      "reward_used_in_selection": -30.0,
+      "recomputed_reward": -30.0,
+      "geometry_checked": true,
+      "safety_passed": false,
+      "task_passed": false,
+      "first_failure": {
+        "step": 3835,
+        "time_s": 19.18,
+        "phase": "stop",
+        "metric": "hand_bar_slip_m",
+        "threshold": 0.005,
+        "value": 0.005022714302023112
+      }
+    },
+    {
+      "trial": "data/attempt_07/development/zero/mass_0p4",
+      "reward_used_in_selection": -30.0,
+      "recomputed_reward": -30.0,
+      "geometry_checked": true,
+      "safety_passed": false,
+      "task_passed": false,
+      "first_failure": {
+        "step": 2167,
+        "time_s": 10.84,
+        "phase": "balance",
+        "metric": "unexpected_box_contact",
+        "threshold": 0
+      }
+    },
+    {
+      "trial": "data/attempt_07/development/zero/mass_0p6",
+      "reward_used_in_selection": -30.0,
+      "recomputed_reward": -30.0,
+      "geometry_checked": true,
+      "safety_passed": true,
+      "task_passed": false,
+      "first_failure": {
+        "metric": "released_and_grounded",
+        "time_s": 21.69
+      }
+    },
+    {
+      "trial": "data/attempt_07/development/zero/nominal",
+      "reward_used_in_selection": -9.44132320382589,
+      "recomputed_reward": -9.44132320382589,
+      "geometry_checked": true,
+      "safety_passed": false,
+      "task_passed": false,
+      "first_failure": {
+        "step": 3962,
+        "time_s": 19.815,
+        "phase": "open",
+        "metric": "unexpected_box_contact",
+        "threshold": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "schema": "attempt07-geometry-v1",
+  "trials": 19,
+  "passed": 19,
+  "failed": 0,
+  "errors": 0,
+  "results": [
+    {
+      "trial": "data/attempt_07/development/both_backoff/nominal",
+      "verification": "data/attempt_07/development/both_backoff/nominal/verification_geometry.json",
+      "passed": true,
+      "samples": 4905,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "3ba87189086e94fe0761f5541d112b205fa418503336df30ba25a2e16918d45b"
+    },
+    {
+      "trial": "data/attempt_07/development/both_combined/nominal",
+      "verification": "data/attempt_07/development/both_combined/nominal/verification_geometry.json",
+      "passed": true,
+      "samples": 4905,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "0cb00080c1114ec928dffecbfcc1380fa42669c026a601cbb48e3cbac6944694"
+    },
+    {
+      "trial": "data/attempt_07/development/both_index/nominal",
+      "verification": "data/attempt_07/development/both_index/nominal/verification_geometry.json",
+      "passed": true,
+      "samples": 4905,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "91c073f4574bdfd464e2264f0cf972091f60ae629ad0a17210c9b5ea169bbc11"
+    },
+    {
+      "trial": "data/attempt_07/development/cutoff_44mm/com_minus_10mm",
+      "verification": "data/attempt_07/development/cutoff_44mm/com_minus_10mm/verification_geometry.json",
+      "passed": true,
+      "samples": 4318,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "40d709ef6515d524f5cfc6506062eaff059fe59dad7c951d30dad437eaffe731"
+    },
+    {
+      "trial": "data/attempt_07/development/cutoff_44mm/com_plus_10mm",
+      "verification": "data/attempt_07/development/cutoff_44mm/com_plus_10mm/verification_geometry.json",
+      "passed": true,
+      "samples": 3348,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "bdd2e65ee08d3dfb59981ab890ef172d7212e65605e42e1e893672911443c0ad"
+    },
+    {
+      "trial": "data/attempt_07/development/cutoff_44mm/friction_0p9",
+      "verification": "data/attempt_07/development/cutoff_44mm/friction_0p9/verification_geometry.json",
+      "passed": true,
+      "samples": 4907,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "8bdd180521dc78287b9400a5e63b5965ff1fd2dafb7c50b93f92f7739b3a2fba"
+    },
+    {
+      "trial": "data/attempt_07/development/cutoff_44mm/friction_1p1",
+      "verification": "data/attempt_07/development/cutoff_44mm/friction_1p1/verification_geometry.json",
+      "passed": true,
+      "samples": 4394,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "edc2c0eb7829e9a17aac88d26ae20b337f3dd0fb61b2acf41cd40cce799e14a6"
+    },
+    {
+      "trial": "data/attempt_07/development/cutoff_44mm/mass_0p4",
+      "verification": "data/attempt_07/development/cutoff_44mm/mass_0p4/verification_geometry.json",
+      "passed": true,
+      "samples": 3354,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "a07cc9c73d7411eb204ec5a17e6eff673e4323f46e76feff904a981f37f59723"
+    },
+    {
+      "trial": "data/attempt_07/development/cutoff_44mm/mass_0p6",
+      "verification": "data/attempt_07/development/cutoff_44mm/mass_0p6/verification_geometry.json",
+      "passed": true,
+      "samples": 4338,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "9618aa3c75fd771e8cd9b91dbd1c8ac9bd813ee697cd150dc2206b2144c2d441"
+    },
+    {
+      "trial": "data/attempt_07/development/cutoff_44mm/nominal",
+      "verification": "data/attempt_07/development/cutoff_44mm/nominal/verification_geometry.json",
+      "passed": true,
+      "samples": 4905,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "c421ffc83e7a9a996583ef387cc55e6859e5113806ed3d9b703821f757d383aa"
+    },
+    {
+      "trial": "data/attempt_07/development/cutoff_48mm/nominal",
+      "verification": "data/attempt_07/development/cutoff_48mm/nominal/verification_geometry.json",
+      "passed": true,
+      "samples": 4905,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "40b5885094245c6b8e5ca426191749bdb54af6427639356a2568f3c501683d45"
+    },
+    {
+      "trial": "data/attempt_07/development/left_combined/nominal",
+      "verification": "data/attempt_07/development/left_combined/nominal/verification_geometry.json",
+      "passed": true,
+      "samples": 4905,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "18abcc2437edf17bffb84782aaedc609f4182927eb079d9b8238d82b3d837b75"
+    },
+    {
+      "trial": "data/attempt_07/development/zero/com_minus_10mm",
+      "verification": "data/attempt_07/development/zero/com_minus_10mm/verification_geometry.json",
+      "passed": true,
+      "samples": 4318,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "c38b42bcb1a9c549b9918f668b41bcacef4d0f2b84b2eed3bad59e3bd1ed5696"
+    },
+    {
+      "trial": "data/attempt_07/development/zero/com_plus_10mm",
+      "verification": "data/attempt_07/development/zero/com_plus_10mm/verification_geometry.json",
+      "passed": true,
+      "samples": 3348,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "716a92c55577fb2f9578816ae3d49802d5d42a92ef6f1bc6feb67360de46c8a0"
+    },
+    {
+      "trial": "data/attempt_07/development/zero/friction_0p9",
+      "verification": "data/attempt_07/development/zero/friction_0p9/verification_geometry.json",
+      "passed": true,
+      "samples": 4907,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "6c92a48ffe03cd48c67c923d1e2854ca604ccb64f375e12c449059e520789ae3"
+    },
+    {
+      "trial": "data/attempt_07/development/zero/friction_1p1",
+      "verification": "data/attempt_07/development/zero/friction_1p1/verification_geometry.json",
+      "passed": true,
+      "samples": 4394,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "4d29b494ee89ba97b45cc563a21f1eda658ba70a89203a514c3e1f6de6c67e59"
+    },
+    {
+      "trial": "data/attempt_07/development/zero/mass_0p4",
+      "verification": "data/attempt_07/development/zero/mass_0p4/verification_geometry.json",
+      "passed": true,
+      "samples": 3354,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "5c3c20a73e8b407a03f7a152421e6fd781aaa4ba789811be0070521699959fd0"
+    },
+    {
+      "trial": "data/attempt_07/development/zero/mass_0p6",
+      "verification": "data/attempt_07/development/zero/mass_0p6/verification_geometry.json",
+      "passed": true,
+      "samples": 4338,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "7ccfb38df74ed35182d014f4b082ef94b42987f206db9e07ee911886e1e171da"
+    },
+    {
+      "trial": "data/attempt_07/development/zero/nominal",
+      "verification": "data/attempt_07/development/zero/nominal/verification_geometry.json",
+      "passed": true,
+      "samples": 4905,
+      "time_step_s": 0.005,
+      "clearance_tolerance_m": 0.0001,
+      "checked_pairs": 56,
+      "minimum_unexpected_pair": {
+        "step": 3,
+        "time_s": 0.02,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.003565657586089725
+      },
+      "first_failure": null,
+      "feedback_trace_sha256": "89d34d47ca65f17ad2c72611d55d68372fd9306fa285a22a213a20ae3f5b9d52"
+    }
+  ]
+}

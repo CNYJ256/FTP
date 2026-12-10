@@ -1,0 +1,194 @@
+{
+  "method": "episodic successive halving on common development cases",
+  "development_cases": [
+    "nominal"
+  ],
+  "tie_break_seed": null,
+  "actions": {
+    "zero": {
+      "index_offset": [
+        0.0,
+        0.0
+      ],
+      "wrist_offset_m": [
+        0.0,
+        0.0
+      ],
+      "advance_limit_m": null,
+      "index_fractions": [
+        0.45,
+        0.45
+      ],
+      "wrist_retreat_m": [
+        0.005,
+        0.005
+      ]
+    },
+    "cutoff_44mm": {
+      "index_offset": [
+        0.0,
+        0.0
+      ],
+      "wrist_offset_m": [
+        0.0,
+        0.0
+      ],
+      "advance_limit_m": 0.044,
+      "index_fractions": [
+        0.45,
+        0.45
+      ],
+      "wrist_retreat_m": [
+        0.005,
+        0.005
+      ]
+    },
+    "cutoff_48mm": {
+      "index_offset": [
+        0.0,
+        0.0
+      ],
+      "wrist_offset_m": [
+        0.0,
+        0.0
+      ],
+      "advance_limit_m": 0.048,
+      "index_fractions": [
+        0.45,
+        0.45
+      ],
+      "wrist_retreat_m": [
+        0.005,
+        0.005
+      ]
+    },
+    "left_combined": {
+      "index_offset": [
+        -0.15,
+        0.0
+      ],
+      "wrist_offset_m": [
+        0.007,
+        0.0
+      ],
+      "advance_limit_m": null,
+      "index_fractions": [
+        0.3,
+        0.45
+      ],
+      "wrist_retreat_m": [
+        0.012,
+        0.005
+      ]
+    },
+    "both_backoff": {
+      "index_offset": [
+        0.0,
+        0.0
+      ],
+      "wrist_offset_m": [
+        0.007,
+        0.007
+      ],
+      "advance_limit_m": null,
+      "index_fractions": [
+        0.45,
+        0.45
+      ],
+      "wrist_retreat_m": [
+        0.012,
+        0.012
+      ]
+    },
+    "both_combined": {
+      "index_offset": [
+        -0.15,
+        -0.15
+      ],
+      "wrist_offset_m": [
+        0.004,
+        0.004
+      ],
+      "advance_limit_m": null,
+      "index_fractions": [
+        0.3,
+        0.3
+      ],
+      "wrist_retreat_m": [
+        0.009,
+        0.009
+      ]
+    },
+    "both_index": {
+      "index_offset": [
+        -0.15,
+        -0.15
+      ],
+      "wrist_offset_m": [
+        0.0,
+        0.0
+      ],
+      "advance_limit_m": null,
+      "index_fractions": [
+        0.3,
+        0.3
+      ],
+      "wrist_retreat_m": [
+        0.005,
+        0.005
+      ]
+    }
+  },
+  "rollouts": [
+    {
+      "action": "zero",
+      "case": "nominal",
+      "score": -9.44132320382589
+    },
+    {
+      "action": "cutoff_44mm",
+      "case": "nominal",
+      "score": -8.771937888066402
+    },
+    {
+      "action": "cutoff_48mm",
+      "case": "nominal",
+      "score": -9.125044875741521
+    },
+    {
+      "action": "left_combined",
+      "case": "nominal",
+      "score": -9.381769584908174
+    },
+    {
+      "action": "both_backoff",
+      "case": "nominal",
+      "score": -9.615330794077176
+    },
+    {
+      "action": "both_combined",
+      "case": "nominal",
+      "score": -9.439898602780005
+    },
+    {
+      "action": "both_index",
+      "case": "nominal",
+      "score": -9.211191627864412
+    }
+  ],
+  "rounds": [
+    {
+      "case": "nominal",
+      "mean_return": {
+        "zero": -9.44132320382589,
+        "cutoff_44mm": -8.771937888066402,
+        "cutoff_48mm": -9.125044875741521,
+        "left_combined": -9.381769584908174,
+        "both_backoff": -9.615330794077176,
+        "both_combined": -9.439898602780005,
+        "both_index": -9.211191627864412
+      }
+    }
+  ],
+  "selected_action": "cutoff_44mm"
+}
