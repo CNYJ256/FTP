@@ -90,7 +90,7 @@ def validate_archive_shapes(trace, contacts, policy, run):
             raise ValueError("policy_trace arrays have different cycle counts")
 
 
-def classify(directory, profile="auto"):
+def classify(directory, profile="auto", *, expected_mass_kg=0.5):
     directory = Path(directory)
     run = json.loads((directory / "run.json").read_text(encoding="utf-8"))
     missing_files = [name for name in ("trace.npz", "contacts.npz", "policy_trace.npz") if not (directory/name).is_file()]
@@ -215,8 +215,8 @@ def classify(directory, profile="auto"):
     transport_metrics = {}
     if profile == "F":
         if not loaded: task_failures.append({"metric":"loaded_task_required","time_s":float(time[0])})
-        if loaded and not np.isclose(run["mass_kg"], 0.5, rtol=0, atol=1e-5):
-            task_failures.append({"metric": "fixture_mass_kg", "value": run["mass_kg"], "limit": 0.5})
+        if loaded and not np.isclose(run["mass_kg"], expected_mass_kg, rtol=0, atol=1e-5):
+            task_failures.append({"metric": "fixture_mass_kg", "value": run["mass_kg"], "limit": expected_mass_kg})
         if geometry is None:
             task_failures.append({"metric": "physical_feedback_geometry_missing"})
         walking = phase == "walk"

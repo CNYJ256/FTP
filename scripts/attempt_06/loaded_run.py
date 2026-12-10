@@ -43,7 +43,7 @@ def arrays(samples):
     return result
 
 
-def collect(stage, target, parts, planned_names, schedule, policy, args):
+def collect(stage, target, parts, planned_names, schedule, policy, args, *, record_fixture=False):
     import omni.physics.tensors as tensors
     from pxr import Usd, UsdPhysics
     from g1_pose import ARM, Joint
@@ -113,6 +113,12 @@ def collect(stage, target, parts, planned_names, schedule, policy, args):
         if loaded and payload.count != 1:
             raise RuntimeError("Expected one real dynamic specimen")
         actual_mass = float(payload.get_masses()[0, 0]) if loaded else None
+        fixture_feedback = {}
+        if loaded and record_fixture:
+            fixture_feedback = {
+                "payload_com_pose_local": payload.get_coms()[0].tolist(),
+                "payload_inertia_tensor_local_kg_m2": payload.get_inertias()[0].reshape(3, 3).tolist(),
+            }
         observe = [names.index(name) for name in policy.joint_names]
         action = [names.index(name) for name in policy.action_names]
         waist_pitch = names.index("waist_pitch_joint")
@@ -146,6 +152,9 @@ def collect(stage, target, parts, planned_names, schedule, policy, args):
         release_offsets = np.zeros(2)
         release_clear_since = None
         release_guard_armed = None
+        advance_limit = getattr(args, "release_wrist_advance_limit_m", None)
+        release_start_wrist_x = None
+        advance_backoff = np.zeros(2)
         withdrawal_start = None
         unload_at = None
         unload_wrist_world = None
@@ -257,11 +266,15 @@ def collect(stage, target, parts, planned_names, schedule, policy, args):
                             for fingers, fraction in zip(index_fingers, args.release_index_fractions, strict=True):
                                 extension = fraction + (1 - fraction) * recovery
                                 upper_target[fingers] = release_seed[fingers] + segment[index, fingers] * extension
-                            if any(args.release_wrist_retreat) or release_guard is not None:
+                            if any(args.release_wrist_retreat) or release_guard is not None or advance_limit is not None:
                                 torso_world = transform(last["torso_pose_xyzw"])
                                 box_world = transform(last["box_pose_xyzw"])
-                                torso_in_box = inverse(box_world) @ torso_world
+                                box_from_world = inverse(box_world)
+                                torso_in_box = box_from_world @ torso_world
                                 local_retreat = torso_in_box[:3, :3].T[:, 0]
+                                if advance_limit is not None and release_start_wrist_x is None:
+                                    release_start_wrist_x = (last["wrist_xyz_m"] @ box_from_world[0, :3]
+                                                             + box_from_world[0, 3])
                                 clearance_blend = smooth(age / .18) if phase == "open" else 1 - smooth(age / .65)
                                 if release_guard is not None and phase == "open" and release_guard_armed is None:
                                     clear = not last["hand_bar_contact"].any() and last["box_ground_normal_force_xyz_n"][2] >= 2.0
@@ -292,13 +305,22 @@ def collect(stage, target, parts, planned_names, schedule, policy, args):
                                     offset = clearance_blend * clearance
                                     if release_guard_armed is not None:
                                         offset = release_offsets[side] * (clearance_blend if phase == "withdraw" else 1.0)
-                                    if offset:
+                                    if offset or advance_limit is not None:
                                         neutral = upper_target[arm].copy()
                                         destination = solver.fk(neutral)[0]
+                                        if advance_limit is not None:
+                                            wrist_x = torso_in_box[0] @ destination[:, 3] - offset
+                                            excess = wrist_x - release_start_wrist_x[side] - advance_limit
+                                            desired = np.clip(excess, 0.0, 0.012) if phase == "open" else 0.0
+                                            step_limit = 0.15 * upper_period
+                                            advance_backoff[side] += np.clip(desired - advance_backoff[side],
+                                                                              -step_limit, step_limit)
+                                            offset += advance_backoff[side]
                                         destination[:3, 3] -= offset * local_retreat
-                                        upper_target[arm], pos, angle = solver.solve(destination, driven[arm], neutral, upper_period)
-                                        ik_error[side] = (pos, angle)
-                                        wrist_target[side] = (torso_world @ destination)[:3, 3]
+                                        if offset:
+                                            upper_target[arm], pos, angle = solver.solve(destination, driven[arm], neutral, upper_period)
+                                            ik_error[side] = (pos, angle)
+                                            wrist_target[side] = (torso_world @ destination)[:3, 3]
                         elif phase in {"open", "withdraw"}:
                             finger_rate = 2.5 if args.quick_release else 1.0
                             finger_time = min(11.05, 10.30 + finger_rate * age) if phase == "open" else 11.05
@@ -467,6 +489,8 @@ def collect(stage, target, parts, planned_names, schedule, policy, args):
                 wrist_xyz_m=links[wrists, :3], wrist_quaternion_xyzw=links[wrists, 3:], wrist_target_xyz_m=wrist_target.copy(),
                 wrist_ik_error=ik_error.copy(), fell=fell, **contact,
             )
+            if advance_limit is not None:
+                observation["release_residual_backoff_m"] = advance_backoff.copy()
             rows.append(observation)
             retreat_finished = not args.release_retreat or (retreat_navigation is not None and retreat_navigation.finished)
             task.observe(observation, navigator is not None and navigator.finished, retreat_finished)
@@ -487,7 +511,7 @@ def collect(stage, target, parts, planned_names, schedule, policy, args):
         contact_force_actor0_sign=recorder.force_sign,
         foot_report_vs_tensor_max_delta_n=float(np.abs(trace["feet_report_normal_force_xyz_n"]
                                                        - trace["ground_normal_force_xyz_n"]).max()))
-    return trace, recorder.archive(), arrays(policy_rows), info
+    return trace, recorder.archive(), arrays(policy_rows), {**info, **fixture_feedback}
 
 
 def main():
@@ -599,7 +623,7 @@ def main():
             run_trial(app, trial, policy, weights, controller_sources, target)
 
 
-def run_trial(app, args, policy, weights, controller_sources, target):
+def run_trial(app, args, policy, weights, controller_sources, target, *, mass_kg=MASS_KG, setup_fixture=None):
     from pxr import Gf, UsdGeom
 
     print(f"Experiment 06 {args.mode} / {args.distance:g} m / {args.output}", flush=True)
@@ -612,13 +636,16 @@ def run_trial(app, args, policy, weights, controller_sources, target):
         schedule["joint_requested_target_rad"][0, names.index(f"{side}_shoulder_pitch_joint")] += math.radians(
             args.shoulder_offset_deg)
     loaded = args.mode != "unloaded"
-    stage, _, parts, config = prepare_stage(app, target, "carry" if loaded else "unloaded", MASS_KG,
+    stage, _, parts, config = prepare_stage(app, target, "carry" if loaded else "unloaded", mass_kg,
                                            names, root, schedule, 1)
     stage.GetPrimAtPath("/World/Physics").GetAttribute("physxScene:timeStepsPerSecond").Set(args.physics_hz)
     UsdGeom.Xformable(stage.GetPrimAtPath(GROUND)).GetOrderedXformOps()[1].Set(Gf.Vec3f(16, 16, 0.10))
     if args.heading_deg:
         UsdGeom.Xformable(stage.GetPrimAtPath("/World/Robot")).AddRotateZOp().Set(args.heading_deg)
-    trace, contacts, policy_trace, result = collect(stage, target, parts, names, schedule, policy, args)
+    if setup_fixture is not None:
+        config.update(setup_fixture(stage, config))
+    trace, contacts, policy_trace, result = collect(stage, target, parts, names, schedule, policy, args,
+                                                    record_fixture=setup_fixture is not None)
     result.update(config, samples=len(trace["step"]), time_step_s=1 / args.physics_hz,
                   joint_names=trace["joint_name"].tolist(), action_names=list(policy.action_names),
                   control_time_step_s=1 / args.control_hz, policy_hz=POLICY_HZ, policy_weight_sha256=weights,

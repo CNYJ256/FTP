@@ -1,0 +1,13 @@
+# Experiment 07 audit records hash the original archive bytes.
+data/attempt_07/**/*.json -text whitespace=cr-at-eol
+data/attempt_07/**/*.npz binary
+
+# Preserve the checkout bytes recorded by the experiment's provenance audit.
+data/attempt_05/new_wrap_target.json text eol=crlf
+scripts/attempt_06/loaded_run.py text eol=lf
+scripts/attempt_06/loaded_verify.py text eol=lf
+scripts/attempt_06/navigation.py text eol=lf
+scripts/attempt_06/policies.py text eol=lf
+scripts/attempt_06/task_fsm.py text eol=lf
+scripts/attempt_06/upper_body.py text eol=lf
+scripts/attempt_07/*.py text eol=lf
