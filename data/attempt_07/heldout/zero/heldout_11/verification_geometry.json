@@ -1,0 +1,214 @@
+{
+  "passed": false,
+  "samples": 3354,
+  "time_step_s": 0.005,
+  "model": "Authored PhysX colliders, with measured arm and finger joint angles evaluated in the torso frame.",
+  "scope": "Torso and head against arm and hand colliders. Same rigid clusters, adjacent joints and authored filtered pairs are excluded. Signed distances use FCL and the Experiment 05 tolerance.",
+  "checked_pairs": 56,
+  "clearance_tolerance_m": 0.0001,
+  "standing_reference": "data/attempt_05/runs/new_wrap_0p5kg/run_01/feedback_geometry.json",
+  "first_failure": {
+    "step": 0,
+    "time_s": 0.005,
+    "phase": "approach",
+    "check": "increased_standing_shoulder_overlap",
+    "pair": [
+      "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+      "G1/left_shoulder_yaw_link@PhysX"
+    ],
+    "distance_m": -0.012645097237722612,
+    "lower_limit_m": -0.012135273180445601
+  },
+  "phase_minimum_clearances": {
+    "approach": {
+      "standing_shoulder_pairs": {
+        "G1/left_shoulder_yaw_link@PhysX": {
+          "step": 2,
+          "time_s": 0.015,
+          "phase": "approach",
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/left_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": -0.012694678897421877,
+          "lower_limit_m": -0.012135273180445601
+        },
+        "G1/right_shoulder_yaw_link@PhysX": {
+          "step": 1,
+          "time_s": 0.01,
+          "phase": "approach",
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/right_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": -0.012212680806143085,
+          "lower_limit_m": -0.011308058191176154
+        }
+      },
+      "unexpected_pair_min": {
+        "step": 10,
+        "time_s": 0.055,
+        "phase": "approach",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.0035096277710055528
+      }
+    },
+    "lift": {
+      "standing_shoulder_pairs": {
+        "G1/left_shoulder_yaw_link@PhysX": {
+          "step": 1070,
+          "time_s": 5.355,
+          "phase": "lift",
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/left_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": 0.008700376223981166,
+          "lower_limit_m": -0.012135273180445601
+        },
+        "G1/right_shoulder_yaw_link@PhysX": {
+          "step": 1032,
+          "time_s": 5.165,
+          "phase": "lift",
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/right_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": 0.009827286893956257,
+          "lower_limit_m": -0.011308058191176154
+        }
+      },
+      "unexpected_pair_min": {
+        "step": 1032,
+        "time_s": 5.165,
+        "phase": "lift",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/left_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.009726495225857454
+      }
+    },
+    "hold": {
+      "standing_shoulder_pairs": {
+        "G1/left_shoulder_yaw_link@PhysX": {
+          "step": 1328,
+          "time_s": 6.6450000000000005,
+          "phase": "hold",
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/left_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": 0.008538857466524325,
+          "lower_limit_m": -0.012135273180445601
+        },
+        "G1/right_shoulder_yaw_link@PhysX": {
+          "step": 1551,
+          "time_s": 7.76,
+          "phase": "hold",
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/right_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": 0.009548245767368912,
+          "lower_limit_m": -0.011308058191176154
+        }
+      },
+      "unexpected_pair_min": {
+        "step": 1551,
+        "time_s": 7.76,
+        "phase": "hold",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.00966334122494055
+      }
+    },
+    "handover": {
+      "standing_shoulder_pairs": {
+        "G1/left_shoulder_yaw_link@PhysX": {
+          "step": 1825,
+          "time_s": 9.13,
+          "phase": "handover",
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/left_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": 0.00778705112483056,
+          "lower_limit_m": -0.012135273180445601
+        },
+        "G1/right_shoulder_yaw_link@PhysX": {
+          "step": 1821,
+          "time_s": 9.11,
+          "phase": "handover",
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/right_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": 0.008741151189988928,
+          "lower_limit_m": -0.011308058191176154
+        }
+      },
+      "unexpected_pair_min": {
+        "step": 1821,
+        "time_s": 9.11,
+        "phase": "handover",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/right_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.009483208750308952
+      }
+    },
+    "balance": {
+      "standing_shoulder_pairs": {
+        "G1/left_shoulder_yaw_link@PhysX": {
+          "step": 2165,
+          "time_s": 10.83,
+          "phase": "balance",
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/left_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": 0.007588494446598344,
+          "lower_limit_m": -0.012135273180445601
+        },
+        "G1/right_shoulder_yaw_link@PhysX": {
+          "step": 3136,
+          "time_s": 15.685,
+          "phase": "balance",
+          "pair": [
+            "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+            "G1/right_shoulder_yaw_link@PhysX"
+          ],
+          "distance_m": 0.00872966750982345,
+          "lower_limit_m": -0.011308058191176154
+        }
+      },
+      "unexpected_pair_min": {
+        "step": 2165,
+        "time_s": 10.83,
+        "phase": "balance",
+        "pair": [
+          "G1/torso_link/torso_link_rev_1_0/mesh@PhysX",
+          "G1/left_shoulder_roll_link@PhysX"
+        ],
+        "distance_m": 0.009455923206460774
+      }
+    }
+  },
+  "solver_fallbacks": {},
+  "feedback_foot_fk_max_difference_m": {
+    "left": 9.652673507954624e-07,
+    "right": 7.613316490298895e-07
+  },
+  "feedback_wrist_fk_max_difference_m": {
+    "left": 8.633751491709599e-07,
+    "right": 1.0005317751968195e-06
+  },
+  "feedback_trace_sha256": "8a79dd0e45647a234b0433c65458edb0c233ff041dcb12d2a869ff0c31399442"
+}

@@ -1,0 +1,45 @@
+{
+  "complete_pairs": 20,
+  "baseline_successes": 0,
+  "candidate_successes": 0,
+  "candidate_only": 0,
+  "baseline_only": 0,
+  "both_passed": 0,
+  "both_failed": 20,
+  "net_gain": 0,
+  "exact_mcnemar_p": 1.0,
+  "cases_by_outcome": {
+    "both_passed": [],
+    "both_failed": [
+      "heldout_01",
+      "heldout_02",
+      "heldout_03",
+      "heldout_04",
+      "heldout_05",
+      "heldout_06",
+      "heldout_07",
+      "heldout_08",
+      "heldout_09",
+      "heldout_10",
+      "heldout_11",
+      "heldout_12",
+      "heldout_13",
+      "heldout_14",
+      "heldout_15",
+      "heldout_16",
+      "heldout_17",
+      "heldout_18",
+      "heldout_19",
+      "heldout_20"
+    ],
+    "candidate_only": [],
+    "baseline_only": []
+  },
+  "missing_cases": {
+    "baseline": [],
+    "candidate": []
+  },
+  "incomplete_geometry_pairs": [],
+  "selected_action": "cutoff_44mm",
+  "requested_pairs": 20
+}

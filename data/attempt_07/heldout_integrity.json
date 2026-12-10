@@ -1,0 +1,4135 @@
+{
+  "schema": "attempt07-heldout-pair-integrity-v1",
+  "passed": true,
+  "candidate": "cutoff_44mm",
+  "expected_trials": 40,
+  "available_trials": 40,
+  "compared_pairs": 20,
+  "passing_pairs": 20,
+  "both_reached_open_pairs": 3,
+  "whole_run_compared_pairs": 17,
+  "pairs_with_changed_applied_target": 0,
+  "selection_sha256": "7023ebe582103b46aae248cb9dfc19b7baffb8ea2ea7fc470c40a0e9429dcce2",
+  "pinned_checks": {
+    "selection_matrix_matches_source": true,
+    "selection_source_hashes_match_files": true,
+    "development_source_hashes_match_files": true,
+    "development_controller_hashes_match_files": true,
+    "unchanged_controllers_match_r29": true,
+    "actual_policy_files_match_r29": true,
+    "actual_release_reference_matches_r29": true
+  },
+  "wbc_policy_files_sha256": {
+    "balance": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18",
+    "walk": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407"
+  },
+  "release_reference_sha256": "5979f4c2267ae1d2cf6184c4f5b781e1deb95ba8bbeb5b3449eafc223c07cc72",
+  "reference_target_current_sha256": "7deb157c76e189379b3f274c58d060fe0b64b53d17dcbc817a99ec14347748f2",
+  "attempt07_source_sha256": {
+    "run.py": "9ba5cd617d1a0ea1edd7879f2c28b82c2288e17d75619a8aeef693528caeffd7",
+    "residual.py": "a406fe3020943ba6fc1287467cc1c6c67e07442861768cca56623e62082caa1a",
+    "evaluate.py": "dd6bb63ca20446a00213882bb7ff64c78f8dd780298c25534533bc75c80b8fbd"
+  },
+  "controller_source_sha256": {
+    "loaded_run.py": "395da098169a1001e7716aec669d02396e0f08c755127b87eb124f83b0565a9a",
+    "task_fsm.py": "ce3745d546b29fd45878afc003ebb29d24378d4fbc5a66ef1d06f1b0b376f64c",
+    "upper_body.py": "f5ba514f4863bea0fb9813ef04d758b2823517f70936c9a4ca729f17672ec074",
+    "navigation.py": "ed90c3a0c8c791468abb643eccddcd9a5d0ab0f6d919558008e2769a3a6603e6",
+    "policies.py": "806c0f579b90a8ced0f1b0663bf5cb11dbabc8446e13cce0744a59d516d8e47e"
+  },
+  "current_f_verifier_sha256": "62020b3a5ab463e86109bf71af17c04049a51fbfb6f507d9a75f171cc766a141",
+  "f_verifier_provenance": "The per-run metadata pins evaluate.py. The underlying loaded_verify.py is hashed here at audit time; its hash is not present in the original run.json.",
+  "comparison_method": {
+    "scope": "Compare original arrays exactly up to and excluding first open physics step. For pairs with no opening, compare all original values for all three archives.",
+    "indexing": "Trace indexes measured feedback. Policy command times divide by the stored physical timestep to get command step. Raw contact rows use stored physics step.",
+    "excluded": "The candidate-only release_residual_backoff_m field is checked separately to be zero before open; Unicode storage width is ignored, element values are compared exactly.",
+    "actual_initial_state": "Read first measured base yaw, shoulder targets and angles. Validate yaw to 0.05 degree and shoulder target to 1e-6 rad.",
+    "friction": "Check authored hand material and pair coefficient calculated from average combination, without inferring friction from measured forces."
+  },
+  "pairs": [
+    {
+      "case_id": "heldout_01",
+      "requested_condition": {
+        "case_id": "heldout_01",
+        "mass_kg": 0.4,
+        "com_y_m": -0.01,
+        "hand_friction_scale": 0.9,
+        "heading_deg": -1.0,
+        "shoulder_offset_deg": -2.0
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_01",
+          "run_json_sha256": "4b9a205f11450c51c03b3f3350286a4f0de47e7a6b4b5ca808eae37d8baa9e40",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -0.9999053615400536,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.30867326259613037,
+            "right_shoulder_pitch_joint": 0.30866217613220215
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.30852001905441284,
+            "right_shoulder_pitch_joint": 0.3085052967071533
+          },
+          "physics_mass_kg": 0.4000000059604645,
+          "physics_com_pose_local": [
+            0.0,
+            -0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.031146664172410965,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.02714666724205017,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.006666666828095913
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.539999994635582,
+            "dynamic_friction": 0.45000000298023224
+          },
+          "termination_reason": "stop_timeout",
+          "archive_sha256": {
+            "trace.npz": "264918b43fea129e2bcb578e2aa942a0763e29ac173ea979f4fff0bef32a0211",
+            "policy_trace.npz": "895090c813d40fab07f83f966af0ed4e55f422b4d1369d6e6e10b68dfa48bb2e",
+            "contacts.npz": "706c14b0a4286114c2993891779b36d90d33185dd5480ac969a5c1fdcd288ffb"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_01",
+          "run_json_sha256": "d0c5bd5d5488f54604faaa38df7b20e83b4994b1151e3546856f77bd05dd8f5f",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -0.9999053615400536,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.30867326259613037,
+            "right_shoulder_pitch_joint": 0.30866217613220215
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.30852001905441284,
+            "right_shoulder_pitch_joint": 0.3085052967071533
+          },
+          "physics_mass_kg": 0.4000000059604645,
+          "physics_com_pose_local": [
+            0.0,
+            -0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.031146664172410965,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.02714666724205017,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.006666666828095913
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.539999994635582,
+            "dynamic_friction": 0.45000000298023224
+          },
+          "termination_reason": "stop_timeout",
+          "archive_sha256": {
+            "trace.npz": "78c691cd7603a8962b17d8228d1e5693f3a2747f6b11a85e08d3df13e55da40c",
+            "policy_trace.npz": "895090c813d40fab07f83f966af0ed4e55f422b4d1369d6e6e10b68dfa48bb2e",
+            "contacts.npz": "706c14b0a4286114c2993891779b36d90d33185dd5480ac969a5c1fdcd288ffb"
+          }
+        }
+      ],
+      "zero_first_open": null,
+      "candidate_first_open": null,
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "whole_run",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            4730,
+            4730
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            1182,
+            1182
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            278161,
+            278161
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_02",
+      "requested_condition": {
+        "case_id": "heldout_02",
+        "mass_kg": 0.4,
+        "com_y_m": 0.0,
+        "hand_friction_scale": 1.0,
+        "heading_deg": -1.0,
+        "shoulder_offset_deg": 2.0
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_02",
+          "run_json_sha256": "1a77096d5c913ca8646ae5693ef9a5d0565510b725f0bf99ea8cc08e8500bd1a",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -0.9999029076587941,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.37848642468452454,
+            "right_shoulder_pitch_joint": 0.3784753382205963
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.37831759452819824,
+            "right_shoulder_pitch_joint": 0.3783029019832611
+          },
+          "physics_mass_kg": 0.4000000059604645,
+          "physics_com_pose_local": [
+            0.0,
+            0.0,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.031146664172410965,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.02714666724205017,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.006666666828095913
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6,
+            "dynamic_friction": 0.5
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "1ec983f8a6ebf22fd38549450eead07e06a33568030bd640397de5003679c17f",
+            "policy_trace.npz": "8cc38e2939c461bbd6e2fa61bacb2c0aeca6b50878cfd50d03e59677600f377e",
+            "contacts.npz": "c018e1cebbd5b4ca6e906c04fcece9c1722f363eab2c9d60711717b7cd5e3ed2"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_02",
+          "run_json_sha256": "4f6323b1b630092903d32844a7aca5ff034698c509423ca4caef1d1b7cc7761c",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -0.9999029076587941,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.37848642468452454,
+            "right_shoulder_pitch_joint": 0.3784753382205963
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.37831759452819824,
+            "right_shoulder_pitch_joint": 0.3783029019832611
+          },
+          "physics_mass_kg": 0.4000000059604645,
+          "physics_com_pose_local": [
+            0.0,
+            0.0,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.031146664172410965,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.02714666724205017,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.006666666828095913
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6,
+            "dynamic_friction": 0.5
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "e3e10284efaa8bfd6c28cb8127d92407a7aef80a7cb247dd000a7ec3db57415e",
+            "policy_trace.npz": "8cc38e2939c461bbd6e2fa61bacb2c0aeca6b50878cfd50d03e59677600f377e",
+            "contacts.npz": "c018e1cebbd5b4ca6e906c04fcece9c1722f363eab2c9d60711717b7cd5e3ed2"
+          }
+        }
+      ],
+      "zero_first_open": null,
+      "candidate_first_open": null,
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "whole_run",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            3352,
+            3352
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            837,
+            837
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            195675,
+            195675
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_03",
+      "requested_condition": {
+        "case_id": "heldout_03",
+        "mass_kg": 0.4,
+        "com_y_m": 0.01,
+        "hand_friction_scale": 1.1,
+        "heading_deg": 1.0,
+        "shoulder_offset_deg": -2.0
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_03",
+          "run_json_sha256": "f1cb7b6aa3dc869e13ccd24ee98f6790444f2bcb5bfb42e57a2e55beab0ea366",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 1.0000886400398046,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.30867326259613037,
+            "right_shoulder_pitch_joint": 0.30866217613220215
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.3085200786590576,
+            "right_shoulder_pitch_joint": 0.3085053563117981
+          },
+          "physics_mass_kg": 0.4000000059604645,
+          "physics_com_pose_local": [
+            0.0,
+            0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.031146664172410965,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.02714666724205017,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.006666666828095913
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6600000143051148,
+            "dynamic_friction": 0.550000011920929
+          },
+          "termination_reason": "stop_timeout",
+          "archive_sha256": {
+            "trace.npz": "9d9af12b88fe675d25df1bfacbdc1128382c653a803220e1dc9446f9500bec36",
+            "policy_trace.npz": "6af91face081235fa4afdd8102fc6ff647ccdb09a6a9779db4a01be69e5e9f65",
+            "contacts.npz": "d2333fa492ea771b403f27c9f2d0ad01b7c311b1b88231f8cb7d1c88bfd01802"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_03",
+          "run_json_sha256": "ba66c60f790aab0a9d85a4d95ec53a49da7c615f09035a1b166b3bc08c1a1668",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 1.0000886400398046,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.30867326259613037,
+            "right_shoulder_pitch_joint": 0.30866217613220215
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.3085200786590576,
+            "right_shoulder_pitch_joint": 0.3085053563117981
+          },
+          "physics_mass_kg": 0.4000000059604645,
+          "physics_com_pose_local": [
+            0.0,
+            0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.031146664172410965,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.02714666724205017,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.006666666828095913
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6600000143051148,
+            "dynamic_friction": 0.550000011920929
+          },
+          "termination_reason": "stop_timeout",
+          "archive_sha256": {
+            "trace.npz": "5b767d2e1459f930b966f9cad6d85434f93030d16eb667ff236dc84a64871145",
+            "policy_trace.npz": "6af91face081235fa4afdd8102fc6ff647ccdb09a6a9779db4a01be69e5e9f65",
+            "contacts.npz": "d2333fa492ea771b403f27c9f2d0ad01b7c311b1b88231f8cb7d1c88bfd01802"
+          }
+        }
+      ],
+      "zero_first_open": null,
+      "candidate_first_open": null,
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "whole_run",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            4430,
+            4430
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            1107,
+            1107
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            250537,
+            250537
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_04",
+      "requested_condition": {
+        "case_id": "heldout_04",
+        "mass_kg": 0.5,
+        "com_y_m": -0.01,
+        "hand_friction_scale": 1.0,
+        "heading_deg": 1.0,
+        "shoulder_offset_deg": 2.0
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_04",
+          "run_json_sha256": "1fb6ba9b5b6c5313d5cba1ecb7f1ebdcc10500f2be50f396b7aaf84bf7539ff8",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 1.00008810552805,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.37848642468452454,
+            "right_shoulder_pitch_joint": 0.3784753382205963
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.37831762433052063,
+            "right_shoulder_pitch_joint": 0.37830284237861633
+          },
+          "physics_mass_kg": 0.5,
+          "physics_com_pose_local": [
+            0.0,
+            -0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.03893333300948143,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.033933334052562714,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.008333333767950535
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6,
+            "dynamic_friction": 0.5
+          },
+          "termination_reason": "handover_timeout",
+          "archive_sha256": {
+            "trace.npz": "aeb002e6a5f5c8c5f34f967d3036ad97fb177dcf2481bdd6420d17deff35cbf4",
+            "policy_trace.npz": "d2a5e52ba101884fe487d6c21438af793c7092a7eb95cf713c8469f66251e592",
+            "contacts.npz": "e27941113864577fa169493467f5f5d1fc45a79f71a13f2374954ea8aeb720fd"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_04",
+          "run_json_sha256": "9b9c7c223c6619fce26eadaa0c913dac145176d0039225f6117fd79249a52db7",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 1.00008810552805,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.37848642468452454,
+            "right_shoulder_pitch_joint": 0.3784753382205963
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.37831762433052063,
+            "right_shoulder_pitch_joint": 0.37830284237861633
+          },
+          "physics_mass_kg": 0.5,
+          "physics_com_pose_local": [
+            0.0,
+            -0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.03893333300948143,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.033933334052562714,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.008333333767950535
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6,
+            "dynamic_friction": 0.5
+          },
+          "termination_reason": "handover_timeout",
+          "archive_sha256": {
+            "trace.npz": "c1fd4bf6351ec855d6dad0e09f1eb7eb353c5d51c1c342f9ce8319d9f934fc37",
+            "policy_trace.npz": "d2a5e52ba101884fe487d6c21438af793c7092a7eb95cf713c8469f66251e592",
+            "contacts.npz": "e27941113864577fa169493467f5f5d1fc45a79f71a13f2374954ea8aeb720fd"
+          }
+        }
+      ],
+      "zero_first_open": null,
+      "candidate_first_open": null,
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "whole_run",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            2642,
+            2642
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            660,
+            660
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            143352,
+            143352
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_05",
+      "requested_condition": {
+        "case_id": "heldout_05",
+        "mass_kg": 0.5,
+        "com_y_m": 0.0,
+        "hand_friction_scale": 1.1,
+        "heading_deg": -1.5,
+        "shoulder_offset_deg": -1.0
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_05",
+          "run_json_sha256": "25290e4ce88bc5ce48130d8574aa7325ad6e931f7ed9b989fe6038fc4663f0db",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -1.499894295750787,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.3261265456676483,
+            "right_shoulder_pitch_joint": 0.3261154592037201
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.3259695768356323,
+            "right_shoulder_pitch_joint": 0.32595473527908325
+          },
+          "physics_mass_kg": 0.5,
+          "physics_com_pose_local": [
+            0.0,
+            0.0,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.03893333300948143,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.033933334052562714,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.008333333767950535
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6600000143051148,
+            "dynamic_friction": 0.550000011920929
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "212fddf4b66f2eed304f75c49b8bf3c273ef1252c9f3b2a1052f52b67a220a5e",
+            "policy_trace.npz": "b90d70cc1ced17447536b214f56df7cecaddb9ee66d0c98e877b7d2402399dd5",
+            "contacts.npz": "27be2913d4c639aef7dd1688b7511bada5c9fb15bae8eba261ef17dee9576509"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_05",
+          "run_json_sha256": "5727ab6c8e9736e20d2ed5a5ba5dd28a11dc8ef667c298e082469cda7e61fa1f",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -1.499894295750787,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.3261265456676483,
+            "right_shoulder_pitch_joint": 0.3261154592037201
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.3259695768356323,
+            "right_shoulder_pitch_joint": 0.32595473527908325
+          },
+          "physics_mass_kg": 0.5,
+          "physics_com_pose_local": [
+            0.0,
+            0.0,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.03893333300948143,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.033933334052562714,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.008333333767950535
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6600000143051148,
+            "dynamic_friction": 0.550000011920929
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "8d023fa934aab925d238d12d0e5e095719c7dae424a9d3730d35bc0e71933bb5",
+            "policy_trace.npz": "b90d70cc1ced17447536b214f56df7cecaddb9ee66d0c98e877b7d2402399dd5",
+            "contacts.npz": "27be2913d4c639aef7dd1688b7511bada5c9fb15bae8eba261ef17dee9576509"
+          }
+        }
+      ],
+      "zero_first_open": null,
+      "candidate_first_open": null,
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "whole_run",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            3362,
+            3362
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            840,
+            840
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            195316,
+            195316
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_06",
+      "requested_condition": {
+        "case_id": "heldout_06",
+        "mass_kg": 0.5,
+        "com_y_m": 0.01,
+        "hand_friction_scale": 0.9,
+        "heading_deg": -1.5,
+        "shoulder_offset_deg": 1.0
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_06",
+          "run_json_sha256": "9c9ce291fb7a19b431a1a9bf5d3f6f5c5807008a2f1652847e5f7c4f77506a17",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -1.4998913077709013,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.3610331416130066,
+            "right_shoulder_pitch_joint": 0.36102205514907837
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.36086827516555786,
+            "right_shoulder_pitch_joint": 0.3608534634113312
+          },
+          "physics_mass_kg": 0.5,
+          "physics_com_pose_local": [
+            0.0,
+            0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.03893333300948143,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.033933334052562714,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.008333333767950535
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.539999994635582,
+            "dynamic_friction": 0.45000000298023224
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "7ccb8ad85021551358ab90a5bbc85ba6ac83f2537d04fa6d4d84b2c9ed9e60a5",
+            "policy_trace.npz": "01847e8af863d1e6a6c8f67a2e6d5bcc01d75f345e1df15803443292f2563e59",
+            "contacts.npz": "c520b0f3aa41f9aad53179ae38ae7f0429cd299897238b1375c8666d2bc92ce3"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_06",
+          "run_json_sha256": "d13fd6400370e39bfaed1cdced2ab857c2db42b0cc743d5a18759fe3190e67c9",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -1.4998913077709013,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.3610331416130066,
+            "right_shoulder_pitch_joint": 0.36102205514907837
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.36086827516555786,
+            "right_shoulder_pitch_joint": 0.3608534634113312
+          },
+          "physics_mass_kg": 0.5,
+          "physics_com_pose_local": [
+            0.0,
+            0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.03893333300948143,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.033933334052562714,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.008333333767950535
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.539999994635582,
+            "dynamic_friction": 0.45000000298023224
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "fd6f69bd3e18e5dd7047959297402d11a834518012fc6941db6890e96c6dadcf",
+            "policy_trace.npz": "01847e8af863d1e6a6c8f67a2e6d5bcc01d75f345e1df15803443292f2563e59",
+            "contacts.npz": "c520b0f3aa41f9aad53179ae38ae7f0429cd299897238b1375c8666d2bc92ce3"
+          }
+        }
+      ],
+      "zero_first_open": null,
+      "candidate_first_open": null,
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "whole_run",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            3370,
+            3370
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            842,
+            842
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            196357,
+            196357
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_07",
+      "requested_condition": {
+        "case_id": "heldout_07",
+        "mass_kg": 0.6,
+        "com_y_m": -0.01,
+        "hand_friction_scale": 1.1,
+        "heading_deg": 1.5,
+        "shoulder_offset_deg": -1.0
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_07",
+          "run_json_sha256": "5291a438f506cbb196cc416ad2e91b57db220659f03ade7e08f1314dc5bc7f15",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 1.500075430262925,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.3261265456676483,
+            "right_shoulder_pitch_joint": 0.3261154592037201
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.325969398021698,
+            "right_shoulder_pitch_joint": 0.325954794883728
+          },
+          "physics_mass_kg": 0.6000000238418579,
+          "physics_com_pose_local": [
+            0.0,
+            -0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.046720001846551895,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.040720000863075256,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.009999999776482582
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6600000143051148,
+            "dynamic_friction": 0.550000011920929
+          },
+          "termination_reason": "stop_timeout",
+          "archive_sha256": {
+            "trace.npz": "805370c0d313bb33a5cf5ad12f7ddb870616c975a6513c4fa8e00bacfb26a5c8",
+            "policy_trace.npz": "5dc313dc0b57ffd3a42457721f968d002fb0c8372e73b470c1284be09c2f6add",
+            "contacts.npz": "e7cd33b9648093b2b31adcef5dccad05768198cc7a8ac945b06b2c24240eacad"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_07",
+          "run_json_sha256": "eff24df5c1bd9fe3d7f828e1396fb95ae9e50556e4c1a8ca885c75847b1e5543",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 1.500075430262925,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.3261265456676483,
+            "right_shoulder_pitch_joint": 0.3261154592037201
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.325969398021698,
+            "right_shoulder_pitch_joint": 0.325954794883728
+          },
+          "physics_mass_kg": 0.6000000238418579,
+          "physics_com_pose_local": [
+            0.0,
+            -0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.046720001846551895,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.040720000863075256,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.009999999776482582
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6600000143051148,
+            "dynamic_friction": 0.550000011920929
+          },
+          "termination_reason": "stop_timeout",
+          "archive_sha256": {
+            "trace.npz": "28383aef2f90e0831ccce944166916b4b26b993121f289b400dddd168e6a535b",
+            "policy_trace.npz": "5dc313dc0b57ffd3a42457721f968d002fb0c8372e73b470c1284be09c2f6add",
+            "contacts.npz": "e7cd33b9648093b2b31adcef5dccad05768198cc7a8ac945b06b2c24240eacad"
+          }
+        }
+      ],
+      "zero_first_open": null,
+      "candidate_first_open": null,
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "whole_run",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            4402,
+            4402
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            1100,
+            1100
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            256432,
+            256432
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_08",
+      "requested_condition": {
+        "case_id": "heldout_08",
+        "mass_kg": 0.6,
+        "com_y_m": 0.0,
+        "hand_friction_scale": 0.9,
+        "heading_deg": 1.5,
+        "shoulder_offset_deg": 1.0
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_08",
+          "run_json_sha256": "afa21a3e8a6ed792b0e2498e338961a50e392c87019489287336ddfde45d77ac",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 1.5000855675355311,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.3610331416130066,
+            "right_shoulder_pitch_joint": 0.36102205514907837
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.3608681857585907,
+            "right_shoulder_pitch_joint": 0.3608534336090088
+          },
+          "physics_mass_kg": 0.6000000238418579,
+          "physics_com_pose_local": [
+            0.0,
+            0.0,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.046720001846551895,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.040720000863075256,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.009999999776482582
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.539999994635582,
+            "dynamic_friction": 0.45000000298023224
+          },
+          "termination_reason": "handover_timeout",
+          "archive_sha256": {
+            "trace.npz": "3f6949d446bcd98fd78e95e91b1180dc5bbdfb901cd5dbefcaa7fb366e2baa14",
+            "policy_trace.npz": "9592b49867fa71a23978bd37bb5b4afd7a9bfe6621779f260f5cbf42e63a93e3",
+            "contacts.npz": "3362f768b3cec8f575548b49283e55da1805e181fc3551a35906cce2cd22a53d"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_08",
+          "run_json_sha256": "c14a264fef4af19a128518e602fbe37311e3a075f275ee7d75f749317f2a7221",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 1.5000855675355311,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.3610331416130066,
+            "right_shoulder_pitch_joint": 0.36102205514907837
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.3608681857585907,
+            "right_shoulder_pitch_joint": 0.3608534336090088
+          },
+          "physics_mass_kg": 0.6000000238418579,
+          "physics_com_pose_local": [
+            0.0,
+            0.0,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.046720001846551895,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.040720000863075256,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.009999999776482582
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.539999994635582,
+            "dynamic_friction": 0.45000000298023224
+          },
+          "termination_reason": "handover_timeout",
+          "archive_sha256": {
+            "trace.npz": "7e1875685a0c820e0696a5afc50ceb250bae11716d7c38e3d4e104e11800cb70",
+            "policy_trace.npz": "9592b49867fa71a23978bd37bb5b4afd7a9bfe6621779f260f5cbf42e63a93e3",
+            "contacts.npz": "3362f768b3cec8f575548b49283e55da1805e181fc3551a35906cce2cd22a53d"
+          }
+        }
+      ],
+      "zero_first_open": null,
+      "candidate_first_open": null,
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "whole_run",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            2642,
+            2642
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            660,
+            660
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            151864,
+            151864
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_09",
+      "requested_condition": {
+        "case_id": "heldout_09",
+        "mass_kg": 0.6,
+        "com_y_m": 0.01,
+        "hand_friction_scale": 1.0,
+        "heading_deg": -2.0,
+        "shoulder_offset_deg": -1.5
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_09",
+          "run_json_sha256": "54ddeb3764a34f60f652d9f60a9d99537ec5b351cee117e0333d8e6bfa2e1c85",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -1.9998936869183965,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.31739988923072815,
+            "right_shoulder_pitch_joint": 0.3173888027667999
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.3172447085380554,
+            "right_shoulder_pitch_joint": 0.3172299265861511
+          },
+          "physics_mass_kg": 0.6000000238418579,
+          "physics_com_pose_local": [
+            0.0,
+            0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.046720001846551895,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.040720000863075256,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.009999999776482582
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6,
+            "dynamic_friction": 0.5
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "8d9b6599b0ba3d758698a3177ed31b38dfa116cd623c91f7a82353d4597533f3",
+            "policy_trace.npz": "a7503d340787abd0e18fc55423dc36cb33b6507f3e60ea91b21fbd4ec72cfbbf",
+            "contacts.npz": "d8af76763aadb6d55565ed88842a34a133adeb653f4473879139c426c3b9186f"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_09",
+          "run_json_sha256": "4e5427c56eb10a5f928efa40e8b925d5c56dbe6eeba6fa8b4e1aa7349fc1418c",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -1.9998936869183965,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.31739988923072815,
+            "right_shoulder_pitch_joint": 0.3173888027667999
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.3172447085380554,
+            "right_shoulder_pitch_joint": 0.3172299265861511
+          },
+          "physics_mass_kg": 0.6000000238418579,
+          "physics_com_pose_local": [
+            0.0,
+            0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.046720001846551895,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.040720000863075256,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.009999999776482582
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6,
+            "dynamic_friction": 0.5
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "7f594bd15e876f3b43ab5549201e2a6fe592e8f44e01874091620b8c1da5407d",
+            "policy_trace.npz": "a7503d340787abd0e18fc55423dc36cb33b6507f3e60ea91b21fbd4ec72cfbbf",
+            "contacts.npz": "d8af76763aadb6d55565ed88842a34a133adeb653f4473879139c426c3b9186f"
+          }
+        }
+      ],
+      "zero_first_open": null,
+      "candidate_first_open": null,
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "whole_run",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            3362,
+            3362
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            840,
+            840
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            195423,
+            195423
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_10",
+      "requested_condition": {
+        "case_id": "heldout_10",
+        "mass_kg": 0.4,
+        "com_y_m": -0.01,
+        "hand_friction_scale": 1.0,
+        "heading_deg": -2.0,
+        "shoulder_offset_deg": 1.5
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_10",
+          "run_json_sha256": "3f0e2925fdcc74ca607207ff2b4e86d7b148df08fbc6520489c0f12efc4c6550",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -1.999895821270728,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.36975976824760437,
+            "right_shoulder_pitch_joint": 0.36974868178367615
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.3695929944515228,
+            "right_shoulder_pitch_joint": 0.36957797408103943
+          },
+          "physics_mass_kg": 0.4000000059604645,
+          "physics_com_pose_local": [
+            0.0,
+            -0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.031146664172410965,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.02714666724205017,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.006666666828095913
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6,
+            "dynamic_friction": 0.5
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "1e98c7645e05ec83290b2581d732c688f3336f54014769d40712a2b1e1cf48be",
+            "policy_trace.npz": "e8497df7d23b16fc104fc216d55c12f3f6f1e33a315a3b4b675657a3b212ccd4",
+            "contacts.npz": "90198c96377a9d2ed8c4929502e7646bd73a5a4a769f0b8a89c0173f66341af8"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_10",
+          "run_json_sha256": "6b55f8d4576d98febac50af75318571419c7b70a905a4005d9d2d157d27b5daf",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -1.999895821270728,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.36975976824760437,
+            "right_shoulder_pitch_joint": 0.36974868178367615
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.3695929944515228,
+            "right_shoulder_pitch_joint": 0.36957797408103943
+          },
+          "physics_mass_kg": 0.4000000059604645,
+          "physics_com_pose_local": [
+            0.0,
+            -0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.031146664172410965,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.02714666724205017,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.006666666828095913
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6,
+            "dynamic_friction": 0.5
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "7fb51a41536e8abb2432b66ef36243d94eda0e2d7233b720db3502509212f1ee",
+            "policy_trace.npz": "e8497df7d23b16fc104fc216d55c12f3f6f1e33a315a3b4b675657a3b212ccd4",
+            "contacts.npz": "90198c96377a9d2ed8c4929502e7646bd73a5a4a769f0b8a89c0173f66341af8"
+          }
+        }
+      ],
+      "zero_first_open": null,
+      "candidate_first_open": null,
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "whole_run",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            3368,
+            3368
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            841,
+            841
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            197540,
+            197540
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_11",
+      "requested_condition": {
+        "case_id": "heldout_11",
+        "mass_kg": 0.4,
+        "com_y_m": 0.0,
+        "hand_friction_scale": 1.1,
+        "heading_deg": 2.0,
+        "shoulder_offset_deg": -1.5
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_11",
+          "run_json_sha256": "689a6d3cbe7ab3f7b9005e40104e905822f7ccee78cb35ee59c5e4b1c0fcd24b",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 2.000077050576075,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.31739988923072815,
+            "right_shoulder_pitch_joint": 0.3173888027667999
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.3172447681427002,
+            "right_shoulder_pitch_joint": 0.31723007559776306
+          },
+          "physics_mass_kg": 0.4000000059604645,
+          "physics_com_pose_local": [
+            0.0,
+            0.0,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.031146664172410965,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.02714666724205017,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.006666666828095913
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6600000143051148,
+            "dynamic_friction": 0.550000011920929
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "8a79dd0e45647a234b0433c65458edb0c233ff041dcb12d2a869ff0c31399442",
+            "policy_trace.npz": "f96770f0a0679c4ae976c590e0cf0582db2997f0a4848b4238baa95d524d06a4",
+            "contacts.npz": "39d86d6e6b5447fbfddf5f604e3bd5758f9841104e867c296e887ac1e0025c2f"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_11",
+          "run_json_sha256": "7572fb088eecdcb6550c1ab3213f2443276d399a5d01ba1fc09afa993751c2e9",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 2.000077050576075,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.31739988923072815,
+            "right_shoulder_pitch_joint": 0.3173888027667999
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.3172447681427002,
+            "right_shoulder_pitch_joint": 0.31723007559776306
+          },
+          "physics_mass_kg": 0.4000000059604645,
+          "physics_com_pose_local": [
+            0.0,
+            0.0,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.031146664172410965,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.02714666724205017,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.006666666828095913
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6600000143051148,
+            "dynamic_friction": 0.550000011920929
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "6635098d28ab050ff1c1ebf591a2680d6cb7eee37344d9ef5241ce5d9b37e59e",
+            "policy_trace.npz": "f96770f0a0679c4ae976c590e0cf0582db2997f0a4848b4238baa95d524d06a4",
+            "contacts.npz": "39d86d6e6b5447fbfddf5f604e3bd5758f9841104e867c296e887ac1e0025c2f"
+          }
+        }
+      ],
+      "zero_first_open": null,
+      "candidate_first_open": null,
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "whole_run",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            3354,
+            3354
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            838,
+            838
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            195487,
+            195487
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_12",
+      "requested_condition": {
+        "case_id": "heldout_12",
+        "mass_kg": 0.4,
+        "com_y_m": 0.01,
+        "hand_friction_scale": 0.9,
+        "heading_deg": 2.0,
+        "shoulder_offset_deg": 1.5
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_12",
+          "run_json_sha256": "26afc89b524144ebb00e1a71b6b92f6461069ec72e569c5e3b7e48c5a8688214",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 2.00006808622477,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.36975976824760437,
+            "right_shoulder_pitch_joint": 0.36974868178367615
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.36959296464920044,
+            "right_shoulder_pitch_joint": 0.36957815289497375
+          },
+          "physics_mass_kg": 0.4000000059604645,
+          "physics_com_pose_local": [
+            0.0,
+            0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.031146664172410965,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.02714666724205017,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.006666666828095913
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.539999994635582,
+            "dynamic_friction": 0.45000000298023224
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "96c43fa3fb7de2cb01fcd85554dbc185333ed61267fa10356b77cac48a0c9bcd",
+            "policy_trace.npz": "9eea6646cadae929e5e80aa1c90dec177a82e0e3fe8fa354499ddfe886701ee2",
+            "contacts.npz": "3bc9f251e58a524084cacccb689d2bc149477239d4ca9f4f30eb7837b8548c2d"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_12",
+          "run_json_sha256": "ed536f37913eacc80b02105d62b43f9b0b558ebf1ec72e59c1a5457450e0c076",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 2.00006808622477,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.36975976824760437,
+            "right_shoulder_pitch_joint": 0.36974868178367615
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.36959296464920044,
+            "right_shoulder_pitch_joint": 0.36957815289497375
+          },
+          "physics_mass_kg": 0.4000000059604645,
+          "physics_com_pose_local": [
+            0.0,
+            0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.031146664172410965,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.02714666724205017,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.006666666828095913
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.539999994635582,
+            "dynamic_friction": 0.45000000298023224
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "4c0c4a19c9907ee6ad3cbd6231262a2ee38a8343baffb8cc53aea3618f85d47a",
+            "policy_trace.npz": "9eea6646cadae929e5e80aa1c90dec177a82e0e3fe8fa354499ddfe886701ee2",
+            "contacts.npz": "3bc9f251e58a524084cacccb689d2bc149477239d4ca9f4f30eb7837b8548c2d"
+          }
+        }
+      ],
+      "zero_first_open": null,
+      "candidate_first_open": null,
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "whole_run",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            3351,
+            3351
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            837,
+            837
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            197422,
+            197422
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_13",
+      "requested_condition": {
+        "case_id": "heldout_13",
+        "mass_kg": 0.5,
+        "com_y_m": -0.01,
+        "hand_friction_scale": 1.1,
+        "heading_deg": -1.0,
+        "shoulder_offset_deg": -2.0
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_13",
+          "run_json_sha256": "556fea1905940b14bf7727780c7dcbdacd8c6867d1e5f592841d0f828d194c8a",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -0.9999053615400536,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.30867326259613037,
+            "right_shoulder_pitch_joint": 0.30866217613220215
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.30852001905441284,
+            "right_shoulder_pitch_joint": 0.3085052967071533
+          },
+          "physics_mass_kg": 0.5,
+          "physics_com_pose_local": [
+            0.0,
+            -0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.03893333300948143,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.033933334052562714,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.008333333767950535
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6600000143051148,
+            "dynamic_friction": 0.550000011920929
+          },
+          "termination_reason": "completed",
+          "archive_sha256": {
+            "trace.npz": "c3684b225e4ca52bdad2401e2518adafd88f6ba9e000ff92660eca0179bf0ce6",
+            "policy_trace.npz": "0ed90774fb2852183d66ad3ab1c5462d1676fcccb9ec841c79485551fb61f84a",
+            "contacts.npz": "f5562d4af30d95da029938d2c65ecd384d29e7dae25967d025a0bf3c04553dc9"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_13",
+          "run_json_sha256": "20a21f27460929f0f4a3aa82ade0bbb972c347381fc5caa552f215e97508021a",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -0.9999053615400536,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.30867326259613037,
+            "right_shoulder_pitch_joint": 0.30866217613220215
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.30852001905441284,
+            "right_shoulder_pitch_joint": 0.3085052967071533
+          },
+          "physics_mass_kg": 0.5,
+          "physics_com_pose_local": [
+            0.0,
+            -0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.03893333300948143,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.033933334052562714,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.008333333767950535
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6600000143051148,
+            "dynamic_friction": 0.550000011920929
+          },
+          "termination_reason": "completed",
+          "archive_sha256": {
+            "trace.npz": "b9bcf3bcdc6b00d7c95eb974158d37211c6791f0f7b4a401dd55ad22ee63763e",
+            "policy_trace.npz": "0ed90774fb2852183d66ad3ab1c5462d1676fcccb9ec841c79485551fb61f84a",
+            "contacts.npz": "f5562d4af30d95da029938d2c65ecd384d29e7dae25967d025a0bf3c04553dc9"
+          }
+        }
+      ],
+      "zero_first_open": {
+        "index": 4035,
+        "step": 4035,
+        "time_s": 20.18
+      },
+      "candidate_first_open": {
+        "index": 4035,
+        "step": 4035,
+        "time_s": 20.18
+      },
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "pre_open",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            4035,
+            4035
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            1008,
+            1008
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            230619,
+            230619
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_14",
+      "requested_condition": {
+        "case_id": "heldout_14",
+        "mass_kg": 0.5,
+        "com_y_m": 0.0,
+        "hand_friction_scale": 0.9,
+        "heading_deg": -1.0,
+        "shoulder_offset_deg": 2.0
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_14",
+          "run_json_sha256": "24d0c39bbbbcfc383a9afff3a6ec8d1cefc6793a6e2261bad719093161285ac1",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -0.9999029076587941,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.37848642468452454,
+            "right_shoulder_pitch_joint": 0.3784753382205963
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.37831759452819824,
+            "right_shoulder_pitch_joint": 0.3783029019832611
+          },
+          "physics_mass_kg": 0.5,
+          "physics_com_pose_local": [
+            0.0,
+            0.0,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.03893333300948143,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.033933334052562714,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.008333333767950535
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.539999994635582,
+            "dynamic_friction": 0.45000000298023224
+          },
+          "termination_reason": "handover_timeout",
+          "archive_sha256": {
+            "trace.npz": "54c4ee77e0fcb4dc408719be5c8ad3eeb636dfaaf954a29a2346f5d31ba077ad",
+            "policy_trace.npz": "e67d4a4a6c9b8f2a17fba36a94af7818496a2487d427fe11364cb5e60ab57c1e",
+            "contacts.npz": "f57e06e280ca46e14ca10400588c8b3fa3e67ebfc8539e6e5a3f225df7a9f684"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_14",
+          "run_json_sha256": "67d9e6b4f8c1cc40aa62c520d29871332eb15f71cac53cf2a223438c66396662",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -0.9999029076587941,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.37848642468452454,
+            "right_shoulder_pitch_joint": 0.3784753382205963
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.37831759452819824,
+            "right_shoulder_pitch_joint": 0.3783029019832611
+          },
+          "physics_mass_kg": 0.5,
+          "physics_com_pose_local": [
+            0.0,
+            0.0,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.03893333300948143,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.033933334052562714,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.008333333767950535
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.539999994635582,
+            "dynamic_friction": 0.45000000298023224
+          },
+          "termination_reason": "handover_timeout",
+          "archive_sha256": {
+            "trace.npz": "cec65e0659d785c2c28df8c3067f78e214676cd4ca78feb113dcf0af6d948ad5",
+            "policy_trace.npz": "e67d4a4a6c9b8f2a17fba36a94af7818496a2487d427fe11364cb5e60ab57c1e",
+            "contacts.npz": "f57e06e280ca46e14ca10400588c8b3fa3e67ebfc8539e6e5a3f225df7a9f684"
+          }
+        }
+      ],
+      "zero_first_open": null,
+      "candidate_first_open": null,
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "whole_run",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            2642,
+            2642
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            660,
+            660
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            148066,
+            148066
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_15",
+      "requested_condition": {
+        "case_id": "heldout_15",
+        "mass_kg": 0.5,
+        "com_y_m": 0.01,
+        "hand_friction_scale": 1.0,
+        "heading_deg": 1.0,
+        "shoulder_offset_deg": -2.0
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_15",
+          "run_json_sha256": "8bf4e0b9730810fb051e2fe5871b47ce7dc948aef150379bbd9c9be59618057b",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 1.0000886400398046,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.30867326259613037,
+            "right_shoulder_pitch_joint": 0.30866217613220215
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.3085200786590576,
+            "right_shoulder_pitch_joint": 0.3085053563117981
+          },
+          "physics_mass_kg": 0.5,
+          "physics_com_pose_local": [
+            0.0,
+            0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.03893333300948143,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.033933334052562714,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.008333333767950535
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6,
+            "dynamic_friction": 0.5
+          },
+          "termination_reason": "completed",
+          "archive_sha256": {
+            "trace.npz": "36962bb2b7305406104b9b173ebf4435ee47567d9677dac5870a809e69ec9915",
+            "policy_trace.npz": "9dc515735368aa7e03c9f6eb1d2d708e4267cdd6a47cb52c17bd8c9c5c0eaa9c",
+            "contacts.npz": "7b4bebd4630e0f3772a4cbde5c62d4ac439a934069b1947927dbf5434bfaad31"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_15",
+          "run_json_sha256": "c21bddc3fe0c5e5a944c09e2459f6c18fb39760c06d5b5d79a9eb9e5be16d9f6",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 1.0000886400398046,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.30867326259613037,
+            "right_shoulder_pitch_joint": 0.30866217613220215
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.3085200786590576,
+            "right_shoulder_pitch_joint": 0.3085053563117981
+          },
+          "physics_mass_kg": 0.5,
+          "physics_com_pose_local": [
+            0.0,
+            0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.03893333300948143,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.033933334052562714,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.008333333767950535
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6,
+            "dynamic_friction": 0.5
+          },
+          "termination_reason": "completed",
+          "archive_sha256": {
+            "trace.npz": "47e9dcecb609a865334d9897f784e5be5ec372aac412ad8bea5c7b49ddbd3c97",
+            "policy_trace.npz": "9dc515735368aa7e03c9f6eb1d2d708e4267cdd6a47cb52c17bd8c9c5c0eaa9c",
+            "contacts.npz": "7b4bebd4630e0f3772a4cbde5c62d4ac439a934069b1947927dbf5434bfaad31"
+          }
+        }
+      ],
+      "zero_first_open": {
+        "index": 4085,
+        "step": 4085,
+        "time_s": 20.43
+      },
+      "candidate_first_open": {
+        "index": 4085,
+        "step": 4085,
+        "time_s": 20.43
+      },
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "pre_open",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            4085,
+            4085
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            1021,
+            1021
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            227074,
+            227074
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_16",
+      "requested_condition": {
+        "case_id": "heldout_16",
+        "mass_kg": 0.6,
+        "com_y_m": -0.01,
+        "hand_friction_scale": 0.9,
+        "heading_deg": 1.0,
+        "shoulder_offset_deg": 2.0
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_16",
+          "run_json_sha256": "481ee91c9c797c01f74ab18b584af3c8b3a9754125b09888915b6742be1bb68f",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 1.00008810552805,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.37848642468452454,
+            "right_shoulder_pitch_joint": 0.3784753382205963
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.37831762433052063,
+            "right_shoulder_pitch_joint": 0.37830284237861633
+          },
+          "physics_mass_kg": 0.6000000238418579,
+          "physics_com_pose_local": [
+            0.0,
+            -0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.046720001846551895,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.040720000863075256,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.009999999776482582
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.539999994635582,
+            "dynamic_friction": 0.45000000298023224
+          },
+          "termination_reason": "handover_timeout",
+          "archive_sha256": {
+            "trace.npz": "1df6a2f6a33466b4690f9fb4733dbe0956e3b4637cf050f7011fb33208cbb247",
+            "policy_trace.npz": "f39a6dfa5f87dc3dc16e439f6bf705acb546d8e19fafe83aa649bc671e0ee305",
+            "contacts.npz": "55c5a76f99cd4091063954273faae190feef2293a9532efc497144e32a703a0f"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_16",
+          "run_json_sha256": "3b0669a57e5c1b62cf02d7120a3374a7bea2d7b368060d1d82e8dc5865cec0c5",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 1.00008810552805,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.37848642468452454,
+            "right_shoulder_pitch_joint": 0.3784753382205963
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.37831762433052063,
+            "right_shoulder_pitch_joint": 0.37830284237861633
+          },
+          "physics_mass_kg": 0.6000000238418579,
+          "physics_com_pose_local": [
+            0.0,
+            -0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.046720001846551895,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.040720000863075256,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.009999999776482582
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.539999994635582,
+            "dynamic_friction": 0.45000000298023224
+          },
+          "termination_reason": "handover_timeout",
+          "archive_sha256": {
+            "trace.npz": "8a25914e322a2c44d77dcdde2a4ec8c9bfe714b80a794835fc310d3a012e9003",
+            "policy_trace.npz": "f39a6dfa5f87dc3dc16e439f6bf705acb546d8e19fafe83aa649bc671e0ee305",
+            "contacts.npz": "55c5a76f99cd4091063954273faae190feef2293a9532efc497144e32a703a0f"
+          }
+        }
+      ],
+      "zero_first_open": null,
+      "candidate_first_open": null,
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "whole_run",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            2642,
+            2642
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            660,
+            660
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            145786,
+            145786
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_17",
+      "requested_condition": {
+        "case_id": "heldout_17",
+        "mass_kg": 0.6,
+        "com_y_m": 0.0,
+        "hand_friction_scale": 1.0,
+        "heading_deg": -1.5,
+        "shoulder_offset_deg": -1.0
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_17",
+          "run_json_sha256": "97559a5ebc17d135ce5ac0a874ed123b055b00cbb0896050eaf8a03241b81fe7",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -1.499894295750787,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.3261265456676483,
+            "right_shoulder_pitch_joint": 0.3261154592037201
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.3259695768356323,
+            "right_shoulder_pitch_joint": 0.32595473527908325
+          },
+          "physics_mass_kg": 0.6000000238418579,
+          "physics_com_pose_local": [
+            0.0,
+            0.0,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.046720001846551895,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.040720000863075256,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.009999999776482582
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6,
+            "dynamic_friction": 0.5
+          },
+          "termination_reason": "completed",
+          "archive_sha256": {
+            "trace.npz": "60ae2fc6c21f9f2273e04fb4bfacfa2825c80a054a5fa0af4083fd3dd60797a7",
+            "policy_trace.npz": "1868287234f844162df689f2cc2038b52b889af3db99129ae13a2af45ad5ead1",
+            "contacts.npz": "26404743048632a461f99425d1b93c4e9b55c977f861a9fd1d26f261952d00ac"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_17",
+          "run_json_sha256": "d310d2f46620c165d59050691ee0887422213f82dbfc51b8a8420a3ab32428ae",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -1.499894295750787,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.3261265456676483,
+            "right_shoulder_pitch_joint": 0.3261154592037201
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.3259695768356323,
+            "right_shoulder_pitch_joint": 0.32595473527908325
+          },
+          "physics_mass_kg": 0.6000000238418579,
+          "physics_com_pose_local": [
+            0.0,
+            0.0,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.046720001846551895,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.040720000863075256,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.009999999776482582
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6,
+            "dynamic_friction": 0.5
+          },
+          "termination_reason": "completed",
+          "archive_sha256": {
+            "trace.npz": "6967d6f150c09fd1a6eab79c93cde00246cab0199a19700fe9a4a1ac730c4860",
+            "policy_trace.npz": "1868287234f844162df689f2cc2038b52b889af3db99129ae13a2af45ad5ead1",
+            "contacts.npz": "26404743048632a461f99425d1b93c4e9b55c977f861a9fd1d26f261952d00ac"
+          }
+        }
+      ],
+      "zero_first_open": {
+        "index": 4243,
+        "step": 4243,
+        "time_s": 21.22
+      },
+      "candidate_first_open": {
+        "index": 4243,
+        "step": 4243,
+        "time_s": 21.22
+      },
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "pre_open",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            4243,
+            4243
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            1060,
+            1060
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            244795,
+            244795
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_18",
+      "requested_condition": {
+        "case_id": "heldout_18",
+        "mass_kg": 0.6,
+        "com_y_m": 0.01,
+        "hand_friction_scale": 1.1,
+        "heading_deg": -1.5,
+        "shoulder_offset_deg": 1.0
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_18",
+          "run_json_sha256": "66c7b2ce3f48ebb5fc6cda7bda5580570e45478b9fdf5ea7a4e441405fea3e02",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -1.4998913077709013,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.3610331416130066,
+            "right_shoulder_pitch_joint": 0.36102205514907837
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.36086827516555786,
+            "right_shoulder_pitch_joint": 0.3608534634113312
+          },
+          "physics_mass_kg": 0.6000000238418579,
+          "physics_com_pose_local": [
+            0.0,
+            0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.046720001846551895,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.040720000863075256,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.009999999776482582
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6600000143051148,
+            "dynamic_friction": 0.550000011920929
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "d2687a0d9d44387ef68b0d8e5954c39f3ee2d1af2bcd2102b7d52efb1ac1efc5",
+            "policy_trace.npz": "60131223f647c09c5d5a869c216c38ca0a0c9345cbe41d9cf00f9460915934d5",
+            "contacts.npz": "60bda05908f35ea8a70582cadb89c24a66bf1c8823251649cb3285f4bc84daad"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_18",
+          "run_json_sha256": "9e6b64745b163f93ca9474d3083600c4980bcecb4cf34afc4e6814de0cd64110",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": -1.4998913077709013,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.3610331416130066,
+            "right_shoulder_pitch_joint": 0.36102205514907837
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.36086827516555786,
+            "right_shoulder_pitch_joint": 0.3608534634113312
+          },
+          "physics_mass_kg": 0.6000000238418579,
+          "physics_com_pose_local": [
+            0.0,
+            0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.046720001846551895,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.040720000863075256,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.009999999776482582
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6600000143051148,
+            "dynamic_friction": 0.550000011920929
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "3bd3d1e961d3ce92abfdcccdaec253bb9b7d497699931e2982db401a2878aa21",
+            "policy_trace.npz": "60131223f647c09c5d5a869c216c38ca0a0c9345cbe41d9cf00f9460915934d5",
+            "contacts.npz": "60bda05908f35ea8a70582cadb89c24a66bf1c8823251649cb3285f4bc84daad"
+          }
+        }
+      ],
+      "zero_first_open": null,
+      "candidate_first_open": null,
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "whole_run",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            3358,
+            3358
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            839,
+            839
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            198371,
+            198371
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_19",
+      "requested_condition": {
+        "case_id": "heldout_19",
+        "mass_kg": 0.4,
+        "com_y_m": -0.01,
+        "hand_friction_scale": 1.1,
+        "heading_deg": 1.5,
+        "shoulder_offset_deg": -1.0
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_19",
+          "run_json_sha256": "efa4fd13da84bae5e6fd3dc1a5232f3f08d87e3f5b1a5928513a3b46e89ca76c",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 1.500075430262925,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.3261265456676483,
+            "right_shoulder_pitch_joint": 0.3261154592037201
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.325969398021698,
+            "right_shoulder_pitch_joint": 0.325954794883728
+          },
+          "physics_mass_kg": 0.4000000059604645,
+          "physics_com_pose_local": [
+            0.0,
+            -0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.031146664172410965,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.02714666724205017,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.006666666828095913
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6600000143051148,
+            "dynamic_friction": 0.550000011920929
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "763ee51dcba67f1510a64207b08abaa172cf8f71067c8e31c7053c53ba84de29",
+            "policy_trace.npz": "4f0dc5162a1e66dd56d0cab17aa362a75f0b3edbf8fd8d2f0161790601fb0006",
+            "contacts.npz": "02c76dfbdf9c6bb15cc5c2c15b9288154dc5d013ac115c70b8eab24cbeb2ed39"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_19",
+          "run_json_sha256": "5e93627c49ef75c0ad392303b8a2f518090d8043b0cddf7cba05b6b4d9920507",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 1.500075430262925,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.3261265456676483,
+            "right_shoulder_pitch_joint": 0.3261154592037201
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.325969398021698,
+            "right_shoulder_pitch_joint": 0.325954794883728
+          },
+          "physics_mass_kg": 0.4000000059604645,
+          "physics_com_pose_local": [
+            0.0,
+            -0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.031146664172410965,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.02714666724205017,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.006666666828095913
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.6600000143051148,
+            "dynamic_friction": 0.550000011920929
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "ae2fbccb1bd5ca5fa33f3fd359a65356510503e939df0d325f656c07e041ddc3",
+            "policy_trace.npz": "4f0dc5162a1e66dd56d0cab17aa362a75f0b3edbf8fd8d2f0161790601fb0006",
+            "contacts.npz": "02c76dfbdf9c6bb15cc5c2c15b9288154dc5d013ac115c70b8eab24cbeb2ed39"
+          }
+        }
+      ],
+      "zero_first_open": null,
+      "candidate_first_open": null,
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "whole_run",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            3377,
+            3377
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            844,
+            844
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            202186,
+            202186
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "heldout_20",
+      "requested_condition": {
+        "case_id": "heldout_20",
+        "mass_kg": 0.6,
+        "com_y_m": 0.01,
+        "hand_friction_scale": 0.9,
+        "heading_deg": 1.5,
+        "shoulder_offset_deg": 1.0
+      },
+      "trials": [
+        {
+          "path": "data/attempt_07/heldout/zero/heldout_20",
+          "run_json_sha256": "d5ad521fb33d12449053a3f8bf410c2d02ce3c02cead322370ee665bc5967fda",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 1.5000855675355311,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.3610331416130066,
+            "right_shoulder_pitch_joint": 0.36102205514907837
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.3608681857585907,
+            "right_shoulder_pitch_joint": 0.3608534336090088
+          },
+          "physics_mass_kg": 0.6000000238418579,
+          "physics_com_pose_local": [
+            0.0,
+            0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.046720001846551895,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.040720000863075256,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.009999999776482582
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.539999994635582,
+            "dynamic_friction": 0.45000000298023224
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "1711befcb3cd301024cb4ca6a7391c56ba9e432310933b1911d0aecd4d746306",
+            "policy_trace.npz": "b597fd2a6974a77d6d097bf60a9489881bc9d29b217fa2076b0a2ea9d4bef950",
+            "contacts.npz": "3a57505533b58b096043912e1f910e3e8c5838c5a467ec4a93a0f58b91b98191"
+          }
+        },
+        {
+          "path": "data/attempt_07/heldout/cutoff_44mm/heldout_20",
+          "run_json_sha256": "1bbc99e6a1e35dd6fc50b625d205442eecf18ad6e711d95b64128eeb55c571bd",
+          "checks": {
+            "case_and_split": true,
+            "action_archive": true,
+            "all_inputs_match_frozen_base_plus_case_and_action": true,
+            "wbc_policy_hashes": true,
+            "release_reference_hash": true,
+            "frozen_controller_hashes": true,
+            "attempt07_source_and_evaluator_wrapper_hashes": true,
+            "experiment_clock_and_scene": true,
+            "actual_mass": true,
+            "actual_com": true,
+            "authored_com": true,
+            "actual_inertia": true,
+            "authored_inertia": true,
+            "hand_material_and_combined_coefficient": true,
+            "initial_heading_from_physx": true,
+            "initial_shoulder_drive_from_physx": true
+          },
+          "initial_measured_yaw_deg": 1.5000855675355311,
+          "initial_shoulder_drive_rad": {
+            "left_shoulder_pitch_joint": 0.3610331416130066,
+            "right_shoulder_pitch_joint": 0.36102205514907837
+          },
+          "initial_shoulder_feedback_rad": {
+            "left_shoulder_pitch_joint": 0.3608681857585907,
+            "right_shoulder_pitch_joint": 0.3608534336090088
+          },
+          "physics_mass_kg": 0.6000000238418579,
+          "physics_com_pose_local": [
+            0.0,
+            0.009999999776482582,
+            0.6499999761581421,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "physics_inertia_tensor_local_kg_m2": [
+            [
+              0.046720001846551895,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.040720000863075256,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.009999999776482582
+            ]
+          ],
+          "authored_effective_hand_rod_friction": {
+            "static_friction": 0.539999994635582,
+            "dynamic_friction": 0.45000000298023224
+          },
+          "termination_reason": "balance_timeout",
+          "archive_sha256": {
+            "trace.npz": "db691fe4fca74922e95f3c2f71c99b92dea6c9718c04fd5aef051c4fab3f7f1a",
+            "policy_trace.npz": "b597fd2a6974a77d6d097bf60a9489881bc9d29b217fa2076b0a2ea9d4bef950",
+            "contacts.npz": "3a57505533b58b096043912e1f910e3e8c5838c5a467ec4a93a0f58b91b98191"
+          }
+        }
+      ],
+      "zero_first_open": null,
+      "candidate_first_open": null,
+      "first_open_alignment": true,
+      "first_changed_requested_target": null,
+      "first_changed_driven_target": null,
+      "changes_in_arm_target_begin_in_open": true,
+      "no_cutoff_backoff_before_open": true,
+      "max_candidate_backoff_m": 0.0,
+      "terminal_reason_agrees_without_open": true,
+      "comparison_scope": "whole_run",
+      "archives": {
+        "trace.npz": {
+          "equal": true,
+          "compared_fields": 50,
+          "compared_rows": [
+            3347,
+            3347
+          ],
+          "ignored_auxiliary_fields": [
+            "release_residual_backoff_m"
+          ],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "policy_trace.npz": {
+          "equal": true,
+          "compared_fields": 8,
+          "compared_rows": [
+            836,
+            836
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        },
+        "contacts.npz": {
+          "equal": true,
+          "compared_fields": 11,
+          "compared_rows": [
+            200501,
+            200501
+          ],
+          "ignored_auxiliary_fields": [],
+          "matching_unicode_fields_with_different_storage_width": {},
+          "missing_fields": [],
+          "extra_fields": [],
+          "differences": {}
+        }
+      },
+      "passed": true
+    }
+  ]
+}
